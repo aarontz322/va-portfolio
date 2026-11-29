@@ -101,3 +101,29 @@ export const portfolioProjects: PortfolioProject[] = [
     alt: "CORVANE PRECISION homepage showing an end mill cutting an aluminum part",
   },
 ];
+
+type EmailProject = {
+  slug: string;
+  title: string;
+  label: string;
+  desc: string;
+  alt: string;
+};
+
+// Concept brands made for email design samples; each email's footer says so.
+export const emailProjects: EmailProject[] = [
+  {
+    slug: "email-northvale",
+    title: "Northvale Knit Co.",
+    label: "Fashion · Product drop",
+    desc: "A new-drop email for a knitwear brand: a photo-led hero, three colorways with prices, and a product list that stays compact on a phone.",
+    alt: "Northvale email with three folded wool crewnecks stacked on an oak bench by a misty window",
+  },
+  {
+    slug: "email-lumacoat",
+    title: "Lumacoat",
+    label: "Car care · Seasonal campaign",
+    desc: "A winter campaign for a ceramic sealant: water beading on paint, three application steps, and a product block with an add-to-cart link.",
+    alt: "Lumacoat email with water beads on frosted navy car paint above the headline Winter is hard on your paint",
+  },
+];
