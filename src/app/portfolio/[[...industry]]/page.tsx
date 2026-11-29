@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Nav } from "@/components/sections/nav";
-import { industries, portfolioProjects, type Industry } from "@/lib/portfolio-projects";
+import { emailProjects, industries, portfolioProjects, type Industry } from "@/lib/portfolio-projects";
 import { pageMetadata } from "@/lib/site-url";
 
 type PageProps = { params: Promise<{ industry?: string[] }> };
@@ -99,6 +99,38 @@ export default async function PortfolioPage({ params }: PageProps) {
             </article>
           ))}
         </section>
+        {active ? null : (
+          <section id="email-design" aria-labelledby="email-design-title" className="mt-20 scroll-mt-28">
+            <h2 id="email-design-title" className="font-display text-3xl font-bold tracking-[-0.03em] md:text-5xl">Email design</h2>
+            <p className="mb-6 mt-3 max-w-2xl text-base leading-relaxed text-[hsl(var(--foreground)/80%)] md:text-lg">
+              Marketing emails built in responsive HTML for two concept brands, ready for Klaviyo or any email platform. Open one to see it at full size, then narrow the window to see the mobile layout.
+            </p>
+            <div className="grid gap-6 md:grid-cols-2">
+              {emailProjects.map((email) => (
+                <article key={email.slug} className="overflow-hidden rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--card))]">
+                  <a
+                    href={"/work/" + email.slug}
+                    aria-label={"Open the " + email.title + " email"}
+                    className="group flex h-full flex-col focus-visible:outline-offset-[-3px]"
+                  >
+                    <Image
+                      src={"/works/" + email.slug + ".webp"}
+                      alt={email.alt} width={1120} height={700}
+                      sizes="(max-width: 767px) 90vw, (max-width: 1152px) 46vw, 530px"
+                      className="aspect-[8/5] w-full border-b border-[hsl(var(--border))] object-cover object-top"
+                    />
+                    <div className="flex flex-1 flex-col p-5 md:p-6">
+                      <p className="text-sm font-medium text-[hsl(var(--primary))]">{email.label}</p>
+                      <h3 className="mt-1 font-display text-2xl font-bold tracking-tight">{email.title}</h3>
+                      <p className="mb-4 mt-2 flex-1 leading-relaxed text-[hsl(var(--foreground)/78%)]">{email.desc}</p>
+                      <span className="font-semibold underline decoration-[hsl(var(--primary))] underline-offset-4 group-hover:text-[hsl(var(--primary))]">Open the email</span>
+                    </div>
+                  </a>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
       </main>
     </>
   );
