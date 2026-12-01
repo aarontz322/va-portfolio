@@ -5,6 +5,12 @@ import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 
 export const testimonials = [
   {
+    text: "Excellent work. There's a lot of valuable information here, and I think we have some good opportunities to pursue. The email outreach program Aaron and I have been building is working, and we're seeing exactly what we set out to accomplish.",
+    image: "avatars/Tom.webp",
+    name: "Tom Hagen",
+    role: "Utilicor Technologies",
+  },
+  {
     text: "Thank you for keeping an eye on things and taking good care of them while I was gone. Your efforts are much appreciated.",
     image: "avatars/Eric.webp",
     name: "Eric Udell",

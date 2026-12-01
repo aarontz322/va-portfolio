@@ -9,7 +9,7 @@ import {
 import { MOTION } from "@/lib/motion";
 
 const firstColumn = testimonials.slice(0, 3);
-const secondColumn = testimonials.slice(3, 5);
+const secondColumn = testimonials.slice(3, 6);
 
 export function TestimonialsSection() {
   const [paused, setPaused] = useState(false);
@@ -47,7 +47,7 @@ export function TestimonialsSection() {
           </div>
         )}
         <div id="client-reviews" className={`flex justify-center gap-6 ${MOTION.testimonialScroll ? "[mask-image:linear-gradient(to_bottom,transparent,black_20%,black_80%,transparent)] max-h-[580px] overflow-hidden motion-reduce:max-h-none motion-reduce:[mask-image:none]" : ""}`}>
-          {/* Phones: one column with all five reviews, in the original order */}
+          {/* Phones: one column with all six reviews, in the original order */}
           <TestimonialsColumn
             testimonials={testimonials}
             className="md:hidden"
