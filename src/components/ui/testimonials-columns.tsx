@@ -23,7 +23,7 @@ export const testimonials = [
     role: "Pinnacle Logistics",
   },
   {
-    text: "Aaron has been a great help, very reliable , and I really appreciate the updates he provides. His work has been amazing, and he always makes things easy for me to review and manage. I’m happy to trust him with additional work because I know he delivers quality results.",
+    text: "Aaron has been a great help, very reliable, and I really appreciate the updates he provides. His work has been amazing, and he always makes things easy for me to review and manage. I’m happy to trust him with additional work because I know he delivers quality results.",
     image: "avatars/Gloria.webp",
     name: "Gloria Cuttica",
     role: "Interopa Holidays",
