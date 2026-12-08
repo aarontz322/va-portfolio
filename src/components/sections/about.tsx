@@ -76,8 +76,8 @@ export function AboutSection() {
             <div className="text-xs font-semibold text-[hsl(var(--primary))] uppercase tracking-widest mb-3">
               About Me
             </div>
-            <h2 className="font-display font-bold text-3xl md:text-5xl tracking-[-0.03em] leading-[1.1] mb-6">
-              5+ years keeping leads<br />
+            <h2 className="font-display font-bold text-3xl md:text-5xl tracking-[-0.03em] leading-[1.1] text-balance mb-6">
+              5+ years keeping leads <br className="hidden md:block" />
               and CRMs <span className="text-[hsl(var(--primary))]">clean.</span>
             </h2>
             <div className="space-y-3 text-[hsl(var(--muted-foreground))] text-base leading-relaxed max-w-xl mb-8">

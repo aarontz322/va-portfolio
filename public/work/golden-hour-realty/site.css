@@ -9,9 +9,9 @@
 }
 .intro { display:grid; grid-template-columns:minmax(0,.91fr) minmax(0,1.09fr); align-items:center; gap:clamp(2rem,5vw,6rem); padding-block:clamp(2.3rem,5.5vw,5.5rem); }
 .intro-copy { display:grid; align-content:center; gap:1.45rem; justify-items:start; }
-h1,h2 { font:400 clamp(3.55rem,6.55vw,7rem)/.95 var(--serif); letter-spacing:-.035em; }
+h1,h2 { font:400 clamp(2.63rem,4.85vw,5.18rem)/1.04 var(--serif); letter-spacing: -.02em; }
 h1 { max-width:11ch; }
-h1 em,h2 em { font-weight:400; color:var(--emerald); }
+h1 em,h2 em { font-weight:400; font-style:normal; color:var(--emerald); }
 .intro .lead { max-width:37ch; }
 .intro .btn { margin-top:.4rem; }
 .slide-viewer { width:min(100%,27rem); min-width:0; justify-self:center; scroll-margin-top:1rem; }
@@ -36,14 +36,14 @@ h1 em,h2 em { font-weight:400; color:var(--emerald); }
 .guide { background:#ebece5; border-block:1px solid var(--line); }
 .section-title { display:flex; align-items:end; justify-content:space-between; gap:1rem; margin-bottom:2.4rem; }
 .section-title>p { color:var(--muted); }
-h2 { font-size:clamp(2.8rem,4.8vw,5rem); }
+h2 { font-size:clamp(2.07rem,3.55vw,3.7rem); }
 .guide-grid { display:grid; grid-template-columns:.85fr 1.15fr; gap:clamp(2rem,6vw,6rem); align-items:start; }
 .guide-figure img { aspect-ratio:1.2; object-fit:cover; }
 .questions { border-top:1px solid #95a590; }
 .questions details { border-bottom:1px solid #95a590; }
 .questions summary { list-style:none; display:grid; grid-template-columns:2.5rem 1fr 1.2rem; align-items:center; gap:.55rem; padding:1rem 0; cursor:pointer; }
 summary::-webkit-details-marker { display:none; }
-.num { font:1.48rem var(--serif); color:#536f5c; }
+.num { font:1.27rem var(--serif); color:#536f5c; }
 .topic { display:block; font-size:.77rem; letter-spacing:.08em; text-transform:uppercase; }
 .questions strong { font-weight:600; font-size:clamp(1rem,1.5vw,1.25rem); }
 .toggle::before { content:"+"; font-size:1.4rem; line-height:1; }
@@ -52,7 +52,7 @@ details[open] .toggle::before { content:"−"; }
 .notes-grid { display:grid; grid-template-columns:.8fr 1.2fr; gap:clamp(2.5rem,8vw,7rem); }
 .notes .headgroup { align-content:start; }
 #note-form { display:grid; gap:1rem; }
-#note-form .field small { font:1.1rem var(--serif); margin-right:.4rem; }
+#note-form .field small { font:.95rem var(--serif); margin-right:.4rem; }
 #note-form textarea { min-height:4.1rem; }
 #note-form .field input,#note-form .field textarea { background:var(--paper); }
 @media(max-width:800px){.intro,.guide-grid,.notes-grid { grid-template-columns:1fr; } .intro {gap:1.6rem;} h1 {max-width:15ch;} .guide-figure img {aspect-ratio:2.2;} .section-title {align-items:start; flex-direction:column;} }

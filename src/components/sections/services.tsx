@@ -24,7 +24,6 @@ export function ServicesSection() {
           transition={{ duration: 0.6 }}
           className="mb-14"
         >
-          <div className="text-xs font-semibold text-[hsl(var(--primary))] uppercase tracking-widest mb-3">What I Do</div>
           <h2 className="font-display font-bold text-3xl md:text-5xl tracking-[-0.03em] mb-4">Services I offer as your VA</h2>
           <p className="text-[hsl(var(--muted-foreground))]">Six things you can hand off and stop thinking about.</p>
         </motion.div>

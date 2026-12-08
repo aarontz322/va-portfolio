@@ -54,18 +54,6 @@ export function PricingSectionWrapper() {
   return (
     <section id="pricing" className="py-24 px-[5%] bg-gradient-to-b from-[hsl(var(--card))] to-[hsl(var(--background))]">
       <div className="max-w-6xl mx-auto">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="mb-4 text-center"
-        >
-          <div className="text-xs font-semibold text-[hsl(var(--primary))] uppercase tracking-widest mb-3">
-            Packages
-          </div>
-        </motion.div>
-
         <PricingSection
           heading="Which package fits your needs?"
           description="All packages are monthly retainers with set weekly hours. No long-term lock-in, no hidden fees."

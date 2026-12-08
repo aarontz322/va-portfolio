@@ -127,7 +127,7 @@ body:has(#walkthrough-dialog[open]) { overflow: hidden; }
   .kit-strip{padding:12px 0}
   .kit-specs>div{padding-inline:9px 2px;gap:2px}
   .kit-specs>div:first-child{padding-left:0}
-  .kit-specs dt{font-size:.66rem}
+  .kit-specs dt{font-size:.7rem}
   .kit-specs dd{font-size:.9rem}
   .campaign,.timer-grid{grid-template-columns:1fr;gap:23px}
   .campaign{padding-block:50px}

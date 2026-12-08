@@ -78,7 +78,6 @@ interface FAQ1Props {
 function FAQ1({ items = faqs }: FAQ1Props) {
   // The site has one (dark) theme. The old day/night toggle was removed.
   const theme = "dark" as keyof typeof palettes;
-  const [introReady, setIntroReady] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
   const [hasEntered, setHasEntered] = useState(false);
 
@@ -92,110 +91,6 @@ function FAQ1({ items = faqs }: FAQ1Props) {
         0% { transform: translate3d(0, 20px, 0); opacity: 0; filter: blur(6px); }
         60% { filter: blur(0); }
         100% { transform: translate3d(0, 0, 0); opacity: 1; filter: blur(0); }
-      }
-      @keyframes faq1-beam-spin {
-        0% { transform: rotate(0deg) scale(1); }
-        100% { transform: rotate(360deg) scale(1); }
-      }
-      @keyframes faq1-pulse {
-        0% { transform: scale(0.7); opacity: 0.55; }
-        60% { opacity: 0.1; }
-        100% { transform: scale(1.25); opacity: 0; }
-      }
-      @keyframes faq1-meter {
-        0%, 20% { transform: scaleX(0); transform-origin: left; }
-        45%, 60% { transform: scaleX(1); transform-origin: left; }
-        80%, 100% { transform: scaleX(0); transform-origin: right; }
-      }
-      @keyframes faq1-tick {
-        0%, 30% { transform: translateX(-6px); opacity: 0.4; }
-        50% { transform: translateX(2px); opacity: 1; }
-        100% { transform: translateX(20px); opacity: 0; }
-      }
-      .faq1-intro {
-        position: relative;
-        display: flex;
-        align-items: center;
-        gap: 0.85rem;
-        padding: 0.85rem 1.4rem;
-        border-radius: 9999px;
-        overflow: hidden;
-        border: 1px solid rgba(255, 255, 255, 0.12);
-        background: rgba(12, 12, 12, 0.42);
-        color: rgba(248, 250, 252, 0.92);
-        text-transform: uppercase;
-        letter-spacing: 0.35em;
-        font-size: 0.65rem;
-        width: 100%;
-        max-width: 24rem;
-        margin: 0 auto;
-        mix-blend-mode: screen;
-        opacity: 0;
-        transform: translate3d(0, 12px, 0);
-        filter: blur(8px);
-        transition: opacity 720ms ease, transform 720ms ease, filter 720ms ease;
-        isolation: isolate;
-      }
-      .faq1-intro--light {
-        border-color: rgba(17, 17, 17, 0.12);
-        background: rgba(248, 250, 252, 0.88);
-        color: rgba(15, 23, 42, 0.78);
-        mix-blend-mode: multiply;
-      }
-      .faq1-intro--active {
-        opacity: 1;
-        transform: translate3d(0, 0, 0);
-        filter: blur(0);
-      }
-      .faq1-intro__beam,
-      .faq1-intro__pulse {
-        position: absolute;
-        inset: -110%;
-        pointer-events: none;
-        border-radius: 50%;
-      }
-      .faq1-intro__beam {
-        background: conic-gradient(from 160deg, rgba(226, 232, 240, 0.25), transparent 32%, rgba(148, 163, 184, 0.22) 58%, transparent 78%, rgba(148, 163, 184, 0.18));
-        animation: faq1-beam-spin 18s linear infinite;
-        opacity: 0.55;
-      }
-      .faq1-intro--light .faq1-intro__beam {
-        background: conic-gradient(from 180deg, rgba(15, 23, 42, 0.18), transparent 30%, rgba(71, 85, 105, 0.18) 58%, transparent 80%, rgba(15, 23, 42, 0.14));
-      }
-      .faq1-intro__pulse {
-        border: 1px solid currentColor;
-        opacity: 0.25;
-        animation: faq1-pulse 3.4s ease-out infinite;
-      }
-      .faq1-intro__label {
-        position: relative;
-        z-index: 1;
-        font-weight: 600;
-        letter-spacing: 0.4em;
-      }
-      .faq1-intro__meter {
-        position: relative;
-        z-index: 1;
-        flex: 1 1 auto;
-        height: 1px;
-        background: linear-gradient(90deg, transparent, currentColor 35%, transparent 85%);
-        transform: scaleX(0);
-        transform-origin: left;
-        animation: faq1-meter 5.8s ease-in-out infinite;
-        opacity: 0.7;
-      }
-      .faq1-intro__tick {
-        position: relative;
-        z-index: 1;
-        width: 0.55rem;
-        height: 0.55rem;
-        border-radius: 9999px;
-        background: currentColor;
-        box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.1);
-        animation: faq1-tick 3.2s ease-in-out infinite;
-      }
-      .faq1-intro--light .faq1-intro__tick {
-        box-shadow: 0 0 0 4px rgba(15, 15, 15, 0.08);
       }
       .faq1-fade {
         opacity: 0;
@@ -213,15 +108,6 @@ function FAQ1({ items = faqs }: FAQ1Props) {
     return () => {
       if (style.parentNode) style.remove();
     };
-  }, []);
-
-  useEffect(() => {
-    if (typeof window === "undefined") {
-      setIntroReady(true);
-      return;
-    }
-    const frame = window.requestAnimationFrame(() => setIntroReady(true));
-    return () => window.cancelAnimationFrame(frame);
   }, []);
 
   const palette = useMemo(() => palettes[theme], [theme]);
@@ -277,21 +163,8 @@ function FAQ1({ items = faqs }: FAQ1Props) {
           hasEntered ? "faq1-fade--ready" : "faq1-fade"
         }`}
       >
-        <div
-          className={`faq1-intro ${introReady ? "faq1-intro--active" : ""} ${
-            theme === "light" ? "faq1-intro--light" : "faq1-intro--dark"
-          }`}
-        >
-          <span className="faq1-intro__beam" aria-hidden="true" />
-          <span className="faq1-intro__pulse" aria-hidden="true" />
-          <span className="faq1-intro__label">FAQ</span>
-          <span className="faq1-intro__meter" aria-hidden="true" />
-          <span className="faq1-intro__tick" aria-hidden="true" />
-        </div>
-
         <header className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <div className="space-y-4">
-            <p className={`text-xs uppercase tracking-[0.35em] ${palette.muted}`}>FAQ</p>
             <h2 className={`text-4xl font-semibold leading-tight md:text-5xl ${palette.heading} font-display tracking-tighter`}>
               Questions founders ask before hiring.
             </h2>

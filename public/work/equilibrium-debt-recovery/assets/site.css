@@ -49,7 +49,7 @@ p {overflow-wrap:break-word}
 .brand {display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;white-space:nowrap;flex:none}
 .brand-mark {width:3.45rem;height:2.85rem;display:block;background:url('equilibrium-mark.svg') center/contain no-repeat}
 .brand-type {font-family:var(--serif);font-size:1.92rem;letter-spacing:-.043em;line-height:.95}
-.brand-type>span {font-family:var(--sans);display:block;font-size:.65rem;line-height:1.1;margin-top:.37rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600}
+.brand-type>span {font-family:var(--sans);display:block;font-size:.7rem;line-height:1.1;margin-top:.37rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600}
 .main-nav,.mast-contact {display:flex;align-items:center}
 .main-nav {gap:clamp(1.05rem,2.25vw,2.25rem)}
 .mast-contact {gap:1.5rem}
@@ -172,7 +172,7 @@ figcaption {font-size:.96rem;color:var(--muted)}
 .review-paper-top,.review-paper figcaption {display:flex;align-items:center;justify-content:space-between;gap:1rem}
 .review-quote-mark {height:2.55rem;color:#a58143;font:400 5.45rem/.99 var(--serif);user-select:none}
 .review-stars {color:#80612e;font-size:.86rem;letter-spacing:.18em;line-height:1}
-.review-paper blockquote {margin:auto 0;font-size:clamp(1.6rem,2.45vw,2.5rem);letter-spacing:-.026em;line-height:1.18}
+.review-paper blockquote {margin:auto 0;font-size:clamp(1.6rem,2.45vw,2.5rem);letter-spacing:-.026em;line-height:1.3}
 .review-paper blockquote em {color:#536342}
 .review-paper figcaption {border-top:1px solid #d1cbb7;padding-top:.83rem}
 .reviewer-name,.review-paper figcaption small {display:block}
