@@ -196,7 +196,6 @@ export function ProfileCard({
               >
                 <a href={calendlyLink} target={calendlyLink.startsWith("http") ? "_blank" : "_self"} rel="noopener noreferrer">
                   <span className="relative z-10 flex items-center justify-center gap-2">
-                    <Briefcase className="h-5 w-5" />
                     Book a Free Call
                     <ArrowUpRight className="h-4 w-4" />
                   </span>

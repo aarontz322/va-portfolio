@@ -17,9 +17,9 @@ body { margin: 0; background: var(--paper); color: var(--body); font: 400 1rem/1
 .shell { width: min(100% - clamp(2.5rem, 10vw, 10rem), 80rem); margin-inline: auto; }
 h1,h2,p,figure { margin: 0; }
 h1,h2 { font-family: var(--serif); color: var(--ink); font-weight: 400; }
-h1 em,h2 em { color: var(--pine); font-weight: 400; }
-h1 { font-size: clamp(4.25rem, 7.85vw, 7.3rem); line-height: .94; letter-spacing: -.038em; }
-h2 { font-size: clamp(3.1rem, 5.35vw, 5.55rem); line-height: 1.02; letter-spacing: -.034em; }
+h1 em,h2 em { color: var(--pine); font-weight: 400; font-style: normal; }
+h1 { font-size: clamp(3rem, 5.5vw, 5.1rem); line-height: 1.02; letter-spacing: -.03em; }
+h2 { font-size: clamp(2.42rem, 4.17vw, 4.33rem); line-height: 1.08; letter-spacing: -.025em; }
 a { color: inherit; text-underline-offset: .26em; }
 button { font: inherit; color: inherit; cursor: pointer; }
 button:disabled { cursor: default; }
@@ -33,7 +33,7 @@ button:disabled { opacity: .55; }
 .mast-inner { min-height: 5.7rem; justify-content: space-between; gap: 1rem; }
 .brand { gap: .55rem; text-decoration: none; color: var(--ink); }
 .brand img,.footer-brand { mix-blend-mode: multiply; object-fit: contain; }
-.brand span { font: 400 2rem/.94 var(--serif); white-space: nowrap; }
+.brand span { font: 400 1.6rem/.94 var(--serif); white-space: nowrap; }
 .brand small { display: block; margin-top: .35rem; font: 600 .71rem/1 var(--sans); letter-spacing: .28em; text-transform: uppercase; color: var(--pine); }
 .mast nav { gap: clamp(1.2rem, 3.4vw, 3.4rem); }
 .mast nav a { text-decoration: none; font-size: .95rem; }
@@ -51,7 +51,7 @@ button:disabled { opacity: .55; }
 .welcome-inner { min-height: clamp(31rem, 43vw, 41rem); display: flex; align-items: center; }
 .welcome-copy { width: 43%; padding: 3.5rem 0; }
 .welcome-copy p,.intro,.call-section p { font-size: clamp(1.06rem, 1.28vw, 1.22rem); }
-.welcome-copy p { margin-top: 1.3rem; max-width: 24rem; }
+.welcome-copy p { margin-top: 1.6rem; max-width: 24rem; }
 .hero-actions,.dialog-actions { flex-wrap: wrap; gap: .7rem 1.5rem; }
 .hero-actions { margin-top: 1.8rem; }
 .text-link,.inline-action { display: inline-flex; align-items: center; gap: .65rem; font-size: .94rem; color: var(--pine); font-weight: 600; }
@@ -95,7 +95,7 @@ body:has(dialog[open]) { overflow: hidden; }
 .dialog-top { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin-bottom: .85rem; }
 .dialog-top .eyebrow { margin: 0; }
 .close { background: transparent; border: 1px solid var(--line); width: 2.6rem; height: 2.6rem; border-radius: 50%; font-size: 1.5rem; line-height: 1; }
-dialog h2 { font-size: clamp(2.65rem,5vw,3.7rem); }
+dialog h2 { font-size: clamp(2.12rem,4vw,2.96rem); }
 dialog h2 + p { margin: .8rem 0 1.1rem; }
 dialog fieldset { border: 0; margin: 0; padding: 0; }
 dialog legend { font-size: .91rem; font-weight: 700; padding: 0 0 .65rem; }
@@ -111,7 +111,7 @@ dialog small { display: block; margin-top: 1.2rem; }
   .mast-inner { min-height: 4.8rem; }
   .mast nav { gap: 1rem; }
   .brand img { width: 2.7rem; height: auto; }
-  .brand span { font-size: 1.65rem; }
+  .brand span { font-size: 1.32rem; }
   .mast nav a { font-size: .86rem; }
   .mast .button { min-height: 2.6rem; padding: .58rem .95rem; }
   .hero-actions { gap: .65rem .88rem; }
@@ -122,7 +122,7 @@ dialog small { display: block; margin-top: 1.2rem; }
   .welcome { display: flex; flex-direction: column; }
   .welcome-inner { order: 0; min-height: auto; }
   .welcome-copy { width: 100%; padding: 2.5rem 0 .65rem; }
-  h1 { font-size: clamp(4.15rem,13vw,5.7rem); }
+  h1 { font-size: clamp(3.32rem,10.4vw,4.56rem); }
   .welcome-copy p { margin-top: 1rem; max-width: 28rem; }
   .hero-actions { margin-top: 1.2rem; }
   .scene { position: relative; inset: auto; order: 1; width: 100%; height: clamp(13.3rem,62vw,21.5rem); mask-image: linear-gradient(180deg,transparent 0%,#000 19%); }

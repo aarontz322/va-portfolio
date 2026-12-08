@@ -26,9 +26,6 @@ export function TestimonialsSection() {
           transition={{ duration: 0.6 }}
           className="flex flex-col items-center text-center max-w-xl mx-auto mb-12"
         >
-          <div className="text-xs font-semibold text-[hsl(var(--primary))] uppercase tracking-widest mb-3">
-            Client Reviews
-          </div>
           <h2 className="font-display font-bold text-4xl md:text-5xl tracking-[-0.03em] mb-4">
             What clients say
           </h2>

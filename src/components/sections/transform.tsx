@@ -20,9 +20,6 @@ export function TransformSection() {
           transition={{ duration: 0.6 }}
           className="mb-14"
         >
-          <div className="text-xs font-semibold text-[hsl(var(--primary))] uppercase tracking-widest mb-3">
-            The Problem & Solution
-          </div>
           <h2 className="font-display font-bold text-3xl md:text-5xl tracking-[-0.03em] mb-4">
             I fix the gaps that slow you down.
           </h2>

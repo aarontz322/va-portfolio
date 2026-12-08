@@ -81,7 +81,7 @@ h1, h2, h3 { text-wrap: balance; }
 .card-link:hover img { transform: scale(1.025); }
 .card-line { display: flex; align-items: baseline; justify-content: space-between; gap: .7rem; margin-top: .78rem; font-size: .89rem; }
 .card-line strong { font-size: 1.04rem; }
-.home-card h3 { font: 400 clamp(1.8rem, 2.7vw, 2.9rem)/1.1 var(--serif); letter-spacing: -.025em; margin: .24rem 0 .4rem; }
+.home-card h3 { font: 400 clamp(1.33rem, 2vw, 2.15rem)/1.1 var(--serif); letter-spacing: -.015em; margin: .24rem 0 .4rem; }
 .home-card p { color: var(--muted); font-size: .96rem; }
 .home-card p span { padding: 0 .16rem; }
 .home-card .detail-link { margin-top: .18rem; }
@@ -100,7 +100,7 @@ h1, h2, h3 { text-wrap: balance; }
 .tour-panel { background: var(--paper); padding: clamp(1.15rem, 2.7vw, 2.6rem); border: 1px solid #bac4af; }
 .tour-panel input, .tour-panel select, .tour-panel textarea, #note-form input, #note-form textarea { --field-bg: #fffef9; }
 .tour-panel .result { margin-top: 1rem; background: #eef3e5; }
-.tour-panel .result h3 { font: 400 2rem/1.1 var(--serif); }
+.tour-panel .result h3 { font: 400 1.48rem/1.1 var(--serif); }
 .agency-footer { background: var(--paper); color: var(--ink); border-top: 2px solid var(--gold); }
 .footer-main, .footer-fine { display: flex; align-items: center; justify-content: space-between; gap: 1.3rem; }
 .footer-main { padding-top: 2.1rem; padding-bottom: 1rem; }
@@ -108,7 +108,7 @@ h1, h2, h3 { text-wrap: balance; }
 .footer-fine p:last-child { max-width: 53ch; text-align: right; }
 .crumbs { padding-top: 1.55rem; display: flex; gap: .65rem; align-items: center; color: var(--muted); font-size: .9rem; }
 .property-heading { display: flex; justify-content: space-between; gap: 1rem; align-items: end; margin: 1.45rem 0 1.55rem; }
-.property-heading h1 { max-width: none; font-size: clamp(3.3rem, 6.3vw, 6.3rem); }
+.property-heading h1 { max-width: none; font-size: clamp(2.44rem, 4.66vw, 4.66rem); }
 .property-heading p { margin-top: .55rem; font-size: 1.05rem; }
 .glass-intro { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(1rem, 5vw, 5rem); padding-block: clamp(2.2rem, 5vw, 5rem); }
 .glass-label { color: var(--forest); font-weight: 650; }
@@ -118,19 +118,19 @@ h1, h2, h3 { text-wrap: balance; }
 .glass-summary .lead { max-width: 45ch; }
 .glass-summary .actions { margin-top: 1.25rem; }
 .glass-gallery { padding-bottom: clamp(2.5rem, 5vw, 5rem); }
-.glass-gallery h2 { margin-bottom: 1.25rem; font-size: clamp(2.1rem, 3.7vw, 3.5rem); }
+.glass-gallery h2 { margin-bottom: 1.25rem; font-size: clamp(1.55rem, 2.74vw, 2.59rem); }
 .glass-photos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.68rem, 1.6vw, 1.5rem); }
 .glass-photos img { width: 100%; height: auto; }
 .glass-photos figcaption { padding-top: .45rem; font-size: .95rem; }
 .glass-collection { margin-top: 1.5rem; max-width: 68ch; color: var(--muted); }
 .price { display: grid; text-align: right; gap: .2rem; }
-.price strong { font: 400 clamp(2rem, 3.4vw, 3.5rem)/1 var(--serif); }
+.price strong { font: 400 clamp(1.48rem, 2.52vw, 2.59rem)/1 var(--serif); }
 .price span { font-size: .85rem; color: var(--muted); }
 .listing-gallery { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(.65rem, 2vw, 1.8rem); }
 .listing-gallery img { object-fit: cover; width: 100%; height: clamp(15rem, 30vw, 29rem); }
 .property-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.65rem; padding: 1.3rem 0; border-block: 1px solid var(--nav-border); }
 .property-stats dt { font-size: .89rem; color: var(--muted); }
-.property-stats dd { margin-top: .2rem; font: 400 clamp(1.85rem, 2.7vw, 2.8rem)/1 var(--serif); }
+.property-stats dd { margin-top: .2rem; font: 400 clamp(1.37rem, 2vw, 2.07rem)/1 var(--serif); }
 .property-stats small { font: 500 .95rem var(--sans); }
 .property-story { grid-template-columns: 1.2fr .8fr; align-items: start; padding-block: clamp(2.4rem, 5vw, 5rem); }
 .property-story h2, .office-close h2, .process-grid h2 { max-width: 13ch; }
@@ -138,9 +138,9 @@ h1, h2, h3 { text-wrap: balance; }
 .features { padding-left: 1.2rem; }
 .features li { padding-block: .2rem; }
 .viewing-note { padding: clamp(1.25rem, 2.8vw, 2.4rem); background: var(--panel); display: grid; justify-items: start; gap: .75rem; }
-.viewing-note h3, .approach-steps h3 { font: 400 clamp(1.8rem, 2.6vw, 2.7rem)/1.1 var(--serif); letter-spacing: -.025em; }
+.viewing-note h3, .approach-steps h3 { font: 400 clamp(1.33rem, 1.92vw, 2rem)/1.1 var(--serif); letter-spacing: -.015em; }
 .office-hero { padding-block: clamp(2.7rem, 5.3vw, 5.4rem); }
-.office-hero h1 { max-width: none; font-size: clamp(4.15rem, 7vw, 7.5rem); }
+.office-hero h1 { max-width: none; font-size: clamp(3.07rem, 5.18vw, 5.55rem); }
 .approach-steps { background: var(--panel); }
 .process-grid { grid-template-columns: .85fr 1.15fr; align-items: start; }
 .approach-steps ol { list-style: decimal-leading-zero; padding-left: 2.25rem; margin: 0; border-top: 1px solid #9dab99; }
@@ -155,7 +155,7 @@ h1, h2, h3 { text-wrap: balance; }
   padding-block: clamp(1.8rem, 3.3vw, 3.5rem);
 }
 .feature-copy { display: grid; gap: clamp(1rem, 1.9vw, 1.75rem); justify-items: start; }
-.feature-copy h1 { font-size: clamp(4.6rem, 8.4vw, 8.2rem); line-height: .88; }
+.feature-copy h1 { font-size: clamp(3.4rem, 6.22vw, 6.07rem); line-height: 1; }
 .feature-copy .lead { max-width: 35ch; }
 .film-trigger { gap: .55rem; }
 .film-trigger svg { width: .74rem; }
@@ -203,7 +203,7 @@ h1, h2, h3 { text-wrap: balance; }
   .feature-hero, .film-grid { grid-template-columns: 1fr; }
   .feature-hero { gap: 1.45rem; }
   .feature-copy { gap: 1rem; }
-  .feature-copy h1 { font-size: clamp(3.65rem, 11vw, 5.1rem); }
+  .feature-copy h1 { font-size: clamp(2.7rem, 8.14vw, 3.77rem); }
   .feature-copy h1 br { display: none; }
   .film-player { grid-row: 1; max-width: 15rem; }
   .desktop-nav { display: none; }
@@ -244,7 +244,7 @@ h1, h2, h3 { text-wrap: balance; }
 @media print {
   .guide-page > :not(.print-sheet) { display: none !important; }
   .guide-page .print-sheet { display: block; color: #142a1e; background: #fff; }
-  .guide-page .print-sheet h1 { font: 27pt/1.1 var(--serif); max-width: none; }
+  .guide-page .print-sheet h1 { font: 20pt/1.1 var(--serif); max-width: none; }
   .guide-page .print-sheet > p { margin: 10pt 0 18pt; }
   .guide-page .print-sheet section { break-inside: avoid; border-bottom: 1px solid #94a594; padding: 6pt 0; }
   .guide-page .print-sheet h2 { font: 600 13pt/1.3 var(--sans); }
