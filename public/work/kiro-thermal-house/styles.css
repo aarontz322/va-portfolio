@@ -84,6 +84,23 @@ html, body {
 }
 
 .z-scene { z-index: 1; }
+.z-scene-video {
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 120ms ease-out;
+}
+.z-scene-video.is-playing {
+  opacity: 1;
+}
+#s2-mid {
+  transition: opacity 260ms ease-out;
+}
+#s2-mid.is-hidden-for-video {
+  opacity: 0;
+}
+#s5-scene, #s5-video {
+  transform-origin: center bottom;
+}
 .cover-wrap {
   position: absolute;
   inset: 0;
@@ -105,7 +122,10 @@ html, body {
 #w2-doors-right { z-index: 36; }
 #scene-4 { z-index: 40; }
 #w3-ledge { z-index: 45; }
-#scene-5 { z-index: 50; }
+#scene-5 {
+  z-index: 50;
+  background: #040a46;
+}
 
 .ambient-gl {
   position: absolute;
@@ -260,7 +280,7 @@ html, body {
 
 .copy-center {
   left: 50%;
-  top: clamp(5rem, 12dvh, 8.5rem);
+  top: clamp(3.8rem, 9.5dvh, 7.5rem);
   transform: translate3d(-50%, 0, 0);
   width: min(38rem, calc(100vw - 3rem));
   text-align: center;
@@ -447,6 +467,12 @@ html, body {
 @media (prefers-reduced-motion: reduce) {
   .stage-loader, .corner-nav, .corner-brand, .corner-btn, .cta-btn {
     transition: none;
+  }
+  .z-scene-video {
+    display: none;
+  }
+  #s2-mid.is-hidden-for-video {
+    opacity: 1;
   }
   .ambient-gl {
     display: none;

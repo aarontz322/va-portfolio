@@ -13,7 +13,7 @@
   border: 1px solid hsl(var(--border));
   border-radius: .45rem;
 }
-.image img { object-fit: cover; object-position: left top; }
+.image :is(img, video) { object-fit: cover; object-position: left top; }
 .caption { padding-top: .8rem; }
 .title { display: flex; align-items: baseline; justify-content: space-between; gap: .4rem; }
 .title h3 { font: 700 clamp(1.03rem, 1.65vw, 1.42rem)/1.2 var(--font-syne), sans-serif; letter-spacing: -.035em; }
@@ -49,9 +49,9 @@
       perspective(1250px) rotateX(calc(16deg * var(--k))) scale(calc(1 + .4 * var(--k) - .025 * var(--leaving, 0)));
     opacity: clamp(0, var(--entry-opacity, calc((1 - var(--k)) * 3)), calc(1 - .6 * var(--leaving, 0)));
   }
-  .grid[data-motion-ready] .image img { filter: blur(calc(7px * var(--k))); }
+  .grid[data-motion-ready] .image :is(img, video) { filter: blur(calc(7px * var(--k))); }
   .grid[data-motion-ready] .caption { opacity: clamp(0, calc((.24 - var(--k)) * 4.2), 1); }
-  .grid .card:focus-visible, .grid .card:focus-visible .caption, .grid .card:focus-visible .image img {
+  .grid .card:focus-visible, .grid .card:focus-visible .caption, .grid .card:focus-visible .image :is(img, video) {
     opacity: 1;
     transform: none;
     filter: none;

@@ -3,9 +3,10 @@
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { useEffect, useRef } from "react";
+import { LivePreviewVideo } from "@/components/ui/live-preview-video";
 import styles from "./website-grid.module.css";
 
-type Website = { title: string; label: string; image: string; alt: string; desc: string; href: string };
+type Website = { title: string; label: string; image: string; alt: string; desc: string; href: string; previewVideo?: string };
 const clamp = (n: number) => Math.min(1, Math.max(0, n));
 
 export function WebsiteGrid({ projects }: { projects: Website[] }) {
@@ -95,6 +96,7 @@ export function WebsiteGrid({ projects }: { projects: Website[] }) {
           <a href={site.href} data-website-card="" aria-label={`Open live demo for ${site.title}`} className={styles.card}>
             <div className={styles.image}>
               <Image src={site.image} alt={site.alt} fill sizes="(max-width: 359px) 90vw, (max-width: 899px) 45vw, (min-width: 1280px) 380px, 30vw" />
+              {site.previewVideo ? <LivePreviewVideo src={site.previewVideo} /> : null}
             </div>
             <div className={styles.caption}>
               <div className={styles.title}><h3>{site.title}</h3><ArrowUpRight size={18} aria-hidden="true"/></div>

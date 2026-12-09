@@ -127,7 +127,8 @@ const websites = portfolioProjects.map(project => ({
   desc: project.desc,
   href: `/work/${project.slug}`,
   action: "Open live demo",
-})) satisfies (HelixSample & { desc: string })[];
+  previewVideo: project.previewVideo,
+})) satisfies (HelixSample & { desc: string; previewVideo?: string })[];
 function PortraitIntro() {
   const intro = useRef<HTMLDivElement>(null);
   useEffect(() => {

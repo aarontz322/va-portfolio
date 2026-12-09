@@ -21,6 +21,7 @@ type PortfolioProject = {
   industry: Industry;
   desc: string;
   alt: string;
+  previewVideo?: string;
 };
 
 export const portfolioProjects: PortfolioProject[] = [
@@ -30,6 +31,7 @@ export const portfolioProjects: PortfolioProject[] = [
     industry: "hospitality",
     desc: "Scroll through five 4K multi-plane 2.5D parallax scenes of a Pacific cedar bathhouse, complete with physical wipe transitions and an interactive soaking reservation dialog.",
     alt: "KIRO Thermal House 2.5D parallax cover showing the monumental KIRO title tucked behind volcanic basalt stone above a mist-framed charred-cedar bathhouse",
+    previewVideo: "/works/kiro-thermal-house-preview.mp4",
   },
   {
     slug: "amberlune",

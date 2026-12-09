@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Nav } from "@/components/sections/nav";
+import { LivePreviewVideo } from "@/components/ui/live-preview-video";
 import {
   emailProjects,
   FIGMA_DESIGN_SYSTEM_URL,
@@ -104,12 +105,15 @@ export default async function PortfolioPage({ params }: PageProps) {
                 href={"/work/" + project.slug}
                 className="group flex h-full flex-col focus-visible:outline-offset-[-3px]"
               >
-                <Image
-                  src={"/works/" + project.slug + ".webp"}
-                  alt={project.alt} width={1120} height={700}
-                  sizes="(max-width: 767px) 90vw, (max-width: 1152px) 46vw, 530px"
-                  className="aspect-[8/5] w-full border-b border-[hsl(var(--border))] object-cover"
-                />
+                <div className="relative aspect-[8/5] w-full overflow-hidden border-b border-[hsl(var(--border))]">
+                  <Image
+                    src={"/works/" + project.slug + ".webp"}
+                    alt={project.alt} width={1120} height={700}
+                    sizes="(max-width: 767px) 90vw, (max-width: 1152px) 46vw, 530px"
+                    className="h-full w-full object-cover"
+                  />
+                  {project.previewVideo ? <LivePreviewVideo src={project.previewVideo} className="object-cover" /> : null}
+                </div>
                 <div className="flex flex-1 flex-col p-5 md:p-6">
                   <p className="text-sm font-medium text-[hsl(var(--primary))]">{industries[project.industry]}</p>
                   <h2 className="mt-1 font-display text-2xl font-bold tracking-tight">{project.title}</h2>
