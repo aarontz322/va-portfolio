@@ -20,10 +20,10 @@ export default function Home() {
         <WorksSection />
         <TransformSection />
         <ServicesSection />
-        <NovaCaseStudySection />
         <TestimonialsSection />
-        <PricingSectionWrapper />
+        <NovaCaseStudySection />
         <AboutSection />
+        <PricingSectionWrapper />
         <FAQSection />
         <ContactSection />
       </main>

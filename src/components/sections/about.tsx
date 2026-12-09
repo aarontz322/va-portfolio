@@ -11,6 +11,7 @@ const highlights = [
   "Healthcare admin with EHR systems and HIPAA awareness",
   "Lead research via LinkedIn Sales Navigator and ZoomInfo",
   "Automation experience with Make.com and Zapier",
+  "Responsive Figma UI, Klaviyo flows, and landing page design",
   "Available nights and US time zones",
 ];
 
@@ -28,9 +29,9 @@ const wins = [
 ];
 
 const tools = [
-  "GoHighLevel","HubSpot","Instantly.ai","Make.com","Zapier",
-  "Apollo.io","ZoomInfo","Airtable","n8n","Expandi","LinkedIn SalesNav","Notion",
-  "Calendly","Trello","Google Workspace","Microsoft Office","WordPress","Canva",
+  "GoHighLevel", "HubSpot", "Instantly.ai", "Apollo.io", "LinkedIn SalesNav",
+  "Make.com", "Zapier", "n8n", "Airtable", "Notion",
+  "Figma", "Klaviyo", "Shopify", "Next.js", "WordPress", "Canva",
 ];
 
 export function AboutSection() {
@@ -48,11 +49,11 @@ export function AboutSection() {
           >
             <ProfileCard
               name="Aaron Novicio"
-              role="Lead Gen, Outreach and Automation Specialist"
+              role="Lead Gen, CRM & Web/Figma Specialist"
               email="aaronnoviciova@gmail.com"
               bio="I find prospects, clean up CRM records, and keep track of the next follow-up."
               avatarSrc="/about-me.jpg"
-              skills={["Lead Gen", "Outreach", "Automations", "Data"]}
+              skills={["Lead Gen", "CRM & Outreach", "Figma & Klaviyo", "Automations"]}
               status="available"
               socialLinks={{
                 facebook: "https://www.facebook.com/aaronnovicio.va/",
@@ -104,7 +105,7 @@ export function AboutSection() {
             >
               {highlights.map((h) => (
                 <li key={h} className="flex items-start gap-2.5 text-sm text-[hsl(var(--foreground))]">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--primary))]" />
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[hsl(var(--primary))]" aria-hidden="true" />
                   {h}
                 </li>
               ))}
@@ -134,7 +135,7 @@ export function AboutSection() {
                 Top Skills
               </div>
               <div className="flex flex-wrap gap-2">
-                {tools.slice(0, 10).map((tool) => (
+                {tools.map((tool) => (
                   <span
                     key={tool}
                     className="text-xs font-medium px-2 py-1 rounded bg-[hsl(var(--primary)/8%)] border border-[hsl(var(--primary)/15%)] text-[hsl(var(--primary))]"

@@ -5,6 +5,7 @@ export const industries = {
   "debt-recovery": "Debt recovery",
   fashion: "Fashion & accessories",
   fitness: "Fitness",
+  hospitality: "Hospitality & architecture",
   jewelry: "Jewelry",
   "luxury-travel": "Luxury travel",
   "mental-health": "Mental health & wellness",
@@ -24,18 +25,18 @@ type PortfolioProject = {
 
 export const portfolioProjects: PortfolioProject[] = [
   {
-    slug: "sales-pro-impact",
-    title: "Sales Pro Impact",
-    industry: "sales-training",
-    desc: "Explore the Territory Reset workbook and watch Tom Hagen coach equipment sales teams through territory planning and account prioritization.",
-    alt: "Sales Pro Impact homepage showing the “Your number needs a plan” headline beside a territory planning worksheet",
+    slug: "kiro-thermal-house",
+    title: "KIRO Thermal House",
+    industry: "hospitality",
+    desc: "Scroll through five 4K multi-plane 2.5D parallax scenes of a Pacific cedar bathhouse, complete with physical wipe transitions and an interactive soaking reservation dialog.",
+    alt: "KIRO Thermal House 2.5D parallax cover showing the monumental KIRO title tucked behind volcanic basalt stone above a mist-framed charred-cedar bathhouse",
   },
   {
-    slug: "equilibrium-debt-recovery",
-    title: "Equilibrium Debt Recovery",
-    industry: "debt-recovery",
-    desc: "Explore an independent website concept that helps businesses find the right recovery service for an unpaid invoice or rent arrears.",
-    alt: "Equilibrium homepage concept with an unpaid-invoice enquiry and Alan Mills’s signed portrait",
+    slug: "amberlune",
+    title: "AMBERLUNE",
+    industry: "skincare",
+    desc: "See how Golden Drop Serum looks on skin, compare the 30 mL bottle to a lip balm, and try the demo shopping bag.",
+    alt: "Amberlune homepage with a golden serum drop suspended from a glass pipette beside the evening skincare headline",
   },
   {
     slug: "slatewell-roofing",
@@ -52,6 +53,20 @@ export const portfolioProjects: PortfolioProject[] = [
     alt: "VERANE storefront showing the cognac Cara handbag on a marble café table",
   },
   {
+    slug: "sales-pro-impact",
+    title: "Sales Pro Impact",
+    industry: "sales-training",
+    desc: "Explore the Territory Reset workbook and watch Tom Hagen coach equipment sales teams through territory planning and account prioritization.",
+    alt: "Sales Pro Impact homepage showing the “Your number needs a plan” headline beside a territory planning worksheet",
+  },
+  {
+    slug: "equilibrium-debt-recovery",
+    title: "Equilibrium Debt Recovery",
+    industry: "debt-recovery",
+    desc: "Explore an independent website concept that helps businesses find the right recovery service for an unpaid invoice or rent arrears.",
+    alt: "Equilibrium homepage concept with an unpaid-invoice enquiry and Alan Mills’s signed portrait",
+  },
+  {
     slug: "golden-hour-realty",
     title: "Golden Hour Realty",
     industry: "real-estate",
@@ -64,13 +79,6 @@ export const portfolioProjects: PortfolioProject[] = [
     industry: "jewelry",
     desc: "See how the Fold pendant sits with three necklines, take a closer look at the cuff and studs, and build a sample jewelry order.",
     alt: "SIVRENNE storefront introducing the Fold collection of silver jewelry",
-  },
-  {
-    slug: "amberlune",
-    title: "AMBERLUNE",
-    industry: "skincare",
-    desc: "See how Golden Drop Serum looks on skin, compare the 30 mL bottle to a lip balm, and try the demo shopping bag.",
-    alt: "Amberlune homepage with a golden serum drop suspended from a glass pipette beside the evening skincare headline",
   },
   {
     slug: "voltloop",
@@ -125,5 +133,68 @@ export const emailProjects: EmailProject[] = [
     label: "Car care · Seasonal campaign",
     desc: "A winter campaign for a ceramic sealant: water beading on paint, three application steps, and a product block with an add-to-cart link.",
     alt: "Lumacoat email with water beads on frosted navy car paint above the headline Winter is hard on your paint",
+  },
+];
+
+export const FIGMA_DESIGN_SYSTEM_URL =
+  "https://www.figma.com/design/l39XazvsHtEt2loyluEIeq?node-id=1-3";
+
+type FigmaProject = {
+  slug: string;
+  title: string;
+  label: string;
+  desc: string;
+  alt: string;
+  href: string;
+};
+
+export const figmaProjects: FigmaProject[] = [
+  {
+    slug: "figma-solera-pdp",
+    title: "Solera Botanicals Product Page",
+    label: "E-Commerce · Desktop, Tablet & Mobile",
+    desc: "Responsive skincare product page in Figma Auto Layout with bottle size options, subscription savings toggle, trust rows, and branded bottle photography.",
+    alt: "Solera Botanicals Desktop product page in Figma showing the labeled Barrier Repair Serum bottle beside size options and an Add to Bag button",
+    href: "https://www.figma.com/design/l39XazvsHtEt2loyluEIeq?node-id=2-2",
+  },
+  {
+    slug: "figma-solera-signup",
+    title: "Solera Botanicals Klaviyo Signup",
+    label: "Klaviyo Webform · Desktop, Tablet & Mobile",
+    desc: "Two-step email and SMS discount popup designed in Figma for Klaviyo opt-in campaigns with clear consent copy and overhead product flatlay art.",
+    alt: "Solera Botanicals Klaviyo signup modal in Figma pairing the branded serum flatlay with email and mobile inputs",
+    href: "https://www.figma.com/design/l39XazvsHtEt2loyluEIeq?node-id=2-169",
+  },
+  {
+    slug: "figma-solera-email",
+    title: "Solera Botanicals Welcome Email",
+    label: "Klaviyo Flow · Desktop, Tablet & Mobile",
+    desc: "Responsive 600px and mobile welcome email layout featuring a branded three-bottle banner, SOLERA15 discount code bar, and evening routine guide.",
+    alt: "Solera Botanicals Klaviyo welcome email in Figma showing three branded bottles, welcome headline, and SOLERA15 discount callout",
+    href: "https://www.figma.com/design/l39XazvsHtEt2loyluEIeq?node-id=2-238",
+  },
+  {
+    slug: "figma-lumea-booking",
+    title: "Lumea Aesthetics Booking Form",
+    label: "Medspa Lead Gen · Desktop, Tablet & Mobile",
+    desc: "Consultation booking landing page built for clinic conversions with segmented treatment focus controls, two-column scheduling form, and clinician proof.",
+    alt: "Lumea Aesthetics medspa booking page in Figma with a consultation suite photo beside the private appointment form",
+    href: "https://www.figma.com/design/l39XazvsHtEt2loyluEIeq?node-id=3-56",
+  },
+  {
+    slug: "figma-crestline-solar",
+    title: "Crestline Solar Quote Form",
+    label: "Home Services · Desktop, Tablet & Mobile",
+    desc: "Multi-step residential solar quote webform with electric bill tier selector, property inputs, and high-contrast marine navy and amber visual hierarchy.",
+    alt: "Crestline Solar quote form in Figma showing a coastal solar home hero above a monthly electric bill estimator",
+    href: "https://www.figma.com/design/l39XazvsHtEt2loyluEIeq?node-id=3-235",
+  },
+  {
+    slug: "figma-pulsegrid-trial",
+    title: "PulseGrid SaaS Trial Signup",
+    label: "B2B SaaS · Desktop, Tablet & Mobile",
+    desc: "B2B trial onboarding page pairing a 3D workspace visual and platform capability breakdown with a clean team-size selector and signup card.",
+    alt: "PulseGrid SaaS trial signup page in Figma showing translucent 3D glass prisms beside a 14-day free trial form",
+    href: "https://www.figma.com/design/l39XazvsHtEt2loyluEIeq?node-id=3-391",
   },
 ];

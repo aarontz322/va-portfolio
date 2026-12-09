@@ -110,7 +110,7 @@
   .introComposition { width: 89%; }
   .sampleCount { bottom: .05rem; }
   .introLinks { bottom: max(12%, 5.1rem); }
-  .sampleShortcuts { flex-direction: column; align-items: flex-start; }
+  .sampleShortcuts { flex-direction: row; flex-wrap: wrap; column-gap: 1.25rem; row-gap: .15rem; }
   .introLinks p { flex-shrink: 0; align-self: flex-end; line-height: 44px; }
   .cardHeader { display: block; }
   .cardHeader p { margin-top: .65rem; }

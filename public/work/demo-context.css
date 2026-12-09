@@ -26,6 +26,17 @@
   outline-offset: 2px;
 }
 
+.demo-context-actions {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 .85rem;
+}
+
+.demo-context-cta {
+  font-weight: 600;
+}
+
 @media print {
   .demo-context { display: none; }
 }

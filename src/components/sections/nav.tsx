@@ -8,12 +8,12 @@ import { ShinyButton } from "@/components/ui/shiny-button";
 import { BOOKING_URL } from "@/lib/contact";
 
 const links = [
-  { label: "Services", href: "/#services" },
-  { label: "Nova", href: "/#nova" },
   { label: "Work samples", href: "/#works" },
   { label: "Website gallery", href: "/portfolio" },
-  { label: "Pricing", href: "/#pricing" },
+  { label: "Services", href: "/#services" },
+  { label: "Nova", href: "/#nova" },
   { label: "About", href: "/#about" },
+  { label: "Pricing", href: "/#pricing" },
   { label: "Contact", href: "/#contact" },
 ];
 

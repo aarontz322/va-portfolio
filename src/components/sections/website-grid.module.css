@@ -41,7 +41,7 @@
   :global([data-helix-landing]) .grid[data-motion-ready] [data-landing-row] { --progress: var(--helix-landing, 1); }
   .grid[data-motion-ready] .slot[data-origin="above"] {
     /* The center slot is already on screen. Reveal it as the sides clear the viewport edges. */
-    --reveal: clamp(0, calc((var(--t) - .15) / .48), 1);
+    --reveal: clamp(0, calc((var(--t) - .08) / .42), 1);
     --entry-opacity: calc(var(--reveal) * var(--reveal) * (3 - 2 * var(--reveal)));
   }
   .grid[data-motion-ready] .card {

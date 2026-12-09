@@ -52,7 +52,10 @@ export function WebsiteGrid({ projects }: { projects: Website[] }) {
           slot.toggleAttribute("data-landing-row", firstRow);
           slot.style.setProperty("--from-x", dx + "px");
           slot.style.setProperty("--from-y", dy + "px");
-          slot.style.setProperty("--stagger", String(column * .105));
+          const stagger = firstRow
+            ? (from === "above" ? 0.05 : 0)
+            : (columns > 1 ? Math.abs(column - (columns - 1) / 2) * 0.05 : 0);
+          slot.style.setProperty("--stagger", String(stagger));
           paintSlot(slot);
         });
         element.dataset.motionReady = "true";

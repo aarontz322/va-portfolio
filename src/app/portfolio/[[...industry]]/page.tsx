@@ -3,7 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Nav } from "@/components/sections/nav";
-import { emailProjects, industries, portfolioProjects, type Industry } from "@/lib/portfolio-projects";
+import {
+  emailProjects,
+  FIGMA_DESIGN_SYSTEM_URL,
+  figmaProjects,
+  industries,
+  portfolioProjects,
+  type Industry,
+} from "@/lib/portfolio-projects";
 import { pageMetadata } from "@/lib/site-url";
 
 type PageProps = { params: Promise<{ industry?: string[] }> };
@@ -60,9 +67,24 @@ export default async function PortfolioPage({ params }: PageProps) {
         <h1 className="font-display text-4xl font-bold tracking-[-0.04em] sm:text-5xl md:text-7xl">
           {active ? industries[active] : "Website portfolio"}
         </h1>
-        {active ? null : <p className="mt-4 max-w-2xl text-base leading-relaxed text-[hsl(var(--foreground)/80%)] md:text-lg">
-          Explore the websites, redesign concepts and campaign films I’ve made across industries.
-        </p>}
+        {active ? null : (
+          <>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[hsl(var(--foreground)/80%)] md:text-lg">
+              Explore the websites, redesign concepts and campaign films I’ve made across industries.
+            </p>
+            <nav aria-label="Jump to portfolio sections" className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+              <a href="#website-projects" className="inline-flex min-h-11 items-center font-medium text-[hsl(var(--muted-foreground))] underline underline-offset-4 hover:text-[hsl(var(--primary))]">
+                Website projects ({portfolioProjects.length})
+              </a>
+              <a href="#email-design" className="inline-flex min-h-11 items-center font-medium text-[hsl(var(--muted-foreground))] underline underline-offset-4 hover:text-[hsl(var(--primary))]">
+                Email design ({emailProjects.length})
+              </a>
+              <a href="#figma-design" className="inline-flex min-h-11 items-center font-medium text-[hsl(var(--muted-foreground))] underline underline-offset-4 hover:text-[hsl(var(--primary))]">
+                Figma UI &amp; webforms ({figmaProjects.length})
+              </a>
+            </nav>
+          </>
+        )}
         <nav aria-label="Filter projects by industry" className="mt-6">
           <details key={active ?? "all"} className="group md:hidden">
             <summary className="flex min-h-12 cursor-pointer list-none items-center gap-3 rounded-lg border border-[hsl(var(--border))] bg-[hsl(var(--card))] px-4 text-sm [&::-webkit-details-marker]:hidden">
@@ -75,12 +97,11 @@ export default async function PortfolioPage({ params }: PageProps) {
           <div className="hidden flex-wrap gap-2 md:flex">{filterLinks}</div>
         </nav>
         <p className="mb-4 mt-5 text-sm text-[hsl(var(--muted-foreground))]">{projects.length} {projects.length === 1 ? "project" : "projects"}</p>
-        <section aria-label={active ? industries[active] + " projects" : "All projects"} className="grid gap-6 md:grid-cols-2">
+        <section id="website-projects" aria-label={active ? industries[active] + " projects" : "All projects"} className="grid scroll-mt-28 gap-6 md:grid-cols-2">
           {projects.map((project) => (
             <article key={project.slug} className="overflow-hidden rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--card))]">
               <a
                 href={"/work/" + project.slug}
-                aria-label={"Open live demo for " + project.title}
                 className="group flex h-full flex-col focus-visible:outline-offset-[-3px]"
               >
                 <Image
@@ -110,7 +131,6 @@ export default async function PortfolioPage({ params }: PageProps) {
                 <article key={email.slug} className="overflow-hidden rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--card))]">
                   <a
                     href={"/work/" + email.slug}
-                    aria-label={"Open the " + email.title + " email"}
                     className="group flex h-full flex-col focus-visible:outline-offset-[-3px]"
                   >
                     <Image
@@ -124,6 +144,49 @@ export default async function PortfolioPage({ params }: PageProps) {
                       <h3 className="mt-1 font-display text-2xl font-bold tracking-tight">{email.title}</h3>
                       <p className="mb-4 mt-2 flex-1 leading-relaxed text-[hsl(var(--foreground)/78%)]">{email.desc}</p>
                       <span className="font-semibold underline decoration-[hsl(var(--primary))] underline-offset-4 group-hover:text-[hsl(var(--primary))]">Open the email</span>
+                    </div>
+                  </a>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
+        {active ? null : (
+          <section id="figma-design" aria-labelledby="figma-design-title" className="mt-20 scroll-mt-28">
+            <h2 id="figma-design-title" className="font-display text-3xl font-bold tracking-[-0.03em] md:text-5xl">Figma UI &amp; webforms</h2>
+            <p className="mt-3 max-w-2xl text-base leading-relaxed text-[hsl(var(--foreground)/80%)] md:text-lg">
+              Six responsive Figma concepts across 18 Auto Layout artboards for e-commerce, Klaviyo, and lead-generation teams.
+            </p>
+            <p className="mb-6 mt-1">
+              <a
+                href={FIGMA_DESIGN_SYSTEM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 items-center font-medium underline decoration-[hsl(var(--primary))] underline-offset-4 hover:text-[hsl(var(--primary))]"
+              >
+                Inspect shared components &amp; tokens in Figma
+              </a>
+            </p>
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {figmaProjects.map((item) => (
+                <article key={item.slug} className="overflow-hidden rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--card))]">
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex h-full flex-col focus-visible:outline-offset-[-3px]"
+                  >
+                    <Image
+                      src={"/works/" + item.slug + ".webp"}
+                      alt={item.alt} width={1120} height={700}
+                      sizes="(max-width: 767px) 90vw, (max-width: 1023px) 46vw, 350px"
+                      className="aspect-[8/5] w-full border-b border-[hsl(var(--border))] object-cover object-top"
+                    />
+                    <div className="flex flex-1 flex-col p-5 md:p-6">
+                      <p className="text-sm font-medium text-[hsl(var(--primary))]">{item.label}</p>
+                      <h3 className="mt-1 font-display text-2xl font-bold tracking-tight">{item.title}</h3>
+                      <p className="mb-4 mt-2 flex-1 leading-relaxed text-[hsl(var(--foreground)/78%)]">{item.desc}</p>
+                      <span className="font-semibold underline decoration-[hsl(var(--primary))] underline-offset-4 group-hover:text-[hsl(var(--primary))]">View in Figma</span>
                     </div>
                   </a>
                 </article>

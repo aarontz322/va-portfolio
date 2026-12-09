@@ -40,14 +40,6 @@ const campaignResults = [
 
 const works: Work[] = [
   {
-    category: "leads",
-    platform: "Lead Generation · LinkedIn",
-    title: "LinkedIn Sales Navigator List",
-    desc: "Targeted lead list with name, role, company, email pattern, and LinkedIn URLs. Ready for outreach.",
-    stats: [],
-    image: { src: "/works/Example.webp?v=2", alt: "Fictional athletics outreach list showing school programs, contact roles and outreach signals" },
-  },
-  {
     category: "crm",
     platform: "Outreach · Instantly.ai",
     title: "Email Campaign",
@@ -59,12 +51,30 @@ const works: Work[] = [
     image: { src: "/works/Instantly.webp", alt: "Instantly campaign dashboard showing sent, open rate, reply rate and opportunities" },
   },
   {
+    category: "leads",
+    platform: "Lead Generation · Apollo.io",
+    title: "B2B Prospect Research",
+    desc: "Scraped and verified decision-maker contacts across target industries using Apollo.io and ZoomInfo.",
+    stats: [
+      { value: "500+", label: "Verified Contacts" },
+    ],
+    image: { src: "/works/Example4.webp?v=2", alt: "Fictional investment prospect list showing firms, decision-making roles and investment focus" },
+  },
+  {
     category: "crm",
     platform: "CRM · GoHighLevel",
     title: "GHL Pipeline Setup & Cleanup",
     desc: "Full CRM organization including deduplication, pipeline stage setup, tagging, notes, and task assignment.",
     stats: [],
     image: { src: "/works/GHL Sample.webp?v=2", alt: "Fictional CRM cleanup queue showing each contact’s stage and assigned task" },
+  },
+  {
+    category: "leads",
+    platform: "Lead Generation · LinkedIn",
+    title: "LinkedIn Sales Navigator List",
+    desc: "Targeted lead list with name, role, company, email pattern, and LinkedIn URLs. Ready for outreach.",
+    stats: [],
+    image: { src: "/works/Example.webp?v=2", alt: "Fictional athletics outreach list showing school programs, contact roles and outreach signals" },
   },
   {
     category: "automation",
@@ -83,23 +93,6 @@ const works: Work[] = [
     image: { src: "/works/Airtable Auto.webp", alt: "Social publishing calendar in Airtable showing captions, post types, and scheduled dates" },
   },
   {
-    category: "data",
-    platform: "Data · Excel / Google Sheets",
-    title: "Performance Dashboard & Reports",
-    desc: "Sales performance charts, revenue tracking, and business metrics dashboards, clean enough to hand to a client.",
-    stats: [],
-  },
-  {
-    category: "leads",
-    platform: "Lead Generation · Apollo.io",
-    title: "B2B Prospect Research",
-    desc: "Scraped and verified decision-maker contacts across target industries using Apollo.io and ZoomInfo.",
-    stats: [
-      { value: "500+", label: "Verified Contacts" },
-    ],
-    image: { src: "/works/Example4.webp?v=2", alt: "Fictional investment prospect list showing firms, decision-making roles and investment focus" },
-  },
-  {
     category: "crm",
     platform: "CRM · HubSpot",
     title: "HubSpot Database Cleanup",
@@ -107,6 +100,13 @@ const works: Work[] = [
     stats: [
       { value: "1,000+", label: "Contacts Cleaned" },
     ],
+  },
+  {
+    category: "data",
+    platform: "Data · Excel / Google Sheets",
+    title: "Performance Dashboard & Reports",
+    desc: "Sales performance charts, revenue tracking, and business metrics dashboards, clean enough to hand to a client.",
+    stats: [],
   },
 ];
 
@@ -161,8 +161,9 @@ function PortraitIntro() {
       </div>
       <div className={styles.introLinks}>
         <div className={styles.sampleShortcuts}>
-          <a href="#va-samples">Lead generation &amp; CRM samples</a>
-          <a href="#work-card-list">Skip to website projects</a>
+          <a href="#va-samples">VA, leads &amp; CRM samples</a>
+          <a href="#work-card-list">Website projects</a>
+          <Link href="/portfolio#figma-design">Figma UI &amp; Klaviyo</Link>
         </div>
         <p>Scroll to explore <span aria-hidden="true">↓</span></p>
       </div>
@@ -218,6 +219,32 @@ function OtherWorkSamples() {
             </button>
           ))}
         </div>
+
+        {/* Campaign result cards */}
+        {(active === "all" || active === "crm") && <>
+        <h3 className="font-display font-bold text-base mt-2 mb-2">Campaign results</h3>
+        <p className="text-sm text-[hsl(var(--muted-foreground))] mb-5 max-w-2xl">
+          Cold email campaigns I ran in Instantly.ai. Pipeline value is Instantly&apos;s own estimate, not closed revenue.
+        </p>
+        <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 list-none mb-12">
+          {campaignResults.map((r) => (
+            <li key={r.src} data-work-card="">
+              <a
+                href={r.src}
+                className="group/result relative block aspect-[4/5] overflow-hidden rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--muted))] transition-colors hover:border-[hsl(var(--primary)/60%)]"
+              >
+                <Image
+                  src={r.src}
+                  alt={r.alt}
+                  fill
+                  sizes="(max-width: 640px) 45vw, (max-width: 1024px) 30vw, 215px"
+                  className="object-cover transition-transform duration-300 group-hover/result:scale-105"
+                />
+              </a>
+            </li>
+          ))}
+        </ul>
+        </>}
 
         <div className={`grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 ${styles.cardGrid}`}>
           <AnimatePresence initial={false} mode="popLayout">
@@ -280,32 +307,6 @@ function OtherWorkSamples() {
           </AnimatePresence>
         </div>
 
-        {/* Campaign result cards */}
-        {(active === "all" || active === "crm") && <>
-        <h3 className="font-display font-bold text-base mt-14 mb-2">Campaign results</h3>
-        <p className="text-sm text-[hsl(var(--muted-foreground))] mb-5 max-w-2xl">
-          Cold email campaigns I ran in Instantly.ai. Pipeline value is Instantly&apos;s own estimate, not closed revenue.
-        </p>
-        <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 list-none">
-          {campaignResults.map((r) => (
-            <li key={r.src} data-work-card="">
-              <a
-                href={r.src}
-                className="group/result relative block aspect-[4/5] overflow-hidden rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--muted))] transition-colors hover:border-[hsl(var(--primary)/60%)]"
-              >
-                <Image
-                  src={r.src}
-                  alt={r.alt}
-                  fill
-                  sizes="(max-width: 640px) 45vw, (max-width: 1024px) 30vw, 215px"
-                  className="object-cover transition-transform duration-300 group-hover/result:scale-105"
-                />
-              </a>
-            </li>
-          ))}
-        </ul>
-        </>}
-
         {/* Extra screenshots */}
         {moreSamples.some(s => active === "all" || s.category === active) && <>
         <h3 className="font-display font-bold text-base mt-14 mb-5">More samples</h3>
@@ -341,7 +342,12 @@ export function WorksSection() {
         {!!websites.length && <>
           <div className={styles.cardHeader}>
             <h2 className="font-display font-bold text-3xl md:text-5xl tracking-[-0.03em]">Website projects</h2>
-            <p><Link href="/portfolio" className="text-[hsl(var(--muted-foreground))] underline underline-offset-4 hover:text-[hsl(var(--foreground))]">Browse by industry</Link></p>
+            <p className="flex flex-wrap gap-x-5 gap-y-1">
+              <Link href="/portfolio" className="min-h-11 inline-flex items-center text-[hsl(var(--muted-foreground))] underline underline-offset-4 hover:text-[hsl(var(--foreground))]">Browse by industry</Link>
+              <Link href="/portfolio#email-design" className="min-h-11 inline-flex items-center text-[hsl(var(--muted-foreground))] underline underline-offset-4 hover:text-[hsl(var(--foreground))]">Email design</Link>
+              <Link href="/portfolio#figma-design" className="min-h-11 inline-flex items-center text-[hsl(var(--muted-foreground))] underline underline-offset-4 hover:text-[hsl(var(--foreground))]">Figma UI &amp; webforms</Link>
+              <a href="#va-samples" className="min-h-11 inline-flex items-center text-[hsl(var(--muted-foreground))] underline underline-offset-4 hover:text-[hsl(var(--foreground))]">VA &amp; CRM samples</a>
+            </p>
           </div>
           <WebsiteGrid projects={websites} />
         </>}

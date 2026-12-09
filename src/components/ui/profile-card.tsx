@@ -1,13 +1,11 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { 
   Mail, 
   Briefcase, 
   ArrowUpRight, 
-  Clock, 
-  Globe,
 } from "lucide-react";
 import { FaFacebook, FaLinkedin } from "react-icons/fa";
 import { SiUpwork } from "react-icons/si";
@@ -50,14 +48,10 @@ export function ProfileCard({
   calendlyLink = "#contact",
 }: ProfileCardProps) {
   const [mounted, setMounted] = useState(false);
-  const [currentTime, setCurrentTime] = useState(new Date());
   const [copied, setCopied] = useState(false);
-  const [hoveredButton, setHoveredButton] = useState<string | null>(null);
 
   useEffect(() => {
     setMounted(true);
-    const timer = setInterval(() => setCurrentTime(new Date()), 1000);
-    return () => clearInterval(timer);
   }, []);
 
   const handleCopy = () => {
@@ -77,12 +71,6 @@ export function ProfileCard({
     busy: "Currently booked",
     away: "Away / Resting",
   }[status];
-
-  const timeText = currentTime.toLocaleTimeString([], {
-    hour: "2-digit",
-    minute: "2-digit",
-    second: "2-digit",
-  });
 
   if (!mounted) return null;
 
@@ -187,8 +175,6 @@ export function ProfileCard({
             <motion.div
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              onHoverStart={() => setHoveredButton("hire")}
-              onHoverEnd={() => setHoveredButton(null)}
             >
               <Button
                 className="relative h-14 w-full overflow-hidden rounded-lg bg-[hsl(var(--primary))] font-semibold text-[hsl(var(--primary-foreground))] shadow-lg transition-[transform,box-shadow,border-color,background-color,color,opacity] hover:shadow-xl hover:bg-[hsl(var(--primary)/88%)] border-none"
@@ -197,7 +183,7 @@ export function ProfileCard({
                 <a href={calendlyLink} target={calendlyLink.startsWith("http") ? "_blank" : "_self"} rel="noopener noreferrer">
                   <span className="relative z-10 flex items-center justify-center gap-2">
                     Book a Free Call
-                    <ArrowUpRight className="h-4 w-4" />
+                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </span>
                 </a>
               </Button>
@@ -212,7 +198,7 @@ export function ProfileCard({
                 variant="outline"
                 className="h-14 w-full rounded-lg border-white/20 bg-white/5 font-semibold text-white backdrop-blur-sm transition-[transform,box-shadow,border-color,background-color,color,opacity] hover:bg-white/10 hover:border-white/30"
               >
-                <Mail className="mr-2 h-5 w-5" />
+                <Mail className="mr-2 h-5 w-5" aria-hidden="true" />
                 {copied ? "Email Copied!" : "Copy Email"}
               </Button>
             </motion.div>
@@ -235,7 +221,7 @@ export function ProfileCard({
                 className="rounded-full bg-white/5 p-3 text-gray-400 backdrop-blur-sm transition-[transform,box-shadow,border-color,background-color,color,opacity] hover:bg-white/10 hover:text-white"
                 aria-label={label}
               >
-                <Icon className="h-5 w-5" />
+                <Icon className="h-5 w-5" aria-hidden="true" />
               </motion.a>
             ))}
           </div>
