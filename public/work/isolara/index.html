@@ -31,17 +31,22 @@
     </div>
   </header>
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">The coast,<br><em>at your pace.</em></h1>
-        <p class="intro">A villa above the sea. A driver for the coastal road, a table for the evening, and whole afternoons to call your own.</p>
-        <div class="hero-actions"><a class="button ivory" href="#itinerary">Explore the itinerary</a><a class="film-link" href="#film"><span class="play-icon" aria-hidden="true"></span>Watch the film</a></div>
+    <section class="hero-scroll" id="hero-scroll" aria-labelledby="hero-title">
+      <div class="hero-stage" id="hero-stage">
+        <img class="hero-layer hero-bg" src="/work/isolara/assets/coast-hero-16x9.webp" alt="A sunlit white coastal villa with an infinity pool above a turquoise Mediterranean bay" fetchpriority="high" width="1576" height="887">
+        <video id="hero-video" class="hero-layer hero-video" data-src="/work/isolara/assets/video/coast-hero-loop.mp4" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true"></video>
+        <div class="hero-title-wrap" id="hero-title-wrap">
+          <p class="hero-kicker" aria-hidden="true">ISOLARA Private Journeys</p>
+          <h1 id="hero-title">The coast,<br><em>at your pace.</em></h1>
+        </div>
+        <img class="hero-layer hero-fg" id="hero-fg" src="/work/isolara/assets/coast-hero-fg.webp" alt="" width="1576" height="887" aria-hidden="true">
+        <div class="hero-veil" id="hero-veil" aria-hidden="true"></div>
+        <div class="hero-front-panel" id="hero-front-panel">
+          <p class="intro">A villa above the sea. A driver for the coastal road, a table for the evening, and whole afternoons to call your own.</p>
+          <div class="hero-actions"><a class="button ivory" href="#itinerary">Explore the itinerary</a><a class="film-link" href="#film"><span class="play-icon" aria-hidden="true"></span>Watch the film</a></div>
+        </div>
+        <div class="hero-scroll-hint" id="hero-scroll-hint" aria-hidden="true">Scroll to reveal <span aria-hidden="true">↓</span></div>
       </div>
-      <figure class="hero-photo">
-        <picture><source media="(max-width:660px)" srcset="/work/isolara/assets/villa.webp">
-        <img src="/work/isolara/assets/coast-hero.webp" alt="A white villa and green headland above a turquoise bay" fetchpriority="high">
-        </picture>
-      </figure>
     </section>
     <section id="itinerary" class="itinerary section-wrap" aria-labelledby="itinerary-title">
       <div class="section-heading">
@@ -66,6 +71,7 @@
       <div class="itinerary-grid">
         <figure class="itinerary-picture">
           <img id="day-photo" src="/work/isolara/assets/villa.webp" alt="A pool on the villa terrace overlooking the sea" width="720" height="1280" loading="lazy">
+          <video id="day-video" class="day-video" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true"></video>
           <figcaption id="day-caption">At the villa terrace</figcaption>
         </figure>
         <div class="day-list">
