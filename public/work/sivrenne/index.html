@@ -1,78 +1,221 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1b1f4b">
-<title>SIVRENNE | The Fold Collection</title><meta name="description" content="Explore three sculptural jewelry pieces from SIVRENNE and see how the Fold Pendant sits with three different necklines.">
-<link rel="icon" type="image/svg+xml" href="/work/sivrenne/assets/mark.svg">
-<link rel="stylesheet" href="/work/sivrenne/site.css"><script src="/work/sivrenne/site.js" defer></script>
-<meta name="robots" content="noindex,follow">
-<link rel="canonical" href="https://portfolio.kotsaaron.com/work/sivrenne">
-<link rel="stylesheet" href="/work/demo-context.css">
-</head><body id="top">
-<a class="skip" href="#main">Skip to content</a>
-  <aside class="demo-context" aria-label="About this project"><a href="/portfolio">← Aaron’s gallery</a><div class="demo-context-actions"><span>Fictional jewelry studio</span><a class="demo-context-cta" href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call →</a></div></aside>
-<header class="topbar"><div class="bar-inner">
-  <a class="brand" href="/work/sivrenne" aria-label="SIVRENNE home"><img src="/work/sivrenne/assets/sivrenne-wordmark.png" alt="SIVRENNE" width="816" height="168"></a>
-  <nav aria-label="Main navigation"><a href="/work/sivrenne#collection">Collection</a><a href="/work/sivrenne#film">Campaign film</a><a href="/work/sivrenne#styling">Styling guide</a></nav>
-  <button class="bag-open" type="button" aria-haspopup="dialog"><span class="bag-icon" aria-hidden="true"></span>Bag (<span data-count>0</span>)</button>
-</div></header>
-<main id="main">
-<section class="hero-scroll" id="hero-scroll" aria-labelledby="hero-title">
-  <div class="hero-stage" id="hero-stage">
-    <img class="hero-layer hero-bg" src="/work/sivrenne/assets/campaign-hero-16x9.webp" alt="The Fold Pendant on midnight indigo silk." fetchpriority="high" width="1760" height="990">
-    <video id="hero-video" class="hero-layer hero-video" data-src="/work/sivrenne/assets/video/campaign-hero-loop.mp4" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true"></video>
-    <div class="hero-title-wrap" id="hero-title-wrap">
-      <p class="eyebrow">The Fold Collection</p>
-      <h1 id="hero-title">A fold in <em>silver.</em></h1>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b1f4b">
+  <title>SIVRENNE | The Fold Collection</title>
+  <meta name="description" content="Explore three sculptural silver pieces from SIVRENNE and see how the Fold Pendant sits with three different necklines.">
+  <link rel="icon" type="image/svg+xml" href="/work/sivrenne/assets/mark.svg">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://portfolio.kotsaaron.com/work/sivrenne">
+  <link rel="stylesheet" href="/work/shared/kiro-scroll-engine.css">
+  <link rel="stylesheet" href="/work/sivrenne/theme.css">
+  <script src="/work/shared/kiro-scroll-engine.js" defer></script>
+  <script src="/work/sivrenne/app.js" defer></script>
+</head>
+<body>
+  <div id="stage-loader" class="stage-loader" aria-hidden="true">
+    <span class="loader-wordmark">SIVRENNE</span>
+  </div>
+
+  <header class="corner-nav" data-tone="dark" inert aria-hidden="true">
+    <button type="button" class="corner-brand" id="nav-top-btn" aria-label="SIVRENNE, back to top">SIVRENNE</button>
+    <div class="corner-actions">
+      <button type="button" class="corner-btn corner-btn-primary" data-open-dialog="bag-dialog" aria-haspopup="dialog">Bag (<span data-bag-count>0</span>)</button>
+      <a class="corner-btn corner-btn-secondary" href="/portfolio">Gallery</a>
     </div>
-    <img class="hero-layer hero-fg-img" id="hero-fg-img" src="/work/sivrenne/assets/campaign-pendant-fg.webp" alt="" width="1760" height="990" aria-hidden="true">
-    <video id="hero-fg-video" class="hero-layer hero-fg-video" data-src="/work/sivrenne/assets/video/campaign-hero-loop.mp4" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true"></video>
-    <div class="hero-veil" id="hero-veil" aria-hidden="true"></div>
-    <div class="hero-front-panel" id="hero-front-panel">
-      <p>One crease runs through a pendant, a cuff, and a pair of studs. Turn a piece and the light moves with it.</p>
-      <a class="hero-cta" href="#collection">Explore the collection <span aria-hidden="true">↓</span></a>
+  </header>
+
+  <main id="stage" class="stage" aria-label="SIVRENNE Fold Collection showcase">
+    <div class="world" id="world">
+      <!-- Scene 1: Midnight Silk Arrival -->
+      <section class="scene" id="scene-1" data-scene="1" data-nav-tone="dark" data-cover-fade="transition" aria-label="The Fold Collection introduction">
+        <img class="layer z-scene" src="/work/sivrenne/assets/campaign-hero-16x9.webp" alt="The Fold Pendant resting on midnight indigo silk" width="1760" height="990">
+        <video class="layer z-scene-video" data-src="/work/sivrenne/assets/video/campaign-hero-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 2: Three Sculptural Pieces -->
+      <section class="scene" id="scene-2" data-scene="2" data-transition="wipe-left" data-nav-tone="light" aria-label="Pendant, cuff, and studs triptych">
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+        <div class="layer z-mid siv-triptych-stage" aria-hidden="true">
+          <div class="siv-triptych">
+            <div class="siv-triptych-card">
+              <div class="siv-triptych-media">
+                <img src="/work/sivrenne/assets/pendant.webp" alt="" width="1000" height="1000">
+                <video class="siv-loop-video" data-siv-loop data-src="/work/sivrenne/assets/video/pendant-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              </div>
+              <div class="siv-triptych-meta"><strong>Fold Pendant</strong><span>$145</span></div>
+            </div>
+            <div class="siv-triptych-card">
+              <div class="siv-triptych-media">
+                <img src="/work/sivrenne/assets/cuff.webp" alt="" width="1000" height="1000">
+                <video class="siv-loop-video" data-siv-loop data-src="/work/sivrenne/assets/video/cuff-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              </div>
+              <div class="siv-triptych-meta"><strong>Fold Cuff</strong><span>$185</span></div>
+            </div>
+            <div class="siv-triptych-card">
+              <div class="siv-triptych-media">
+                <img src="/work/sivrenne/assets/studs.webp" alt="" width="1000" height="1000">
+                <video class="siv-loop-video" data-siv-loop data-src="/work/sivrenne/assets/video/studs-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              </div>
+              <div class="siv-triptych-meta"><strong>Fold Studs</strong><span>$95</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scene 3: Z-Sandwich Depth Stage (prime at p=0.55) -->
+      <section class="scene" id="scene-3" data-scene="3" data-transition="split" data-nav-tone="dark" data-cover-fade="never" aria-label="SIVRENNE Z-depth pendant study">
+        <img class="layer z-scene" src="/work/sivrenne/assets/campaign-hero-16x9.webp" alt="Midnight indigo silk folds behind the SIVRENNE wordmark" width="1760" height="990">
+        <video class="layer z-scene-video" id="s3-bg-video" data-src="/work/sivrenne/assets/video/campaign-hero-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="cover-wrap">
+          <p class="cover-kicker">The Fold Collection</p>
+          <h2 class="cover-title">SIVRENNE</h2>
+        </div>
+        <img class="layer z-near" src="/work/sivrenne/assets/campaign-pendant-fg.webp" alt="" width="1760" height="990" aria-hidden="true">
+        <video class="layer z-fg-video" id="s3-fg-video" data-src="/work/sivrenne/assets/video/campaign-hero-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+      </section>
+
+      <!-- Scene 4: Closing Studio Sanctuary (prime at p=0.96) -->
+      <section class="scene" id="scene-4" data-scene="4" data-transition="wipe-up" data-finale="nightfall" data-nav-tone="dark" aria-label="SIVRENNE studio actions">
+        <img class="layer z-scene" src="/work/sivrenne/assets/campaign.webp" alt="Fold Pendant on deep indigo satin" width="1760" height="1174">
+      </section>
     </div>
-    <div class="hero-scroll-hint" id="hero-scroll-hint" aria-hidden="true">Scroll to reveal <span aria-hidden="true">↓</span></div>
-  </div>
-</section>
-<section class="collection section" id="collection" aria-labelledby="collection-title">
-  <div class="section-head"><h2 id="collection-title">The collection</h2><a class="underlink" href="#styling">See how to wear it <span aria-hidden="true">↗</span></a></div>
-  <div class="cards">
-    <a class="card" href="/work/sivrenne/fold-pendant.html"><div class="card-photo"><img src="/work/sivrenne/assets/pendant.webp" alt="Fold Pendant, polished silver tone" width="900" height="900" loading="lazy"><video class="card-video" data-src="/work/sivrenne/assets/video/pendant-loop.mp4" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true"></video></div><div class="card-line"><h3>Fold Pendant</h3><span class="card-arrow" aria-hidden="true">↗</span></div><p>A soft oval on a fine chain.</p><p class="card-price">$145 <span>USD · Demo price</span></p></a>
-    <a class="card" href="/work/sivrenne/fold-cuff.html"><div class="card-photo"><img src="/work/sivrenne/assets/cuff.webp" alt="Fold Cuff, polished silver tone" width="900" height="900" loading="lazy"><video class="card-video" data-src="/work/sivrenne/assets/video/cuff-loop.mp4" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true"></video></div><div class="card-line"><h3>Fold Cuff</h3><span class="card-arrow" aria-hidden="true">↗</span></div><p>A broad curve with an open back.</p><p class="card-price">$185 <span>USD · Demo price</span></p></a>
-    <a class="card" href="/work/sivrenne/fold-studs.html"><div class="card-photo"><img src="/work/sivrenne/assets/studs.webp" alt="Fold Studs, polished silver tone" width="900" height="900" loading="lazy"><video class="card-video" data-src="/work/sivrenne/assets/video/studs-loop.mp4" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true"></video></div><div class="card-line"><h3>Fold Studs</h3><span class="card-arrow" aria-hidden="true">↗</span></div><p>Two small folds that sit close to the ear.</p><p class="card-price">$95 per pair <span>USD · Demo price</span></p></a>
-  </div>
-</section>
-<section class="film" id="film" aria-labelledby="film-title">
-  <div class="film-intro">
-    <p class="eyebrow">Campaign film</p>
-    <h2 id="film-title">The fold in <em>motion.</em></h2>
-    <p>Watch how the pendant catches the light as our model turns, and see the same fold on the cuff and studs.</p>
-    <div class="film-actions">
-      <button class="hero-cta" type="button" data-film-sound aria-controls="fold-film" hidden>Play with sound <span aria-hidden="true">▷</span></button>
-      <a class="underlink" href="/work/sivrenne/fold-pendant.html">View the Fold Pendant <span aria-hidden="true">↗</span></a>
+
+    <div class="copy-stage">
+      <article class="scene-copy copy-left copy-light" id="copy-1" data-copy-scene="1">
+        <p class="scene-eyebrow">The Fold Collection</p>
+        <h1>A fold in silver.</h1>
+        <p>One crease runs through a pendant, a cuff, and a pair of studs. Turn a piece and the light moves with it.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-scroll-to="0.34">Explore the collection</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="film-dialog">Campaign film</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-left copy-dark" id="copy-2" data-copy-scene="2" inert aria-hidden="true">
+        <p class="scene-eyebrow">Three Sculpted Forms</p>
+        <h2>Pendant, cuff, and studs.</h2>
+        <p>Inspect each polished silver-tone piece, switch between product and worn views, or compare how the pendant frames three necklines.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-accent" data-open-dialog="collection-dialog">Inspect pieces</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="styling-dialog">Neckline styling guide</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-bottom-left copy-light copy-card" id="copy-3" data-copy-scene="3" inert aria-hidden="true">
+        <p class="scene-eyebrow">Fold Pendant · $145</p>
+        <h2>Light across the crease</h2>
+        <p>A diagonal ridge divides a softly rounded oval into two reflective planes on a fine cable chain.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="styling-dialog">Try three necklines</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-center copy-light" id="copy-4" data-copy-scene="4" inert aria-hidden="true">
+        <p class="scene-eyebrow">Studio Preview</p>
+        <h2>Wear the Fold Collection.</h2>
+        <p>Examine each piece up close, test how the pendant sits across necklines, or watch the studio film with sound.</p>
+        <div class="finale-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="collection-dialog">Browse &amp; add to bag</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="styling-dialog">Styling guide</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="film-dialog">Campaign film</button>
+        </div>
+        <div class="finale-meta">
+          <a href="/portfolio">Back to Aaron's gallery</a>
+          <a href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call</a>
+        </div>
+      </article>
     </div>
-  </div>
-  <figure class="film-frame">
-    <video id="fold-film" controls muted playsinline preload="metadata" poster="/work/sivrenne/assets/sivrenne-model-poster.webp" aria-label="The Fold Collection campaign film" aria-describedby="film-disclosure" width="1080" height="1920">
-      <source src="/work/sivrenne/assets/sivrenne-fold-film-v3.mp4" type="video/mp4">
-      <a href="/work/sivrenne/assets/sivrenne-fold-film-v3.mp4">Open the campaign film</a>
-    </video>
-    <figcaption id="film-disclosure">Concept ad, AI generated. Brand and presenter are fictional.</figcaption>
-  </figure>
-</section>
-<section class="styling section" id="styling" aria-labelledby="style-title">
-  <div class="style-intro"><p class="eyebrow">The styling guide</p><h2 id="style-title">One pendant.<br><em>Three necklines.</em></h2>
-    <p>The neckline changes what frames the silver. Try each look to see where the pendant falls.</p>
-    <fieldset class="looks"><legend>Choose a neckline</legend><div>
-      <label><input type="radio" name="look" value="crew" checked><span>Crew neck</span></label>
-      <label><input type="radio" name="look" value="vneck"><span>V neck</span></label>
-      <label><input type="radio" name="look" value="collar"><span>Open collar</span></label>
-    </div></fieldset>
-    <p class="style-note" id="look-note" aria-live="polite">The dark knit gives the pendant a solid backdrop and leaves its outline easy to see.</p>
-    <a class="underlink" href="/work/sivrenne/fold-pendant.html">View the Fold Pendant <span aria-hidden="true">↗</span></a>
-  </div>
-  <figure class="style-image"><img id="look-photo" src="/work/sivrenne/assets/crew.webp" alt="The Fold Pendant worn over a dark crew neck." width="800" height="1000" loading="lazy"></figure>
-</section>
-</main>
-<footer><a class="brand" href="/work/sivrenne" aria-label="SIVRENNE home"><img src="/work/sivrenne/assets/sivrenne-wordmark.png" alt="SIVRENNE" width="816" height="168"></a><p><a href="/portfolio">Portfolio concept by Aaron Novicio.</a> Fictional jewelry studio. AI generated photography.</p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
-</body></html>
+  </main>
+
+  <div id="scroll-track" class="scroll-track" aria-hidden="true"></div>
+
+  <!-- Collection Inspector Dialog -->
+  <dialog id="collection-dialog" class="modal" closedby="any" aria-labelledby="collection-dialog-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="collection-dialog-title">The Fold Collection</h2>
+        <button type="button" class="modal-close" data-close-dialog="collection-dialog" aria-label="Close collection inspector" autofocus>Close</button>
+      </div>
+      <div class="piece-tabs" role="tablist" aria-label="Select jewelry piece">
+        <button type="button" class="piece-tab" role="tab" data-piece-tab="pendant" aria-selected="true">Fold Pendant</button>
+        <button type="button" class="piece-tab" role="tab" data-piece-tab="cuff" aria-selected="false">Fold Cuff</button>
+        <button type="button" class="piece-tab" role="tab" data-piece-tab="studs" aria-selected="false">Fold Studs</button>
+      </div>
+      <div class="piece-preview">
+        <img id="inspector-photo" src="/work/sivrenne/assets/pendant.webp" alt="Fold Pendant, polished silver tone" width="1000" height="1000">
+      </div>
+      <div class="piece-view-row" role="group" aria-label="Piece photograph angle">
+        <button type="button" class="choice-chip" data-angle="product" aria-pressed="true">Product view</button>
+        <button type="button" class="choice-chip" data-angle="worn" aria-pressed="false">On the model</button>
+      </div>
+      <p id="inspector-desc" class="modal-note">A diagonal ridge divides a softly rounded oval into two reflective planes on a fine cable chain.</p>
+      <div class="piece-footer-bar">
+        <div class="piece-price-tag"><span id="inspector-price">$145</span><small id="inspector-unit">USD · Demo price</small></div>
+        <button type="button" id="inspector-add" class="modal-submit">Add to bag +</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Neckline Styling Guide Dialog -->
+  <dialog id="styling-dialog" class="modal" closedby="any" aria-labelledby="styling-dialog-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="styling-dialog-title">One pendant. Three necklines.</h2>
+        <button type="button" class="modal-close" data-close-dialog="styling-dialog" aria-label="Close styling guide" autofocus>Close</button>
+      </div>
+      <div class="piece-view-row" role="radiogroup" aria-label="Choose a neckline">
+        <button type="button" class="choice-chip" role="radio" data-look="crew" aria-checked="true">Crew neck</button>
+        <button type="button" class="choice-chip" role="radio" data-look="vneck" aria-checked="false">V neck</button>
+        <button type="button" class="choice-chip" role="radio" data-look="collar" aria-checked="false">Open collar</button>
+      </div>
+      <div class="styling-preview">
+        <img id="look-photo" src="/work/sivrenne/assets/crew.webp" alt="The Fold Pendant resting over a midnight indigo crew neck." width="820" height="1024">
+      </div>
+      <p id="look-note" class="modal-note" aria-live="polite">The dark knit gives the pendant a solid backdrop and leaves its outline easy to see.</p>
+    </div>
+  </dialog>
+
+  <!-- Campaign Film Dialog -->
+  <dialog id="film-dialog" class="modal" closedby="any" aria-labelledby="film-dialog-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="film-dialog-title">The fold in motion</h2>
+        <button type="button" class="modal-close" data-close-dialog="film-dialog" aria-label="Close campaign film" autofocus>Close</button>
+      </div>
+      <p class="modal-note">Concept ad, AI generated. Brand and presenter are fictional.</p>
+      <video id="fold-film" class="modal-video portrait-video" controls muted playsinline preload="metadata" poster="/work/sivrenne/assets/sivrenne-model-poster.webp" aria-label="The Fold Collection campaign film" width="1080" height="1920">
+        <source src="/work/sivrenne/assets/sivrenne-fold-film-v3.mp4" type="video/mp4">
+        <a href="/work/sivrenne/assets/sivrenne-fold-film-v3.mp4">Open the campaign film</a>
+      </video>
+      <div class="modal-actions-row">
+        <button type="button" id="film-sound-btn" class="modal-submit">Play with sound</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Shopping Bag Dialog -->
+  <dialog id="bag-dialog" class="modal" closedby="any" aria-labelledby="bag-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="bag-title">Your bag</h2>
+        <button type="button" class="modal-close" data-close-dialog="bag-dialog" aria-label="Close bag" autofocus>Close</button>
+      </div>
+      <p id="bag-empty" class="modal-note">Your bag is empty. Inspect the Fold Pendant, Cuff, or Studs to add pieces.</p>
+      <div id="bag-items" class="bag-items"></div>
+      <div id="bag-summary" hidden>
+        <div class="bag-subtotal">
+          <span>Subtotal (USD)</span>
+          <strong id="bag-subtotal">$0</strong>
+        </div>
+        <p class="modal-note">Demo prices. No orders or payments are taken.</p>
+      </div>
+      <p id="bag-live" class="sr-only" role="status"></p>
+      <button type="button" class="modal-submit" data-open-dialog="collection-dialog">Browse collection</button>
+    </div>
+  </dialog>
+</body>
+</html>

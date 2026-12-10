@@ -1,0 +1,172 @@
+@font-face {
+  font-family: "Desk Sans";
+  src: url("./assets/fonts/dm-sans-normal-400-900.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Desk Serif";
+  src: url("./assets/fonts/literata-normal-400.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --bg: #eef0ea;
+  --ink: #193038;
+  --muted: #536259;
+  --surface: #f7f5f0;
+  --surface-ink: #293d35;
+  --surface-muted: #536259;
+  --surface-border: #b9c0b4;
+  --accent: #1f4842;
+  --accent-ink: #f7f5f0;
+
+  --display-font: "Desk Serif", Georgia, serif;
+  --body-font: "Desk Sans", system-ui, sans-serif;
+  --mono-font: "Desk Sans", system-ui, sans-serif;
+
+  --light-ink: #f7f5f0;
+  --light-scrim: rgba(21, 40, 36, 0.86);
+  --dark-ink: #193038;
+  --dark-scrim: rgba(247, 245, 240, 0.92);
+  --copy-card-bg: rgba(21, 40, 36, 0.78);
+  --copy-card-dark-bg: rgba(247, 245, 240, 0.88);
+
+  --nav-light-ink: #193038;
+  --nav-dark-ink: #f7f5f0;
+  --nav-btn-primary-bg: #1f4842;
+  --nav-btn-primary-fg: #f7f5f0;
+  --nav-btn-primary-border: #1f4842;
+  --nav-btn-secondary-bg: rgba(247, 245, 240, 0.94);
+  --nav-btn-secondary-fg: #193038;
+  --nav-btn-secondary-border: rgba(31, 72, 66, 0.28);
+
+  --cover-top: 29%;
+  --cover-size: clamp(3.6rem, min(14.5vw, 22dvh), 14rem);
+  --cover-weight: 400;
+  --cover-tracking: 0.03em;
+  --cover-color: #193038;
+  --cover-shadow: 0 8px 26px rgba(238, 240, 234, 0.72);
+  --cover-kicker-fg: #193038;
+  --cover-kicker-bg: rgba(247, 245, 240, 0.88);
+  --cover-kicker-border: rgba(25, 48, 56, 0.22);
+
+  --finale-bg: #152824;
+  --nightfall-color: rgba(15, 30, 28, 0.56);
+  --cta-primary-bg: #f7f5f0;
+  --cta-primary-fg: #193038;
+  --cta-primary-border: #f7f5f0;
+  --cta-outline-bg: rgba(24, 52, 47, 0.8);
+  --cta-outline-fg: #f7f5f0;
+  --cta-outline-border: rgba(247, 245, 240, 0.62);
+
+  --modal-bg: #f7f5f0;
+  --modal-ink: #293d35;
+  --modal-muted: #536259;
+  --modal-border: #b9c0b4;
+  --field-bg: #ffffff;
+  --field-ink: #293d35;
+  --focus-ring: #b45319;
+}
+
+.scene-copy h1 em,
+.scene-copy h2 em,
+.modal-head h2 em {
+  font-style: normal;
+  color: #2f8f83;
+}
+
+#copy-4 h2 em,
+#copy-3 h2 em {
+  color: #a9e0d3;
+}
+
+.scrim-shore {
+  background: linear-gradient(90deg, rgba(247, 245, 240, 0.86) 0%, rgba(247, 245, 240, 0.45) 45%, transparent 78%);
+}
+
+.scrim-nook {
+  background: linear-gradient(90deg, rgba(247, 245, 240, 0.84) 0%, rgba(247, 245, 240, 0.36) 44%, transparent 76%);
+}
+
+.scrim-lantern {
+  background: linear-gradient(180deg, rgba(16, 30, 28, 0.56) 0%, rgba(16, 30, 28, 0.24) 50%, rgba(16, 30, 28, 0.62) 100%);
+}
+
+.checklist-fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.checklist-fieldset legend {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 0.65rem 0.25rem;
+  border-top: 1px solid #cbd2c8;
+  cursor: pointer;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.check-item input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.15rem;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+}
+
+.planner-footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.planner-count {
+  font-size: 0.85rem;
+  color: var(--modal-muted);
+}
+
+.notes-output-list {
+  margin: 0.75rem 0 1rem;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+}
+
+.btn-secondary-inline {
+  min-height: 44px;
+  padding: 0.45rem 0.95rem;
+  border: 1px solid var(--modal-border);
+  border-radius: 6px;
+  background: #ffffff;
+  color: var(--modal-ink);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 820px) {
+  .cover-title {
+    font-size: clamp(2.15rem, 10.6vw, 4.6rem);
+    top: 30%;
+  }
+  .cover-kicker {
+    top: calc(30% - clamp(2.6rem, 8dvh, 4.4rem));
+  }
+}

@@ -3,77 +3,244 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#191d20">
-  <meta name="description" content="Follow an aluminum bracket from CNC machining to batch inspection and prepare a drawing brief. A fictional manufacturing portfolio project.">
-  <title>Corvane Precision | CNC machining and inspection</title>
+  <meta name="theme-color" content="#15181b">
+  <meta name="description" content="Follow an aluminum aerospace bracket from 5-axis CNC milling to granite CMM inspection and build a tolerance RFQ brief with Corvane Precision.">
+  <title>Corvane Precision | CNC Machining &amp; Metrology</title>
   <link rel="icon" href="/work/corvane-precision/assets/corvane-mark.png">
+  <link rel="canonical" href="https://portfolio.kotsaaron.com/work/corvane-precision">
+  <meta name="robots" content="noindex,follow">
   <link rel="stylesheet" href="/work/corvane-precision/assets/type.css">
-  <link rel="stylesheet" href="/work/corvane-precision/site.css">
+  <link rel="stylesheet" href="/work/shared/kiro-scroll-engine.css">
+  <link rel="stylesheet" href="/work/corvane-precision/theme.css">
+  <script src="/work/shared/kiro-scroll-engine.js" defer></script>
   <script src="/work/corvane-precision/download.js" defer></script>
-  <script src="/work/corvane-precision/site.js" defer></script>
-<meta name="robots" content="noindex,follow">
-<link rel="canonical" href="https://portfolio.kotsaaron.com/work/corvane-precision">
-<link rel="stylesheet" href="/work/demo-context.css">
+  <script src="/work/corvane-precision/app.js" defer></script>
 </head>
-<body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <aside class="demo-context" aria-label="About this project"><a href="/portfolio">← Aaron’s gallery</a><div class="demo-context-actions"><span>Fictional manufacturer</span><a class="demo-context-cta" href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call →</a></div></aside>
-  <header class="mast"><div class="wrap mast-inner">
-    <a href="#top" class="logo" aria-label="Corvane Precision home"><img src="/work/corvane-precision/assets/corvane-logo.png" width="228" height="89" alt="Corvane Precision"></a>
-    <nav aria-label="Main navigation"><a href="#capabilities">Capabilities</a><a href="#film">Shop film</a><a class="nav-quote" href="#rfq">Drawing brief</a></nav>
-  </div></header>
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <figure class="hero-picture"><img src="/work/corvane-precision/assets/mill.webp" width="720" height="1280" alt="A spiral end mill cuts a pocket in an aluminum block as coolant runs over the tool." fetchpriority="high"><figcaption>End mill / aluminum stock</figcaption></figure>
-      <div class="wrap hero-inner"><div class="hero-copy">
-        <p class="kicker light">CNC machining &amp; inspection</p>
-        <h1 id="hero-title">Machined to<br>your print<span>.</span></h1>
-        <p class="lead">From the first cut to the last inspection, your drawing guides the work. Each batch ships with its inspection report.</p>
-        <div class="actions"><a class="button orange" href="#rfq">Build a drawing brief</a><a class="film-link" href="#film"><i aria-hidden="true"></i>Watch the shop film</a></div>
-      </div></div>
-    </section>
-    <section id="capabilities" class="wrap section process" aria-labelledby="process-title">
-      <div class="section-head"><div><p class="kicker">Shop capabilities</p><h2 id="process-title">From mill to shipment.</h2></div><a class="doc-link" href="/work/corvane-precision/assets/Corvane-Precision-Capabilities.pdf">View capability sheet <span>PDF</span></a></div>
-      <div class="process-grid">
-        <div class="stage-list" aria-label="Manufacturing stages">
-          <details open data-image="mill.webp" data-alt="A CNC end mill cutting an aluminum block." data-caption="Aluminum stock at the mill"><summary>Machine to print</summary><div><p>The drawing sets the part geometry, material and revision. In the film, an end mill cuts a pocket into an aluminum blank.</p></div></details>
-          <details data-image="inspection.webp" data-alt="The plant manager holding the finished aluminum bracket at the inspection bench." data-caption="Machined bracket at the inspection bench"><summary>Inspect each batch</summary><div><p>The part goes to the inspection bench. Identify the dimensions and drawing notes you want covered in the batch report.</p></div></details>
-          <details data-image="tray.webp" data-alt="Finished brackets arranged in a foam tray, including one with the Corvane mark." data-caption="Finished brackets in the shipping tray"><summary>Ship with the report</summary><div><p>The finished parts are arranged for packing. The inspection report travels with the batch so receiving can check it against the drawing.</p></div></details>
+<body>
+  <div id="stage-loader" class="stage-loader" aria-hidden="true">
+    <span class="loader-wordmark">CORVANE</span>
+  </div>
+
+  <header class="corner-nav" data-tone="dark" inert aria-hidden="true">
+    <button type="button" class="corner-brand" id="nav-top-btn" aria-label="Corvane Precision, back to top">CORVANE</button>
+    <div class="corner-actions">
+      <button type="button" class="corner-btn corner-btn-primary" data-open-dialog="rfq-dialog">Tolerance &amp; RFQ</button>
+      <a class="corner-btn corner-btn-secondary" href="/portfolio">Gallery</a>
+    </div>
+  </header>
+
+  <main id="stage" class="stage" aria-label="Corvane Precision machining story">
+    <div class="world" id="world">
+      <!-- Scene 1: 5-Axis Milling Atmosphere -->
+      <section class="scene" id="scene-1" data-scene="1" data-nav-tone="dark" data-cover-fade="never" aria-label="5-axis CNC milling">
+        <img class="layer z-scene" src="/work/corvane-precision/assets/s1-mill-hero.webp" alt="5-axis spiral carbide end mill cutting an aerospace aluminum billet pocket inside a dark machine enclosure" width="1536" height="1024" fetchpriority="high">
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 2: CMM Metrology Inspection -->
+      <section class="scene" id="scene-2" data-scene="2" data-transition="wipe-left" data-nav-tone="dark" aria-label="Granite CMM inspection">
+        <img class="layer z-scene" src="/work/corvane-precision/assets/s2-metrology.webp" alt="Granite coordinate measuring probe inspecting a machined 6061 aluminum bracket alongside micrometers" width="1536" height="1024">
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 3: Z-Sandwich Depth Showcase (p = 0.55) -->
+      <section class="scene" id="scene-3" data-scene="3" data-transition="split" data-nav-tone="dark" data-cover-fade="never" aria-label="Corvane Precision shop floor and bracket">
+        <img class="layer z-scene" src="/work/corvane-precision/assets/cover-scene.webp" alt="Dark precision aerospace CNC machine shop floor with illuminated five-axis machining centers" width="1536" height="1024">
+        <div class="cover-wrap">
+          <p class="cover-kicker">5-AXIS CNC MACHINING</p>
+          <h2 class="cover-title">CORVANE</h2>
         </div>
-        <figure class="stage-photo"><img id="stage-image" src="/work/corvane-precision/assets/mill.webp" width="720" height="1280" alt="A CNC end mill cutting an aluminum block." loading="lazy"><figcaption id="stage-caption">Aluminum stock at the mill</figcaption></figure>
-      </div>
-    </section>
-    <section class="film-section" id="film" aria-labelledby="film-title"><div class="wrap film-grid">
-      <div class="film-copy"><p class="kicker light">Shop film / 20 seconds</p><h2 id="film-title">On the floor<br> with the part.</h2>
-        <p>The plant manager follows the bracket from the mill to the dock and explains what comes with the shipment. Turn on sound to hear him over the shop floor.</p>
-        <div class="format-options" id="formats" hidden aria-label="Film format" role="group"><button type="button" data-format="portrait" aria-pressed="true">Portrait · 9:16</button><button type="button" data-format="square" aria-pressed="false">Square · 1:1</button></div>
-        <noscript><a class="film-link" href="/work/corvane-precision/assets/corvane_v1_1x1.mp4">Open the square film</a></noscript>
-      </div>
-      <figure class="film-player" id="player"><video id="campaign" width="1080" height="1920" poster="/work/corvane-precision/assets/presenter.webp" controls muted playsinline preload="metadata" aria-label="Corvane Precision captioned shop film" aria-describedby="disclosure"><source src="/work/corvane-precision/assets/corvane_v1.mp4" type="video/mp4"><a href="/work/corvane-precision/assets/corvane_v1.mp4">Open the shop film</a></video>
-        <figcaption id="disclosure">Concept ad, AI generated. Brand and presenter are fictional.</figcaption></figure>
-    </div></section>
-    <section id="rfq" class="wrap section rfq" aria-labelledby="rfq-title">
-      <div class="rfq-intro"><p class="kicker">Request for quotation</p><h2 id="rfq-title">Start with<br> your drawing.</h2>
-        <p>Give the shop a part reference, a quantity and the details that matter at inspection. Keep a copy to send with your drawing.</p>
-        <aside class="quote-note"><strong>Quote in two business days.</strong><p>The turnaround featured in the concept film. This demo creates a brief on your device.</p></aside>
-      </div>
-      <div class="workbench">
-        <form id="quote-form" hidden>
-          <div class="form-head"><h3>Drawing brief</h3><button class="under" id="sample" type="button">Use sample bracket</button></div>
-          <p class="form-hint">Part reference and quantity are required.</p>
-          <label for="part">Part name or drawing number</label><input id="part" name="part" required maxlength="120" placeholder="e.g. Mounting bracket BRK-204">
-          <div class="pair"><div><label for="revision">Drawing revision <small>(optional)</small></label><input id="revision" name="revision" maxlength="50" placeholder="e.g. B"></div><div><label for="quantity">Quantity</label><input id="quantity" name="quantity" type="number" required min="1" max="9007199254740991" step="1" inputmode="numeric" placeholder="Number of parts"></div></div>
-          <label for="material">Material on the print <small>(optional)</small></label><input id="material" name="material" maxlength="120" placeholder="e.g. Aluminum, grade per drawing">
-          <label for="drawing">Drawing file <small>(optional)</small></label><input id="drawing" type="file" aria-describedby="file-note"><div class="file-help"><small id="file-note">Only the filename goes in the brief. The file stays on your device.</small><button type="button" class="under" id="clear-file" hidden>Remove file</button></div>
-          <label for="notes">Inspection or packing notes <small>(optional)</small></label><textarea id="notes" name="notes" rows="3" maxlength="1500" placeholder="What should receiving check when the batch arrives?"></textarea>
-          <button type="submit" class="button orange">Review my brief</button>
-          <p id="form-status" class="status" role="status"></p>
-        </form>
-        <div id="result" hidden><p class="kicker">Quote request</p><h3 tabindex="-1" id="result-title">Your drawing brief</h3><dl id="brief-lines"></dl><p class="form-hint">Download these notes and attach the drawing separately when you contact a supplier. This demo sends no request.</p><div class="actions"><button type="button" id="download" class="button orange">Download brief</button><button type="button" id="edit" class="under">Edit details</button></div><p class="status" role="status" id="download-status"></p></div>
-        <noscript><h3>Prepare a drawing brief</h3><p>Include the part reference, revision, quantity, material and inspection notes with your drawing. Enable JavaScript to build and download a brief here.</p></noscript>
-      </div>
-    </section>
+        <img class="layer z-near" src="/work/corvane-precision/assets/cover-fg.webp" alt="" width="1536" height="1024" aria-hidden="true">
+      </section>
+
+      <!-- Scene 4: Shipping & Certification Sanctuary (p = 0.96) -->
+      <section class="scene" id="scene-4" data-scene="4" data-transition="wipe-up" data-finale="nightfall" data-nav-tone="dark" aria-label="Finished brackets and RFQ dispatch">
+        <img class="layer z-scene" src="/work/corvane-precision/assets/s4-dock-sanctuary.webp" alt="Finished machined aluminum brackets arranged in charcoal foam trays beneath a warm amber inspection lamp" width="1536" height="1024">
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+      </section>
+    </div>
+
+    <div class="copy-stage">
+      <article class="scene-copy copy-left copy-light" id="copy-1" data-copy-scene="1">
+        <p class="scene-eyebrow">CNC Machining &amp; Inspection</p>
+        <h1>Machined to your print.</h1>
+        <p>From the first billet roughing pass to final granite metrology, your drawing datums drive every batch and travel with the shipment.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="rfq-dialog">Tolerance &amp; RFQ Brief</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="film-dialog">Watch Shop Film</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-right copy-light" id="copy-2" data-copy-scene="2" inert aria-hidden="true">
+        <p class="scene-eyebrow">Granite Metrology</p>
+        <h2>Every critical datum probed</h2>
+        <p>Each finished lot moves straight to the temperature-controlled granite plate for bore concentricity, flatness, and serialized inspection reporting.</p>
+      </article>
+
+      <article class="scene-copy copy-bottom-left copy-light copy-card" id="copy-3" data-copy-scene="3" inert aria-hidden="true">
+        <p class="scene-eyebrow">Billet Hardware</p>
+        <h2>6061 brackets held to print</h2>
+        <p>Multi-axis pocket milling, deburred edges, and traceable batch inspection reports packed in custom foam trays.</p>
+      </article>
+
+      <article class="scene-copy copy-center copy-light" id="copy-4" data-copy-scene="4" inert aria-hidden="true">
+        <p class="scene-eyebrow">Request For Quotation</p>
+        <h2>Build your tolerance and drawing brief</h2>
+        <p>Select your tolerance class, alloy, finish, and quantity to generate a clean RFQ summary ready to attach to your print.</p>
+        <div class="finale-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="rfq-dialog">Tolerance &amp; RFQ Configurator</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="film-dialog">Shop Film &amp; Stages</button>
+        </div>
+        <div class="finale-meta">
+          <a href="/portfolio">Back to Aaron’s gallery</a>
+          <a href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call</a>
+        </div>
+      </article>
+    </div>
   </main>
-  <footer><div class="wrap foot"><a class="logo" href="#top"><img src="/work/corvane-precision/assets/corvane-logo.png" width="228" height="89" alt="Corvane Precision home"></a><p>Fictional manufacturer. <a href="/portfolio" class="portfolio-return">Portfolio concept by Aaron Novicio.</a></p><a href="#top">Back to top</a></div></footer>
+
+  <div id="scroll-track" class="scroll-track" aria-hidden="true"></div>
+
+  <!-- Tolerance / RFQ Spec Configurator Modal -->
+  <dialog id="rfq-dialog" class="modal modal-wide" closedby="any" aria-labelledby="rfq-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="rfq-title">Tolerance &amp; RFQ Configurator</h2>
+        <button type="button" class="modal-close" data-close-dialog="rfq-dialog" aria-label="Close RFQ configurator">Close</button>
+      </div>
+      <p class="modal-note">Fictional CNC manufacturer built for Aaron Novicio’s portfolio. Briefs stay on your device and download as text.</p>
+
+      <form id="quote-form" class="modal-form">
+        <div class="modal-head-row">
+          <span style="font-size:0.875rem;color:var(--modal-muted);">Configure part specs &amp; tolerances</span>
+          <button type="button" id="sample" class="under-btn">Use sample bracket</button>
+        </div>
+
+        <div class="spec-readout" aria-live="polite">
+          <div class="spec-stat">
+            <span>Est. Turnaround</span>
+            <strong id="out-lead">7 business days</strong>
+          </div>
+          <div class="spec-stat">
+            <span>Inspection Scope</span>
+            <strong id="out-inspect">100% critical bores</strong>
+          </div>
+          <div class="spec-stat">
+            <span>Documentation</span>
+            <strong id="out-cert">Dimensional sheet</strong>
+          </div>
+        </div>
+
+        <div class="modal-grid-2">
+          <label class="field">
+            <span>Part name or drawing number</span>
+            <input id="part" name="part" required maxlength="120" placeholder="e.g. Mounting bracket BRK-204" autofocus>
+          </label>
+          <label class="field">
+            <span>Drawing revision (optional)</span>
+            <input id="revision" name="revision" maxlength="50" placeholder="e.g. B">
+          </label>
+        </div>
+
+        <div class="modal-grid-2">
+          <label class="field">
+            <span>Batch quantity</span>
+            <input id="quantity" name="quantity" type="number" required min="1" max="50000" step="1" value="24">
+          </label>
+          <label class="field">
+            <span>Material alloy</span>
+            <select id="material" name="material">
+              <option value="6061-T6 Aluminum" selected>6061-T6 Aluminum</option>
+              <option value="7075-T651 Aluminum">7075-T651 Aluminum</option>
+              <option value="316L Stainless Steel">316L Stainless Steel</option>
+              <option value="Ti-6Al-4V Titanium">Ti-6Al-4V Titanium</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="modal-grid-2">
+          <label class="field">
+            <span>Tolerance class</span>
+            <select id="tolerance" name="tolerance">
+              <option value='±0.005" Standard Mill'>±0.005" Standard Mill</option>
+              <option value='±0.001" Precision Bore' selected>±0.001" Precision Bore</option>
+              <option value='±0.0005" Aerospace CMM'>±0.0005" Aerospace CMM</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Surface finish</span>
+            <select id="finish" name="finish">
+              <option value="As-Machined 63 Ra">As-Machined 63 Ra</option>
+              <option value="Bead Blast + Clear Anodize" selected>Bead Blast + Clear Anodize</option>
+              <option value="Type III Hard Coat Black">Type III Hard Coat Black</option>
+              <option value="Passivated (Stainless)">Passivated (Stainless)</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Drawing file (filename stored locally only)</span>
+          <input id="drawing" type="file" aria-describedby="file-note">
+        </label>
+        <div class="file-row">
+          <small id="file-note">Only the filename is included in your downloaded brief.</small>
+          <button type="button" id="clear-file" class="under-btn" hidden>Remove file</button>
+        </div>
+
+        <label class="field">
+          <span>Inspection or packing notes (optional)</span>
+          <textarea id="notes" name="notes" rows="2" maxlength="1500" placeholder="What should receiving verify when the batch arrives?"></textarea>
+        </label>
+
+        <div class="modal-actions-row">
+          <button type="submit" class="modal-submit">Review my brief</button>
+          <a class="modal-link" href="/work/corvane-precision/assets/Corvane-Precision-Capabilities.pdf" target="_blank" rel="noopener">Capabilities sheet (PDF)</a>
+        </div>
+        <p id="form-status" class="modal-note" role="status" style="margin:0;"></p>
+      </form>
+
+      <div id="result" hidden>
+        <h3 id="result-title" tabindex="-1" style="margin:0 0 0.75rem;font-family:var(--display-font);font-size:1.45rem;text-transform:uppercase;">Your drawing brief</h3>
+        <dl id="brief-lines" class="brief-lines"></dl>
+        <div class="modal-actions-row">
+          <button type="button" id="download" class="modal-submit">Download brief (.txt)</button>
+          <button type="button" id="edit" class="under-btn">Edit details</button>
+        </div>
+        <p id="download-status" class="modal-note" role="status" style="margin:0.65rem 0 0;"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Shop Film & 3-Stage Process Modal -->
+  <dialog id="film-dialog" class="modal modal-wide" closedby="any" aria-labelledby="film-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="film-modal-title">On the Floor · Process &amp; Film</h2>
+        <button type="button" class="modal-close" data-close-dialog="film-dialog" aria-label="Close shop film dialog">Close</button>
+      </div>
+      <p class="modal-note">Concept ad (AI generated) and shop floor stages from end mill to CMM inspection tray.</p>
+
+      <div class="stage-switcher" role="group" aria-label="Manufacturing stages">
+        <button type="button" class="stage-tab" data-corvane-stage="mill" aria-pressed="true">1. Machine to print</button>
+        <button type="button" class="stage-tab" data-corvane-stage="inspection" aria-pressed="false">2. Inspect each batch</button>
+        <button type="button" class="stage-tab" data-corvane-stage="tray" aria-pressed="false">3. Ship with report</button>
+      </div>
+
+      <div class="film-stage-grid">
+        <figure class="stage-card">
+          <img id="corvane-stage-img" src="/work/corvane-precision/assets/mill.webp" alt="A spiral CNC end mill cutting a pocket in an aluminum block." width="720" height="1280" loading="lazy">
+          <figcaption id="corvane-stage-caption">Machine to print: 5-axis toolpaths follow drawing geometry and material callout.</figcaption>
+        </figure>
+
+        <div>
+          <div class="modal-tabs" role="group" aria-label="Film aspect ratio" style="margin-bottom:0.75rem;">
+            <button type="button" class="modal-tab" data-corvane-format="portrait" aria-pressed="true">Portrait 9:16</button>
+            <button type="button" class="modal-tab" data-corvane-format="square" aria-pressed="false">Square 1:1</button>
+          </div>
+          <video id="campaign" class="modal-video" controls muted playsinline preload="metadata" poster="/work/corvane-precision/assets/presenter.webp" src="/work/corvane-precision/assets/corvane_v1.mp4"></video>
+        </div>
+      </div>
+    </div>
+  </dialog>
 </body>
 </html>

@@ -7,137 +7,231 @@
   <meta name="description" content="Meet AMBERLUNE Golden Drop Serum. Explore the amber glass bottle, see the texture, and watch the evening skincare film.">
   <title>Golden Drop Serum | AMBERLUNE</title>
   <link rel="icon" href="/work/amberlune/assets/amberlune-icon.png" type="image/png">
-  <link rel="stylesheet" href="/work/amberlune/shop.css">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://portfolio.kotsaaron.com/work/amberlune">
+  <link rel="stylesheet" href="/work/shared/kiro-scroll-engine.css">
+  <link rel="stylesheet" href="/work/amberlune/theme.css">
+  <script src="/work/shared/kiro-scroll-engine.js" defer></script>
   <script src="/work/amberlune/shop.js" defer></script>
-<meta name="robots" content="noindex,follow">
-<link rel="canonical" href="https://portfolio.kotsaaron.com/work/amberlune">
-<link rel="stylesheet" href="/work/demo-context.css">
 </head>
-<body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <aside class="demo-context" aria-label="About this project"><a href="/portfolio">← Aaron’s gallery</a><div class="demo-context-actions"><span>Fictional skincare brand</span><a class="demo-context-cta" href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call →</a></div></aside>
-  <header class="mast">
-    <div class="mast-inner wrap">
-      <nav aria-label="Main navigation"><a href="#product">The serum</a><a href="#film">The film</a></nav>
-      <a class="wordmark" href="#top"><img src="/work/amberlune/assets/amberlune-logo.png" alt="AMBERLUNE Golden Drop Serum" width="540" height="275"></a>
-      <button id="open-bag" class="bag-link" type="button" aria-haspopup="dialog">
-        <svg width="19" height="23" viewBox="0 0 24 28" aria-hidden="true"><path d="M3 8h18l1 17H2L3 8Zm5 1V6a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-        <span>Bag (<span id="bag-count">0</span>)</span>
-      </button>
+<body>
+  <div id="stage-loader" class="stage-loader" aria-hidden="true">
+    <span class="loader-wordmark">AMBERLUNE</span>
+  </div>
+
+  <header class="corner-nav" data-tone="light" inert aria-hidden="true">
+    <button type="button" class="corner-brand" id="nav-top-btn" aria-label="AMBERLUNE, back to top">AMBERLUNE</button>
+    <div class="corner-actions">
+      <button type="button" class="corner-btn corner-btn-primary" data-open-dialog="bag-dialog" aria-haspopup="dialog">Bag (<span id="nav-bag-count">0</span>)</button>
+      <a class="corner-btn corner-btn-secondary" href="/portfolio">Gallery</a>
     </div>
   </header>
-  <main id="main">
-    <section id="evening-hero" class="evening-hero" aria-labelledby="evening-title">
-      <img class="evening-image" src="/work/amberlune/assets/evening-drop.webp?v=honey-gold" alt="" fetchpriority="high">
-      <video id="hero-video" class="evening-video" data-src="/work/amberlune/assets/video/evening-drop-loop.mp4" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true"></video>
-      <div class="evening-inner wrap">
-        <h1 id="evening-title">A golden drop <em>for the evening.</em></h1>
-        <a class="explore-serum" href="#product">Explore the serum <span aria-hidden="true">↓</span></a>
-      </div>
-    </section>
-    <section id="product" class="product wrap" aria-labelledby="product-title" tabindex="-1">
-      <div class="product-gallery">
-        <figure class="main-shot">
-          <img id="product-image" src="/work/amberlune/assets/bottle.webp" width="1100" height="1945" alt="Golden Drop Serum in a labeled amber glass bottle on travertine, framed by palm shadows">
-          <video id="product-video" class="main-video" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" data-current="bottle"></video>
-        </figure>
-        <div class="gallery-line">
-          <div class="views" role="group" aria-label="Product photographs">
-            <button type="button" class="view" aria-pressed="true" data-view="bottle" aria-label="Show the bottle"><img src="/work/amberlune/assets/bottle.webp" alt=""></button>
-            <button type="button" class="view" aria-pressed="false" data-view="texture" aria-label="Show the serum texture"><img src="/work/amberlune/assets/texture.webp" alt=""></button>
-            <button type="button" class="view" aria-pressed="false" data-view="in-hand" aria-label="Show the serum in hand"><img src="/work/amberlune/assets/in-hand.webp" alt=""></button>
-          </div>
-          <p id="photo-caption" aria-live="polite">The bottle</p>
-        </div>
-      </div>
-      <div class="product-copy">
-        <h2 id="product-title">Golden Drop <em>Serum.</em></h2>
-        <p class="intro">Golden Drop feels light, sinks in quickly, and leaves skin with a soft glow.</p>
-        <div class="purchase">
-          <div class="product-meta"><span>30 mL <span aria-hidden="true">/</span> 1 fl oz</span><span><strong>$38</strong> <small>Demo price · USD</small></span></div>
-          <a class="size-link" id="size-check" href="/work/amberlune/assets/golden-drop-size-check-voice-v2.mp4" aria-haspopup="dialog" aria-controls="size-dialog">See the bottle in hand <small>12 sec</small></a>
-          <div class="buy-row">
-            <div class="quantity" role="group" aria-label="Bottles to add">
-              <button id="qty-less" type="button" aria-label="Decrease quantity" disabled>−</button>
-              <output id="qty" aria-label="Quantity" aria-live="polite">1</output>
-              <button id="qty-more" type="button" aria-label="Increase quantity">+</button>
-            </div>
-            <button id="add-bag" class="primary" type="button" aria-haspopup="dialog">Add to bag</button>
+
+  <main id="stage" class="stage" aria-label="AMBERLUNE Golden Drop Serum showcase">
+    <div class="world" id="world">
+      <!-- Scene 1: Hero Atmosphere -->
+      <section class="scene" id="scene-1" data-scene="1" data-nav-tone="light" data-cover-fade="transition" aria-label="Golden Drop Serum arrival">
+        <img class="layer z-scene" src="/work/amberlune/assets/evening-drop.webp" alt="A golden serum drop suspended from a glass pipette above warm travertine" width="1376" height="768">
+        <video class="layer z-scene-video" data-src="/work/amberlune/assets/video/evening-drop-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 2: Serum Texture & Ritual -->
+      <section class="scene" id="scene-2" data-scene="2" data-transition="wipe-left" data-nav-tone="light" aria-label="Serum texture and pipette detail">
+        <img class="layer z-scene" src="/work/amberlune/assets/evening-drop.webp" alt="" width="1376" height="768" aria-hidden="true">
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+        <div class="layer z-mid amber-studio-stage" aria-hidden="true">
+          <div class="amber-studio-card">
+            <img src="/work/amberlune/assets/texture.webp" alt="" width="1000" height="1768">
+            <video class="amber-loop-video" id="scene2-texture-video" data-src="/work/amberlune/assets/video/texture-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
           </div>
         </div>
-        <a class="film-link" href="/work/amberlune/assets/ugc_v2c-voice-v2.mp4#t=8" id="watch-film">
-          <span class="film-thumb"><img src="/work/amberlune/assets/in-hand.webp" alt="" width="48" height="60"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#F4EAD9"/><path d="m10 7 7 5-7 5z" fill="#2B1A0E"/></svg></span>
-          <span><strong>See the dropper in action</strong><small>Jump to 0:08 in the evening routine</small></span>
-        </a>
-      </div>
-    </section>
-    <section class="film-section" id="film" aria-labelledby="film-title">
-      <div class="film-grid wrap">
-        <div class="cinema">
-          <figure class="screen">
-            <video id="campaign" aria-label="AMBERLUNE Golden Drop Serum evening routine" aria-describedby="film-caption" muted controls playsinline preload="metadata" poster="/work/amberlune/assets/film-poster.webp" width="1080" height="1920" tabindex="0">
-              <source src="/work/amberlune/assets/ugc_v2c-voice-v2.mp4" type="video/mp4">
-              <a href="/work/amberlune/assets/ugc_v2c-voice-v2.mp4">Open the film</a>
-            </video>
-            <figcaption id="film-caption">Concept ad, AI generated. Brand and presenter are fictional.</figcaption>
-          </figure>
+      </section>
+
+      <!-- Scene 3: Z-Sandwich Depth Showcase (prime at p=0.55) -->
+      <section class="scene" id="scene-3" data-scene="3" data-transition="split" data-nav-tone="light" data-cover-fade="never" aria-label="AMBERLUNE 30 mL amber glass bottle">
+        <img class="layer z-scene" src="/work/amberlune/assets/evening-drop.webp" alt="Sunlit travertine backdrop behind the AMBERLUNE wordmark" width="1376" height="768">
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+        <div class="cover-wrap">
+          <p class="cover-kicker">30 mL · 1 fl oz · $38 Demo</p>
+          <h2 class="cover-title">AMBERLUNE</h2>
         </div>
-        <div class="film-copy">
-          <h2 id="film-title">The evening<br><em>routine.</em></h2>
-          <p>Follow the serum from the vanity to the tip of the dropper. Jump to a moment in the film.</p>
-          <div class="chapters" role="group" aria-label="Play a scene">
-            <button type="button" data-time="0"><span>00:00</span>At the vanity</button>
-            <button type="button" data-time="8"><span>00:08</span>One golden drop</button>
-            <button type="button" data-time="12"><span>00:12</span>The texture close-up</button>
+        <div class="layer z-near amber-fg-stage" aria-hidden="true">
+          <div class="amber-bottle-arch">
+            <img src="/work/amberlune/assets/bottle.webp" alt="" width="1100" height="1945">
+            <video class="amber-loop-video" id="scene3-bottle-video" data-src="/work/amberlune/assets/video/bottle-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
           </div>
-          <details class="transcript">
-            <summary>Read the transcript</summary>
-            <p>“Five products every night and your skin still looks tired? Let’s make this simple. One golden drop. It’s light, it sinks in fast, and it leaves a soft glow. Amberlune Golden Drop. Tap the link and try it tonight.”</p>
-          </details>
-          <a class="shop-back" href="#product">Shop Golden Drop Serum</a>
         </div>
-      </div>
-    </section>
-    <section id="details" class="details-section wrap" aria-labelledby="details-title">
-      <div class="bottle-details">
-        <h2 id="details-title">On the <em>bottle.</em></h2>
-        <dl>
-          <div><dt>Product</dt><dd>Golden Drop Serum</dd></div>
-          <div><dt>Volume</dt><dd>30 mL / 1 fl oz</dd></div>
-          <div><dt>Packaging</dt><dd>Amber glass with a cream label</dd></div>
-          <div><dt>Applicator</dt><dd>Glass pipette with a black bulb</dd></div>
-        </dl>
-      </div>
-      <figure class="detail-image"><img src="/work/amberlune/assets/texture.webp" alt="Glass pipette and golden serum spread on a glass plate beside the AMBERLUNE bottle" width="1000" height="1768" loading="lazy"><video id="detail-video" class="detail-video" data-src="/work/amberlune/assets/video/texture-loop.mp4" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true"></video></figure>
-    </section>
+      </section>
+
+      <!-- Scene 4: Evening Sanctuary Closing Scene (prime at p=0.96) -->
+      <section class="scene" id="scene-4" data-scene="4" data-transition="wipe-up" data-finale="nightfall" data-nav-tone="dark" aria-label="Evening routine sanctuary and shopping bag">
+        <img class="layer z-scene" src="/work/amberlune/assets/evening-drop.webp" alt="Golden serum droplet glowing in warm evening light" width="1376" height="768">
+        <video class="layer z-scene-video" data-src="/work/amberlune/assets/video/evening-drop-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+      </section>
+    </div>
+
+    <div class="copy-stage">
+      <article class="scene-copy copy-left copy-dark" id="copy-1" data-copy-scene="1">
+        <p class="scene-eyebrow">Golden Drop Serum · 30 mL</p>
+        <h1>A golden drop for the evening.</h1>
+        <p>Lightweight botanical serum in UV-filtering amber glass. It sinks in quickly and leaves skin with a soft glow.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-accent" data-scroll-to="0.34">Explore the serum</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="film-dialog">Watch routine film</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-left copy-dark" id="copy-2" data-copy-scene="2" inert aria-hidden="true">
+        <p class="scene-eyebrow">Texture &amp; Pipette</p>
+        <h2>Light on skin. Clear on glass.</h2>
+        <p>Formulated to replace a cluttered five-step shelf with one calibrated dropper dose. Compare the bottle in hand or inspect all three views.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-accent" data-open-dialog="size-dialog">See bottle in hand (12s)</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="specs-dialog">Views &amp; bottle specs</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-bottom-left copy-dark copy-card" id="copy-3" data-copy-scene="3" inert aria-hidden="true">
+        <p class="scene-eyebrow">On the bottle</p>
+        <h2>Golden Drop Serum</h2>
+        <p>30 mL / 1 fl oz amber glass with cream label and black-bulb glass pipette.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-accent" id="quick-add-btn">Add to bag — $38</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-center copy-light" id="copy-4" data-copy-scene="4" inert aria-hidden="true">
+        <p class="scene-eyebrow">The Evening Routine</p>
+        <h2>Make nightly care simple.</h2>
+        <p>Try the interactive demo shopping bag, switch bottle and texture views, or watch the evening routine campaign film.</p>
+        <div class="finale-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="bag-dialog">Open bag (<span id="finale-bag-count">0</span>)</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="film-dialog">Evening routine film</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="specs-dialog">Bottle specs</button>
+        </div>
+        <div class="finale-meta">
+          <a href="/portfolio">Back to Aaron's gallery</a>
+          <a href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call</a>
+        </div>
+      </article>
+    </div>
   </main>
-  <footer class="footer">
-    <div class="wrap"><a href="#top">AMBERLUNE</a><p><a class="portfolio-return" href="/portfolio">Portfolio concept by Aaron Novicio.</a> Fictional skincare storefront. Campaign imagery is AI-generated.</p></div>
-  </footer>
-  <dialog id="size-dialog" aria-labelledby="size-title" closedby="any">
-    <header class="size-heading"><h2 id="size-title">How big is 30 mL?</h2><form method="dialog"><button type="submit" autofocus>Close</button></form></header>
-    <video id="size-film" aria-label="Golden Drop bottle shown in hand and beside a lip balm" width="1080" height="1920" muted controls playsinline preload="none" poster="/work/amberlune/assets/bottle-size-poster.webp">
-      <source src="/work/amberlune/assets/golden-drop-size-check-voice-v2.mp4" type="video/mp4">
-      <a href="/work/amberlune/assets/golden-drop-size-check-voice-v2.mp4">Open the bottle-size video</a>
-    </video>
-  </dialog>
-  <dialog id="bag" aria-labelledby="bag-title">
-    <div class="bag-inner">
-      <header class="bag-header"><h2 id="bag-title">Your bag</h2><button id="close-bag" type="button" aria-label="Close bag" autofocus>Close</button></header>
-      <div id="empty-bag"><p>Your bag is empty.</p><button id="back-to-serum" class="primary" type="button">Explore the serum</button></div>
-      <div id="filled-bag" hidden>
-        <article class="bag-product">
-          <img src="/work/amberlune/assets/bottle.webp" alt="Golden Drop Serum bottle" width="96" height="124">
-          <div><h3>Golden Drop Serum</h3><p>30 mL / 1 fl oz</p><button class="text-button" id="remove" type="button">Remove</button></div>
-        </article>
-        <div class="bag-controls"><div class="quantity" role="group" aria-label="Bottles in bag">
-          <button id="bag-less" aria-label="Remove one bottle" type="button">−</button><output id="bag-qty" aria-label="Bag quantity" aria-live="polite">1</output><button id="bag-more" aria-label="Add one bottle" type="button">+</button>
-        </div><strong id="line-total"></strong></div>
-        <div class="subtotal"><span>Subtotal</span><strong id="subtotal"></strong></div>
-        <p class="bag-note">Portfolio checkout preview. No payment or shipping details are collected.</p>
-        <button id="preview-order" class="primary" type="button">Preview order</button>
-        <section id="order-preview" aria-live="polite" hidden><h3>Order preview</h3><p id="order-text"></p><button class="text-button" id="save-order" type="button">Download summary</button><p role="status" id="save-status"></p></section>
+
+  <div id="scroll-track" class="scroll-track" aria-hidden="true"></div>
+
+  <!-- Shopping Bag Dialog -->
+  <dialog id="bag-dialog" class="modal" closedby="any" aria-labelledby="bag-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="bag-title">Your bag</h2>
+        <button type="button" class="modal-close" data-close-dialog="bag-dialog" aria-label="Close bag" autofocus>Close</button>
       </div>
+      <div id="empty-bag">
+        <p class="modal-note">Your bag is empty. Add Golden Drop Serum (30 mL) to preview the demo checkout summary.</p>
+        <div class="modal-actions-row">
+          <div class="qty-group" role="group" aria-label="Bottles to add">
+            <button id="qty-less" type="button" aria-label="Decrease quantity" disabled>−</button>
+            <output id="qty" aria-label="Quantity" aria-live="polite">1</output>
+            <button id="qty-more" type="button" aria-label="Increase quantity">+</button>
+          </div>
+          <button id="add-bag" type="button" class="modal-submit">Add to bag — $38</button>
+        </div>
+      </div>
+      <div id="filled-bag" hidden>
+        <article class="bag-item">
+          <img src="/work/amberlune/assets/bottle.webp" alt="Golden Drop Serum bottle" width="72" height="96">
+          <div>
+            <h3>Golden Drop Serum</h3>
+            <p>30 mL / 1 fl oz · $38 USD</p>
+            <button id="remove" type="button" class="text-link-btn">Remove</button>
+          </div>
+        </article>
+        <div class="bag-controls">
+          <div class="qty-group" role="group" aria-label="Bottles in bag">
+            <button id="bag-less" type="button" aria-label="Remove one bottle">−</button>
+            <output id="bag-qty" aria-label="Bag quantity" aria-live="polite">1</output>
+            <button id="bag-more" type="button" aria-label="Add one bottle">+</button>
+          </div>
+          <strong id="line-total">$38.00</strong>
+        </div>
+        <div class="bag-subtotal">
+          <span>Subtotal</span>
+          <strong id="subtotal">$38.00</strong>
+        </div>
+        <p class="modal-note">Fictional skincare brand demo. No payment or shipping details are collected.</p>
+        <button id="preview-order" type="button" class="modal-submit">Preview order summary</button>
+        <div id="order-preview" class="modal-status" aria-live="polite" hidden>
+          <p id="order-text"></p>
+          <button id="save-order" type="button" class="text-link-btn">Download summary (.txt)</button>
+          <p id="save-status" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Evening Routine Film Dialog -->
+  <dialog id="film-dialog" class="modal" closedby="any" aria-labelledby="film-dialog-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="film-dialog-title">The evening routine</h2>
+        <button type="button" class="modal-close" data-close-dialog="film-dialog" aria-label="Close routine film" autofocus>Close</button>
+      </div>
+      <p class="modal-note">Concept campaign film, AI generated. Brand and presenter are fictional.</p>
+      <video id="campaign" class="modal-video portrait-video" aria-label="AMBERLUNE Golden Drop Serum evening routine" muted controls playsinline preload="metadata" poster="/work/amberlune/assets/film-poster.webp" width="1080" height="1920">
+        <source src="/work/amberlune/assets/ugc_v2c-voice-v2.mp4" type="video/mp4">
+        <a href="/work/amberlune/assets/ugc_v2c-voice-v2.mp4">Open the film</a>
+      </video>
+      <div class="chapter-list" role="group" aria-label="Play a scene">
+        <button type="button" class="chapter-btn" data-time="0"><span>00:00</span>At the vanity</button>
+        <button type="button" class="chapter-btn" data-time="8"><span>00:08</span>One golden drop</button>
+        <button type="button" class="chapter-btn" data-time="12"><span>00:12</span>The texture close-up</button>
+      </div>
+      <details class="transcript-box">
+        <summary>Read the transcript</summary>
+        <p>“Five products every night and your skin still looks tired? Let’s make this simple. One golden drop. It’s light, it sinks in fast, and it leaves a soft glow. Amberlune Golden Drop. Tap the link and try it tonight.”</p>
+      </details>
+    </div>
+  </dialog>
+
+  <!-- 30 mL Size Check Dialog -->
+  <dialog id="size-dialog" class="modal" closedby="any" aria-labelledby="size-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="size-title">How big is 30 mL?</h2>
+        <button type="button" class="modal-close" data-close-dialog="size-dialog" aria-label="Close bottle size check" autofocus>Close</button>
+      </div>
+      <p class="modal-note">Golden Drop 30 mL bottle shown in hand beside an everyday lip balm (12 sec).</p>
+      <video id="size-film" class="modal-video portrait-video" aria-label="Golden Drop bottle shown in hand and beside a lip balm" width="1080" height="1920" muted controls playsinline preload="none" poster="/work/amberlune/assets/bottle-size-poster.webp" data-autoplay-in-dialog>
+        <source src="/work/amberlune/assets/golden-drop-size-check-voice-v2.mp4" type="video/mp4">
+        <a href="/work/amberlune/assets/golden-drop-size-check-voice-v2.mp4">Open the bottle-size video</a>
+      </video>
+    </div>
+  </dialog>
+
+  <!-- Bottle Views & Specs Dialog -->
+  <dialog id="specs-dialog" class="modal" closedby="any" aria-labelledby="specs-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="specs-title">On the bottle</h2>
+        <button type="button" class="modal-close" data-close-dialog="specs-dialog" aria-label="Close bottle specifications" autofocus>Close</button>
+      </div>
+      <div class="view-switcher" role="group" aria-label="Product photographs">
+        <button type="button" class="view-chip" data-view="bottle" aria-pressed="true">The bottle</button>
+        <button type="button" class="view-chip" data-view="texture" aria-pressed="false">The texture</button>
+        <button type="button" class="view-chip" data-view="in-hand" aria-pressed="false">In hand</button>
+      </div>
+      <div class="spec-preview">
+        <img id="spec-image" src="/work/amberlune/assets/bottle.webp" alt="Golden Drop Serum in a labeled amber glass bottle on travertine" width="1100" height="1945">
+        <video id="spec-video" class="amber-loop-video" data-src="/work/amberlune/assets/video/bottle-loop.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+      </div>
+      <p id="spec-caption" class="modal-note">The bottle — 30 mL amber glass on sunlit travertine.</p>
+      <dl class="guide-list">
+        <div><dt>Product</dt><dd>Golden Drop Serum ($38 demo price)</dd></div>
+        <div><dt>Volume</dt><dd>30 mL / 1 fl oz</dd></div>
+        <div><dt>Packaging</dt><dd>UV-filtering amber glass with cream label</dd></div>
+        <div><dt>Applicator</dt><dd>Glass pipette with matte black bulb</dd></div>
+      </dl>
     </div>
   </dialog>
 </body>

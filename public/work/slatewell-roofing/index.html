@@ -4,52 +4,268 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#142a40">
-  <meta name="description" content="See an asphalt roof replacement from the ground up and prepare a sample inspection request with Slatewell Roofing.">
+  <meta name="description" content="Explore Slatewell Roofing architectural shingle craft, roof pitch and material estimator, and inspection brief builder. Fictional portfolio project by Aaron Novicio.">
   <title>Slatewell Roofing | Roof Replacement &amp; Inspections</title>
   <link rel="icon" href="/work/slatewell-roofing/assets/slatewell-logo.png">
+  <link rel="canonical" href="https://portfolio.kotsaaron.com/work/slatewell-roofing">
+  <meta name="robots" content="noindex,follow">
   <link rel="stylesheet" href="/work/slatewell-roofing/assets/type.css">
-  <link rel="stylesheet" href="/work/slatewell-roofing/base.css">
-  <link rel="stylesheet" href="/work/slatewell-roofing/site.css">
-<meta name="robots" content="noindex,follow">
-<link rel="canonical" href="https://portfolio.kotsaaron.com/work/slatewell-roofing">
-<link rel="stylesheet" href="/work/demo-context.css">
+  <link rel="stylesheet" href="/work/shared/kiro-scroll-engine.css">
+  <link rel="stylesheet" href="/work/slatewell-roofing/theme.css">
+  <script src="/work/shared/kiro-scroll-engine.js" defer></script>
+  <script src="/work/slatewell-roofing/base.js" defer></script>
+  <script src="/work/slatewell-roofing/app.js" defer></script>
 </head>
-<body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <aside class="demo-context" aria-label="About this project"><a href="/portfolio">← Aaron’s gallery</a><div class="demo-context-actions"><span>Fictional roofing company</span><a class="demo-context-cta" href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call →</a></div></aside>
-  <header class="mast"><div class="wrap bar">
-    <a class="brand" href="/work/slatewell-roofing" aria-label="Slatewell Roofing home"><img src="/work/slatewell-roofing/assets/slatewell-logo.png" alt="Slatewell Roofing"></a>
-    <nav aria-label="Main navigation"><a class="secondary" href="#project">Roof replacement</a><a class="header-est" href="/work/slatewell-roofing/estimate.html#estimate">Inspection brief</a></nav>
-  </div></header>
-  <main id="main">
-    <section class="film-hero" aria-labelledby="headline">
-      <div class="wrap film-grid">
-        <div class="film-copy">
-          <h1 id="headline">What’s your<br>roof <em>telling you?</em></h1>
-          <p class="lead">Curled shingles or dark streaks can be worth a closer look. See how we inspect the roof deck and replace the worn shingles on one home.</p>
-          <div class="actions"><a class="btn" href="/work/slatewell-roofing/estimate.html#estimate">Build an inspection brief</a><a class="project-link" href="#project">See the before and after</a></div>
+<body>
+  <div id="stage-loader" class="stage-loader" aria-hidden="true">
+    <span class="loader-wordmark">SLATEWELL</span>
+  </div>
+
+  <header class="corner-nav" data-tone="dark" inert aria-hidden="true">
+    <button type="button" class="corner-brand" id="nav-top-btn" aria-label="Slatewell Roofing, back to top">SLATEWELL</button>
+    <div class="corner-actions">
+      <button type="button" class="corner-btn corner-btn-primary" data-open-dialog="estimator-dialog">Roof Estimator</button>
+      <a class="corner-btn corner-btn-secondary" href="/portfolio">Gallery</a>
+    </div>
+  </header>
+
+  <main id="stage" class="stage" aria-label="Slatewell Roofing visual story">
+    <div class="world" id="world">
+      <!-- Scene 1: Storm Eave Atmosphere -->
+      <section class="scene" id="scene-1" data-scene="1" data-nav-tone="dark" data-cover-fade="never" aria-label="Roof eave in rain">
+        <img class="layer z-scene" src="/work/slatewell-roofing/assets/roof.webp" alt="Rainwater running along dark charcoal architectural shingles, metal gutter, and cedar siding" width="1440" height="960" fetchpriority="high">
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 2: Chimney & Valley Flashing Craft -->
+      <section class="scene" id="scene-2" data-scene="2" data-transition="wipe-left" data-nav-tone="dark" aria-label="Step-flashing craftsmanship">
+        <img class="layer z-scene" src="/work/slatewell-roofing/assets/flashing.webp" alt="Hand-bent galvanized step flashing sealed cleanly against brick chimney masonry and charcoal shingles" width="1440" height="960">
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 3: Z-Sandwich Depth Showcase (p = 0.55) -->
+      <section class="scene" id="scene-3" data-scene="3" data-transition="split" data-nav-tone="dark" data-cover-fade="never" aria-label="Slatewell architectural ridge silhouette">
+        <img class="layer z-scene" src="/work/slatewell-roofing/assets/s3-sky-storm.webp" alt="Moody twilight storm sky above distant misty evergreens" width="1536" height="1024">
+        <div class="cover-wrap">
+          <p class="cover-kicker">ARCHITECTURAL SHINGLES</p>
+          <h2 class="cover-title">SLATEWELL</h2>
         </div>
-        <figure class="film-panel" id="film">
-          <video id="roof-film" controls muted playsinline preload="metadata" width="1080" height="1920" poster="/work/slatewell-roofing/assets/film-poster.webp" aria-label="Slatewell Roofing ad with English captions" aria-describedby="film-note">
-            <source src="/work/slatewell-roofing/assets/roofing_v2c_slatewell.mp4" type="video/mp4">
-            <a href="/work/slatewell-roofing/assets/roofing_v2c_slatewell.mp4">Open the captioned film</a>
-          </video>
-          <figcaption id="film-note">Concept ad, AI generated. Brand and presenter are fictional.</figcaption>
+        <img class="layer z-near" src="/work/slatewell-roofing/assets/cover-fg.webp" alt="" width="1536" height="1024" aria-hidden="true">
+      </section>
+
+      <!-- Scene 4: Twilight Home Closing Sanctuary (p = 0.96) -->
+      <section class="scene" id="scene-4" data-scene="4" data-transition="wipe-up" data-finale="nightfall" data-nav-tone="dark" aria-label="Completed twilight residence">
+        <img class="layer z-scene" src="/work/slatewell-roofing/assets/cover-scene.webp" alt="Stone and stucco home at blue hour with new charcoal architectural roof shingles and warm lit windows" width="1536" height="1024">
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+      </section>
+    </div>
+
+    <div class="copy-stage">
+      <article class="scene-copy copy-left copy-light" id="copy-1" data-copy-scene="1">
+        <p class="scene-eyebrow">Deck Inspections &amp; Replacement</p>
+        <h1>What’s your roof telling you?</h1>
+        <p>Curled shingles, dark streaks, or damp sheathing after wind-driven rain point straight to what needs attention on the deck.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="estimator-dialog">Roof &amp; Pitch Estimator</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-scroll-to="0.55">Explore roof layers</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-left copy-light" id="copy-2" data-copy-scene="2" inert aria-hidden="true">
+        <p class="scene-eyebrow">Flashing &amp; Weather Seal</p>
+        <h2>Every valley and chimney seam sealed</h2>
+        <p>We strip old layers down to sound plywood, replace compromised decking, and rebuild step-flashing and ice-barrier valleys to storm code.</p>
+      </article>
+
+      <article class="scene-copy copy-bottom-left copy-light copy-card" id="copy-3" data-copy-scene="3" inert aria-hidden="true">
+        <p class="scene-eyebrow">Architectural Profile</p>
+        <h2>Charcoal dimension &amp; copper detail</h2>
+        <p>Heavyweight dual-layer shingles paired with hand-formed copper trim and balanced ridge ventilation.</p>
+      </article>
+
+      <article class="scene-copy copy-center copy-light" id="copy-4" data-copy-scene="4" inert aria-hidden="true">
+        <p class="scene-eyebrow">Estimate &amp; Inspection Desk</p>
+        <h2>Price your pitch and book a deck check</h2>
+        <p>Calculate shingle squares by roof slope and material tier, compare a full tear-off transformation, or download a local inspection brief.</p>
+        <div class="finale-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="estimator-dialog">Roof &amp; Pitch Estimator</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="inspection-dialog">Before &amp; After + Films</button>
+        </div>
+        <div class="finale-meta">
+          <a href="/portfolio">Back to Aaron’s gallery</a>
+          <a href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <div id="scroll-track" class="scroll-track" aria-hidden="true"></div>
+
+  <!-- Roof Pitch & Material Estimator + Inspection Request Modal -->
+  <dialog id="estimator-dialog" class="modal modal-wide" closedby="any" aria-labelledby="estimator-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="estimator-title">Roof Estimator &amp; Inspection Desk</h2>
+        <button type="button" class="modal-close" data-close-dialog="estimator-dialog" aria-label="Close roof estimator">Close</button>
+      </div>
+      <p class="modal-note">Fictional roofing portfolio concept by Aaron Novicio. Calculations and downloadable briefs run locally in your browser.</p>
+
+      <div class="modal-tabs" role="tablist" aria-label="Estimator tools">
+        <button type="button" class="modal-tab" role="tab" aria-selected="true" aria-controls="panel-pitch" data-est-tab="pitch" autofocus>Pitch &amp; Material Estimator</button>
+        <button type="button" class="modal-tab" role="tab" aria-selected="false" aria-controls="panel-inspection" data-est-tab="inspection">Inspection Request Brief</button>
+      </div>
+
+      <section id="panel-pitch" role="tabpanel">
+        <div class="modal-form">
+          <div class="modal-grid-2">
+            <label class="field">
+              <span>Home footprint (sq ft)</span>
+              <input id="roof-footprint" type="number" min="600" max="12000" step="50" value="1800">
+            </label>
+            <label class="field">
+              <span>Roof pitch (rise / 12)</span>
+              <select id="roof-pitch">
+                <option value="4">4/12 Low slope</option>
+                <option value="6" selected>6/12 Standard gable</option>
+                <option value="8">8/12 Steep pitch</option>
+                <option value="10">10/12 Architectural steep</option>
+                <option value="12">12/12 Full 45° pitch</option>
+              </select>
+            </label>
+          </div>
+          <label class="field">
+            <span>Roofing material tier</span>
+            <select id="roof-material">
+              <option value="Architectural Charcoal Shingle" selected>Architectural Charcoal Shingle (30-yr)</option>
+              <option value="Class-4 Impact Shingle">Class-4 Impact Shingle (Storm Rated)</option>
+              <option value="Standing Seam Metal">Standing Seam Matte Steel</option>
+              <option value="Quarried Natural Slate">Quarried Natural Slate</option>
+            </select>
+          </label>
+          <div class="calc-readout" aria-live="polite">
+            <div class="calc-stat">
+              <span>Surface + 10% Waste</span>
+              <strong id="out-area">2,213 sq ft</strong>
+            </div>
+            <div class="calc-stat">
+              <span>Material Order</span>
+              <strong id="out-squares">22.1 sq</strong>
+            </div>
+            <div class="calc-stat">
+              <span>Installed Range</span>
+              <strong id="out-cost">$11,900 – $15,700</strong>
+            </div>
+          </div>
+          <button type="button" id="download-estimate-btn" class="modal-submit">Download estimate summary (.txt)</button>
+          <div id="estimator-status" class="modal-status" role="status" hidden></div>
+        </div>
+      </section>
+
+      <section id="panel-inspection" role="tabpanel" hidden>
+        <form id="inspection-form" class="modal-form">
+          <fieldset class="radio-group">
+            <legend>What would you like us to look at?</legend>
+            <label class="radio-option"><input type="radio" name="reason" value="Leak or water stain" id="reason-leak" required checked> Leak or water stain</label>
+            <label class="radio-option"><input type="radio" name="reason" value="Worn shingles or possible replacement" required> Worn shingles or possible replacement</label>
+            <label class="radio-option"><input type="radio" name="reason" value="Unsure" required> Unsure</label>
+          </fieldset>
+
+          <fieldset id="leak-details" class="modal-grid-2">
+            <legend class="sr-only">Leak details</legend>
+            <label class="field">
+              <span>Where did you notice it?</span>
+              <select name="location" required>
+                <option value="">Choose a location</option>
+                <option selected>Ceiling or attic</option>
+                <option>Window or exterior wall</option>
+                <option>Chimney or skylight</option>
+                <option>Gutter or roof edge</option>
+                <option>Unsure</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>When does it happen?</span>
+              <select name="weather" required>
+                <option value="">Choose a pattern</option>
+                <option>During any rain</option>
+                <option>Only in heavy or windy rain</option>
+                <option selected>After the rain stops</option>
+                <option>Unsure</option>
+              </select>
+            </label>
+          </fieldset>
+
+          <div class="modal-grid-2">
+            <label class="field">
+              <span>Roof covering</span>
+              <select name="covering">
+                <option>Unsure</option>
+                <option selected>Asphalt shingles</option>
+                <option>Metal</option>
+                <option>Tile</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Preferred visit window</span>
+              <select name="window">
+                <option>Flexible</option>
+                <option>Weekday morning</option>
+                <option>Weekday afternoon</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="field">
+            <span>What else should the estimator know? (optional)</span>
+            <textarea name="details" maxlength="1400" rows="2" placeholder="e.g. Water stain above the back bedroom window after storm fronts."></textarea>
+          </label>
+          <button type="submit" class="modal-submit">Preview inspection request</button>
+        </form>
+        <div id="inspection-result" class="modal-status" role="status" hidden>
+          <pre id="inspection-copy" style="margin:0;white-space:pre-wrap;font-family:inherit;"></pre>
+          <div class="modal-actions-row">
+            <button type="button" id="download-inspection-btn" class="cta-btn cta-btn-accent">Download request (.txt)</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </dialog>
+
+  <!-- Before & After Comparison + Captioned Films Modal -->
+  <dialog id="inspection-dialog" class="modal modal-wide" closedby="any" aria-labelledby="compare-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="compare-title">Before &amp; After + Field Films</h2>
+        <button type="button" class="modal-close" data-close-dialog="inspection-dialog" aria-label="Close comparison dialog">Close</button>
+      </div>
+      <p class="modal-note">Same front slope before tear-off and after new charcoal architectural shingles, plus field inspection concept films.</p>
+
+      <div class="compare-grid">
+        <figure class="compare-card">
+          <img src="/work/slatewell-roofing/assets/house-before.webp" alt="Gray house with streaked shingles and bare patches on its front roof slope" width="1280" height="2276" loading="lazy">
+          <figcaption><strong>Before</strong>Worn asphalt shingles</figcaption>
+        </figure>
+        <figure class="compare-card">
+          <img src="/work/slatewell-roofing/assets/house-after.webp" alt="Same house with new charcoal architectural shingles covering the front slope" width="1280" height="2276" loading="lazy">
+          <figcaption><strong>After</strong>Charcoal architectural shingles</figcaption>
         </figure>
       </div>
-    </section>
-    <section id="project" class="wrap section project-section" aria-labelledby="project-title">
-      <div class="project-intro">
-        <h2 id="project-title">One house.<br> Two roofs.</h2>
-        <p class="lead">The original roof had dark streaks and missing patches. The replacement uses charcoal architectural shingles. Compare the same slope from the front lawn.</p>
+
+      <div class="film-switcher" role="group" aria-label="Select roofing film">
+        <button type="button" class="modal-tab" data-roof-film="main" aria-pressed="true">Roof Replacement Ad</button>
+        <button type="button" class="modal-tab" data-roof-film="stain" aria-pressed="false">Ceiling Stain Walkthrough</button>
       </div>
-      <div class="roof-pair">
-        <figure><img src="/work/slatewell-roofing/assets/house-before.webp" width="1280" height="2276" alt="Gray house with streaked shingles and bare patches on its front roof slope" loading="lazy"><figcaption><strong>Before</strong> Worn asphalt shingles</figcaption></figure>
-        <figure><img src="/work/slatewell-roofing/assets/house-after.webp" width="1280" height="2276" alt="The same house with new charcoal shingles covering the front slope" loading="lazy"><figcaption><strong>After</strong> New architectural shingles</figcaption></figure>
+
+      <video id="slatewell-modal-video" class="modal-video" controls muted playsinline preload="metadata" poster="/work/slatewell-roofing/assets/film-poster.webp" src="/work/slatewell-roofing/assets/roofing_v2c_slatewell.mp4">
+        <track id="slatewell-modal-track" kind="captions" src="" srclang="en" label="English">
+      </video>
+
+      <div class="modal-actions-row">
+        <a class="modal-link" href="/work/slatewell-roofing/assets/slatewell-v2c-captions.srt" download>Download captions (.srt)</a>
+        <a class="modal-link" href="/work/slatewell-roofing/assets/sample-inspection-request.txt" download>Sample inspection note (.txt)</a>
       </div>
-      <details class="transcript"><summary>Read the film transcript</summary><p>Curled shingles, dark streaks, granules in the gutter? Your roof is telling you something.</p><p>We tear off the old layers, check the roof deck, and install new architectural shingles.</p><p>Slatewell Roofing. Book your free roof inspection today.</p><p><a href="/work/slatewell-roofing/assets/slatewell-v2c-captions.srt" download>Download English captions (.srt)</a></p></details>
-    </section>
-  </main>
-  <footer class="foot"><div class="wrap foot-in"><a class="foot-brand" href="#top">Slatewell Roofing</a><a href="/work/slatewell-roofing/estimate.html">Inspection desk</a><a href="/portfolio">Portfolio concept by Aaron Novicio</a></div></footer>
+    </div>
+  </dialog>
 </body>
 </html>

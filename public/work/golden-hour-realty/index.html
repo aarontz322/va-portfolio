@@ -3,197 +3,237 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1F6B4F">
-  <meta name="description" content="Tour the Glass House on film, browse our Triangle collection, and prepare a private viewing with Golden Hour Realty.">
-  <title>Golden Hour Realty | The Glass House &amp; Triangle Homes</title>
+  <meta name="theme-color" content="#1f6b4f">
+  <meta name="description" content="Walk continuously through The Glass House at golden hour with pocket-sliding entry doors, an open travertine living room archway, oak and marble kitchen, and twilight balcony.">
+  <title>Golden Hour Realty | The Glass House</title>
   <link rel="icon" href="/work/golden-hour-realty/assets/golden-hour-icon.png" type="image/png">
-  <link rel="stylesheet" href="/work/golden-hour-realty/assets/type.css">
-  <link rel="stylesheet" href="/work/golden-hour-realty/base.css">
-  <link rel="stylesheet" href="/work/golden-hour-realty/site.css">
-  <link rel="stylesheet" href="/work/golden-hour-realty/home.css">
+  <link rel="stylesheet" href="/work/golden-hour-realty/styles.css">
   <script src="/work/golden-hour-realty/base.js" defer></script>
-  <script src="/work/golden-hour-realty/agency.js" defer></script>
-  <script src="/work/golden-hour-realty/home.js" defer></script>
-<meta name="robots" content="noindex,follow">
-<link rel="canonical" href="https://portfolio.kotsaaron.com/work/golden-hour-realty">
-<link rel="stylesheet" href="/work/demo-context.css">
+  <script src="/work/golden-hour-realty/theme.js" defer></script>
+  <script src="/work/golden-hour-realty/app.js" defer></script>
 </head>
-<body id="top" class="agency-home">
-  <a class="skip" href="#main">Skip to content</a>
-  <aside class="demo-context" aria-label="About this project"><a href="/portfolio">← Aaron’s gallery</a><div class="demo-context-actions"><span>Fictional real estate agency</span><a class="demo-context-cta" href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call →</a></div></aside>
-<header class="agency-header">
-  <div class="wrap agency-bar">
-    <a class="agency-brand" href="/work/golden-hour-realty" aria-label="Golden Hour Realty home"><img class="brand-logo" src="/work/golden-hour-realty/assets/golden-hour-realty.png" width="520" height="277" alt="Golden Hour Realty"></a>
-    <nav class="desktop-nav" aria-label="Main navigation">
-        <a href="/work/golden-hour-realty#homes">Homes</a>
-        <a href="/work/golden-hour-realty/approach.html">Our approach</a>
-        <a href="/work/golden-hour-realty/showing-guide.html">Buyer guide</a>
-    </nav>
-    <div class="head-actions">
-      <a class="nav-tour" href="#tour">Tour planner</a>
-      <details class="mobile-menu">
-        <summary>Menu</summary>
-        <nav aria-label="Mobile navigation">
-          <a href="/work/golden-hour-realty">Home</a>
-          <a href="/work/golden-hour-realty#homes">Homes</a>
-        <a href="/work/golden-hour-realty/approach.html">Our approach</a>
-        <a href="/work/golden-hour-realty/showing-guide.html">Buyer guide</a>
-        </nav>
-      </details>
-    </div>
+<body>
+  <div id="stage-loader" class="stage-loader" aria-hidden="true">
+    <span class="loader-wordmark">GOLDEN HOUR</span>
   </div>
-</header>
-<main id="main">
-  <section class="wrap feature-hero" aria-labelledby="feature-title">
-    <div class="feature-copy">
-      <h1 id="feature-title">The Glass<br> <em>House.</em></h1>
-      <p class="lead">Four bedrooms framed by palms. Double-height windows open the living room to the garden, and the balcony looks out over the city at sunset.</p>
-      <div class="actions">
-        <a class="btn film-trigger" href="#film"><svg width="14" height="16" viewBox="0 0 14 16" fill="currentColor" aria-hidden="true"><path d="M1 1l12 7-12 7z"/></svg>Watch the film</a>
-        <a class="detail-link" href="/work/golden-hour-realty/glass-house.html">View Glass House details</a>
-      </div>
+
+  <header class="corner-nav" data-tone="dark" inert aria-hidden="true">
+    <button type="button" class="corner-brand" id="nav-top-btn" aria-label="Golden Hour Realty, back to top">Golden Hour</button>
+    <div class="corner-actions">
+      <button type="button" class="corner-btn corner-btn-primary" data-open-dialog="tour-dialog">Tour Desk</button>
+      <a class="corner-btn corner-btn-secondary" href="/work/golden-hour-realty/showing-guide.html">Buyer Guide</a>
+      <a class="corner-btn corner-btn-secondary" href="/portfolio">Gallery</a>
     </div>
-    <div class="feature-pair">
-      <figure><img src="/work/golden-hour-realty/assets/garden-entrance.webp" alt="Palms framing a glass-fronted house in late afternoon light" width="752" height="1344" fetchpriority="high"><figcaption>Garden entrance</figcaption></figure>
-      <figure><img src="/work/golden-hour-realty/assets/city-balcony.webp" alt="A covered balcony facing the city skyline at sunset" width="752" height="1344"><figcaption>City balcony</figcaption></figure>
-    </div>
-  </section>
-  <section id="film" class="film-band" aria-labelledby="film-title">
-    <div class="wrap film-grid">
-      <div class="film-copy">
-        <h2 id="film-title">Inside the<br><em>Glass House.</em></h2>
-        <p class="lead">Walk through the open-plan living room and island kitchen, then join the agent on the balcony for the last light of the day.</p>
-        <p class="film-facts">4 bedrooms <span>·</span> 3 baths <span>·</span> 22-second tour</p>
-        <div class="actions">
-          <a class="btn" href="/work/golden-hour-realty?home=glass-house#tour" id="view-glass-house">Draft a tour request</a>
-          <a class="detail-link" href="/work/golden-hour-realty/glass-house.html#gallery">See the photo gallery</a>
+  </header>
+
+  <main id="stage" class="stage" aria-label="Golden Hour Realty Glass House architectural walkthrough">
+    <div class="world" id="world">
+      <!-- Scene 4: Twilight Balcony Sanctuary -->
+      <section class="scene" id="scene-4" data-scene="4" aria-label="Covered limestone balcony at dusk">
+        <img class="layer z-scene" id="s4-scene" src="/work/golden-hour-realty/assets/nb-s4-balcony.webp" alt="Covered limestone balcony overlooking valley twilight and city lights" width="2720" height="1530">
+        <div class="layer scene-veil" id="s4-veil" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 3: Oak & Marble Kitchen -->
+      <section class="scene" id="scene-3" data-scene="3" aria-label="Open-plan white-oak and marble kitchen">
+        <img class="layer z-door-slider" id="s3-slider" src="/work/golden-hour-realty/assets/nb-s3-door-slider.webp" alt="" width="2720" height="1530" aria-hidden="true">
+        <img class="layer z-portal" id="s3-portal" src="/work/golden-hour-realty/assets/nb-s3-portal.webp" alt="Open-plan white-oak and veined marble kitchen opening onto twilight terrace" width="2720" height="1530">
+        <div class="layer scene-scrim scrim-kitchen" id="s3-scrim" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 2: Double-Height Living Room -->
+      <section class="scene" id="scene-2" data-scene="2" aria-label="Double-height limestone and glass living room">
+        <img class="layer z-portal" id="s2-portal" src="/work/golden-hour-realty/assets/nb-s2-portal.webp" alt="Double-height travertine living room with open kitchen archway on left" width="2720" height="1530">
+        <div class="layer scene-scrim scrim-living" id="s2-scrim" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 1: The Glass House Exterior -->
+      <section class="scene" id="scene-1" data-scene="1" aria-label="The Glass House exterior at twilight">
+        <img class="layer z-door-leaf" id="s1-door-left" src="/work/golden-hour-realty/assets/nb-s1-door-left.webp" alt="" width="2720" height="1530" aria-hidden="true" fetchpriority="high">
+        <img class="layer z-door-leaf" id="s1-door-right" src="/work/golden-hour-realty/assets/nb-s1-door-right.webp" alt="" width="2720" height="1530" aria-hidden="true" fetchpriority="high">
+        <img class="layer z-portal" id="s1-portal" src="/work/golden-hour-realty/assets/nb-s1-portal.webp" alt="Modern travertine and black-steel Glass House exterior at golden hour with reflecting pool" width="2720" height="1530" fetchpriority="high">
+        <video class="layer z-ambient" id="s1-ambient" src="/work/golden-hour-realty/assets/s1-ambient.mp4" muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback aria-hidden="true"></video>
+        <div class="cover-wrap" id="cover-wrap">
+          <p class="cover-kicker">TRIANGLE COLLECTION</p>
+          <h1 class="cover-title">Golden Hour</h1>
         </div>
-        <details class="film-transcript">
-          <summary>Read the film transcript</summary>
-          <p>The agent welcomes you outside the house. “Just listed. Four bedrooms, three baths, and light in every single room.”</p>
-          <p>The film moves through the open-plan living room and kitchen. On the balcony, the agent says, “Sunsets like this every night. Book your private viewing before the weekend.”</p>
-        </details>
-      </div>
-      <figure class="film-player">
-        <video id="property-film" muted controls playsinline preload="metadata" poster="/work/golden-hour-realty/assets/film-poster.webp" width="1080" height="1920" aria-label="Golden Hour Realty tour of the Glass House" aria-describedby="film-description" tabindex="0">
-          <source src="/work/golden-hour-realty/assets/real_estate_v2c-voice-v2.mp4" type="video/mp4">
-          <a href="/work/golden-hour-realty/assets/real_estate_v2c-voice-v2.mp4">Open the property film</a>
-        </video>
-        <figcaption id="film-description">Concept ad, AI generated. Brand and presenter are fictional.</figcaption>
-      </figure>
+        <img class="layer z-roof-fg" id="s1-roof" src="/work/golden-hour-realty/assets/nb-s1-roof-fg.webp" alt="" width="2720" height="1530" aria-hidden="true" fetchpriority="high">
+      </section>
     </div>
-  </section>
-  <section class="listings-area" id="homes">
-    <div class="wrap section-pad">
-      <div class="section-intro">
-        <h2>The Triangle collection.</h2>
-        <p>Explore three sample homes in North Carolina, from a shaded Durham porch to a townhouse in Hillsborough.</p>
-      </div>
-      <div class="filters">
-        <label for="city">City<select id="city"><option value="">All cities</option><option>Durham</option><option>Raleigh</option><option>Hillsborough</option></select></label>
-        <label for="bedrooms">Bedrooms<select id="bedrooms"><option value="0">Any size</option><option value="2">2 or more</option><option value="3">3 or more</option></select></label>
-        <span class="listing-count" id="listing-count" role="status">3 homes</span>
-        <button class="text-btn" id="clear-filters" type="button" hidden>Clear filters</button>
-      </div>
-      <div class="home-grid">
-        <article class="home-card" data-city="Durham" data-beds="2">
-          <a class="card-link" href="/work/golden-hour-realty/maple-porch-bungalow.html">
-            <div class="card-image"><img src="/work/golden-hour-realty/assets/porch.webp" alt="The shaded porch, green front door, and brick steps of an ivory bungalow" loading="lazy" width="900" height="600"></div>
-            <div class="card-line"><span>Durham, NC</span><strong>$385,000</strong></div>
-            <h3>Maple Porch Bungalow</h3>
-          </a>
-          <p>2 beds <span>·</span> 1 bath <span>·</span> 1,180 sq ft</p>
-          <a class="detail-link" href="/work/golden-hour-realty/maple-porch-bungalow.html" aria-label="View details for Maple Porch Bungalow">View property</a>
-        </article>
-        <article class="home-card" data-city="Raleigh" data-beds="3">
-          <a class="card-link" href="/work/golden-hour-realty/grove-brick-ranch.html">
-            <div class="card-image"><img src="/work/golden-hour-realty/assets/brick-house.webp" alt="Single-story red-brick ranch beneath mature oak trees" loading="lazy" width="900" height="600"></div>
-            <div class="card-line"><span>Raleigh, NC</span><strong>$449,000</strong></div>
-            <h3>Grove Brick Ranch</h3>
-          </a>
-          <p>3 beds <span>·</span> 2 baths <span>·</span> 1,560 sq ft</p>
-          <a class="detail-link" href="/work/golden-hour-realty/grove-brick-ranch.html" aria-label="View details for Grove Brick Ranch">View property</a>
-        </article>
-        <article class="home-card" data-city="Hillsborough" data-beds="3">
-          <a class="card-link" href="/work/golden-hour-realty/bluebird-townhouse.html">
-            <div class="card-image"><img src="/work/golden-hour-realty/assets/blue-house.webp" alt="Two-story blue clapboard townhouse as seen from the sidewalk" loading="lazy" width="900" height="600"></div>
-            <div class="card-line"><span>Hillsborough, NC</span><strong>$415,000</strong></div>
-            <h3>Bluebird Townhouse</h3>
-          </a>
-          <p>3 beds <span>·</span> 2½ baths <span>·</span> 1,430 sq ft</p>
-          <a class="detail-link" href="/work/golden-hour-realty/bluebird-townhouse.html" aria-label="View details for Bluebird Townhouse">View property</a>
-        </article>
-      </div>
-      <p id="no-homes" hidden>There are no sample homes with this combination. Try another city or fewer bedrooms.</p>
+
+    <!-- Viewport-pinned Copy Stage -->
+    <div class="copy-stage">
+      <article class="scene-copy copy-bottom-left copy-light copy-card" id="copy-1">
+        <p class="scene-eyebrow">Triangle Collection · The Glass House</p>
+        <h2>Slide open the <em>front</em> doors.</h2>
+        <p>Scroll down to retract the black-steel entry leaves into the limestone frame and walk continuously through the open house.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-scroll-to="0.34">Walk inside</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-right copy-light copy-card" id="copy-2" inert aria-hidden="true">
+        <p class="scene-eyebrow">Double-Height Living Room</p>
+        <h2>Glance straight to the <em>kitchen.</em></h2>
+        <p>Warm travertine, linen seating, and direct sightlines through the open left archway into the kitchen beyond.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="film-dialog">Watch 22-sec Property Film</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-left copy-light copy-card" id="copy-3" inert aria-hidden="true">
+        <p class="scene-eyebrow">Oak &amp; Marble Kitchen</p>
+        <h2>Direct access to the <em>evening</em> air.</h2>
+        <p>Veined waterfall marble, white-oak millwork, and floor-to-ceiling terrace glass sliding open onto sunset hills.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="tour-dialog">Plan Private Viewing</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-center copy-light" id="copy-4" inert aria-hidden="true">
+        <p class="scene-eyebrow">Private Viewings &amp; Advisory</p>
+        <h2>Step onto the <em>sunset</em> terrace.</h2>
+        <p>Prepare a private showing brief, estimate a Triangle valuation range, or take our seven-slide buyer guide to your next tour.</p>
+        <div class="finale-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="tour-dialog">Request Private Tour</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="valuation-dialog">Home Valuation Brief</button>
+        </div>
+        <div class="finale-meta">
+          <a href="/work/golden-hour-realty/showing-guide.html">Buyer guide</a>
+          <a href="/portfolio">Back to Aaron's gallery</a>
+          <a href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call</a>
+        </div>
+      </article>
     </div>
-  </section>
-  <section id="buyer-guide" class="wrap resource section-pad">
-    <figure>
-      <a href="/work/golden-hour-realty/showing-guide.html#slides" aria-label="Open the seven showing guide slides">
-        <img src="/work/golden-hour-realty/assets/showing-guide/overview.jpg" alt="All seven Golden Hour Realty slides, from the glass house cover to the showing checklist." loading="lazy" width="1356" height="846">
-      </a>
-    </figure>
-    <div>
-      <h2>What the photos<br><em>leave out.</em></h2>
-      <p class="lead">Can you hear the street with the windows shut? Will your sofa make the turn? Our showing guide gives you five questions to take through the front door.</p>
-      <a class="detail-link" href="/work/golden-hour-realty/showing-guide.html#slides">View the seven-slide guide</a>
-    </div>
-  </section>
-  <section id="tour" class="tour-area">
-    <div class="wrap section-pad tour-grid">
-      <div class="tour-copy">
-        <h2>See it<br><em>in person.</em></h2>
-        <p class="lead">Pick a home and a preferred visit window. You can save the request together with anything you want to ask at the showing.</p>
+  </main>
+
+  <div id="scroll-track" class="scroll-track" aria-hidden="true"></div>
+
+  <!-- Private Tour Planner Modal -->
+  <dialog id="tour-dialog" class="modal" aria-labelledby="tour-dialog-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="tour-dialog-title">Private <em>Tour</em> Desk</h2>
+        <button type="button" class="modal-close" data-close-dialog="tour-dialog" aria-label="Close private tour desk">Close</button>
       </div>
-      <div class="tour-panel">
-        <noscript><p>The tour planner runs in your browser. <a href="/work/golden-hour-realty/showing-guide.html">Read the showing guide</a> or enable JavaScript to draft a request.</p></noscript>
-        <form id="tour-form" class="form-grid" method="dialog" hidden>
-          <label class="field full">Which home?
-            <select id="tour-home" name="home">
-                <option value="maple-porch-bungalow">Maple Porch Bungalow</option>
-                <option value="grove-brick-ranch">Grove Brick Ranch</option>
-                <option value="bluebird-townhouse">Bluebird Townhouse</option>
-                <option value="glass-house">The Glass House</option>
+      <p class="modal-note">Fictional residential real estate portfolio demo. Preview and download a tour brief locally; no visit is scheduled.</p>
+
+      <div class="home-preview-card">
+        <img id="tour-preview-img" src="/work/golden-hour-realty/assets/nb-s1-exterior.webp" alt="The Glass House exterior at golden hour" width="2720" height="1530">
+        <div>
+          <strong id="tour-preview-title">The Glass House</strong>
+          <span id="tour-preview-specs">Triangle Showcase · 4 beds · 3 baths · Sunset balcony</span>
+        </div>
+      </div>
+
+      <form id="tour-form" class="modal-form">
+        <label class="field">
+          <span>Select residence</span>
+          <select id="tour-home" name="home">
+            <option value="glass-house">The Glass House — Featured Residence</option>
+            <option value="maple-porch-bungalow">Maple Porch Bungalow — Durham ($385,000)</option>
+            <option value="grove-brick-ranch">Grove Brick Ranch — Raleigh ($449,000)</option>
+            <option value="bluebird-townhouse">Bluebird Townhouse — Hillsborough ($415,000)</option>
+          </select>
+        </label>
+        <div class="form-row-2">
+          <label class="field">
+            <span>Preferred day</span>
+            <select name="day">
+              <option value="Weekday">Weekday</option>
+              <option value="Saturday">Saturday</option>
+              <option value="Sunday">Sunday</option>
             </select>
           </label>
-          <label class="field">Preferred day
-            <select name="day"><option>Weekday</option><option>Saturday</option><option>Sunday</option></select>
+          <label class="field">
+            <span>Light window</span>
+            <select name="time">
+              <option value="Morning (9:30 AM)">Morning (9:30 AM)</option>
+              <option value="Afternoon (2:00 PM)">Afternoon (2:00 PM)</option>
+              <option value="Golden Hour (5:30 PM)">Golden Hour (5:30 PM)</option>
+            </select>
           </label>
-          <label class="field">Time of day
-            <select name="time"><option>Morning</option><option>Afternoon</option><option>Early evening</option></select>
-          </label>
-          <label class="field full">A question for the tour <small>Optional</small>
-            <textarea name="question" rows="2" maxlength="900" placeholder="I’d like to measure the living room doorway."></textarea>
-          </label>
-          <p class="hint full">Demo tour desk. Your entries stay in this tab. You can preview and download a request without scheduling a visit.</p>
-          <div class="full"><button class="btn" type="submit">Preview tour request</button></div>
-        </form>
-        <section id="tour-result" class="result" aria-live="polite" hidden>
-          <h3>Your tour request</h3>
-          <p id="tour-summary"></p>
-          <div class="actions">
-            <button id="download-tour" type="button" class="text-btn">Download a copy</button>
-            <a id="tour-field-sheet" href="/work/golden-hour-realty/showing-guide.html#notes">Open notes for this home</a>
-          </div>
-          <span class="hint" id="tour-status" role="status"></span>
-        </section>
+        </div>
+        <label class="field">
+          <span>Question for the showing (optional)</span>
+          <textarea name="question" rows="2" maxlength="900" placeholder="Check afternoon light in the living room and doorway clearance."></textarea>
+        </label>
+        <button type="submit" class="modal-submit">Prepare Tour Brief</button>
+      </form>
+
+      <div id="tour-status" class="modal-status" role="status" hidden>
+        <p id="tour-summary-text" style="margin:0;white-space:pre-line;"></p>
+        <div class="modal-actions-row">
+          <button type="button" id="download-tour-btn" class="btn-secondary-inline">Download .txt brief</button>
+        </div>
       </div>
     </div>
-  </section>
-</main>
-<footer class="agency-footer">
-  <div class="wrap footer-main">
-    <a class="agency-brand" href="/work/golden-hour-realty"><img class="brand-logo" src="/work/golden-hour-realty/assets/golden-hour-realty.png" width="520" height="277" alt="Golden Hour Realty"></a>
-    <nav aria-label="Footer navigation">
-      <a href="/work/golden-hour-realty#homes">Homes</a>
-      <a href="/work/golden-hour-realty/approach.html">Our approach</a>
-      <a href="/work/golden-hour-realty/showing-guide.html">Buyer guide</a>
-    </nav>
-  </div>
-  <div class="wrap footer-fine">
-    <p>Golden Hour Realty · Residential real estate</p>
-    <p><a href="/portfolio">Portfolio concept by Aaron Novicio.</a> The agency, properties, and prices are fictional. Home imagery created with AI.</p>
-  </div>
-</footer>
+  </dialog>
+
+  <!-- Home Valuation Brief Modal -->
+  <dialog id="valuation-dialog" class="modal" aria-labelledby="valuation-dialog-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="valuation-dialog-title">Home <em>Valuation</em> Brief</h2>
+        <button type="button" class="modal-close" data-close-dialog="valuation-dialog" aria-label="Close valuation estimator">Close</button>
+      </div>
+      <p class="modal-note">Estimate an illustrative Triangle market range based on submarket, footprint, and architectural light quality.</p>
+      <form id="valuation-form" class="modal-form">
+        <div class="form-row-2">
+          <label class="field">
+            <span>Triangle area</span>
+            <select name="area">
+              <option value="durham">Durham ($295 / sq ft base)</option>
+              <option value="raleigh">Raleigh ($315 / sq ft base)</option>
+              <option value="chapel-hill">Chapel Hill ($345 / sq ft base)</option>
+              <option value="hillsborough">Hillsborough ($275 / sq ft base)</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Bedrooms</span>
+            <select name="beds">
+              <option value="2">2 Bedrooms</option>
+              <option value="3" selected>3 Bedrooms</option>
+              <option value="4">4+ Bedrooms</option>
+            </select>
+          </label>
+        </div>
+        <div class="form-row-2">
+          <label class="field">
+            <span>Heated sq ft</span>
+            <input type="number" name="sqft" min="750" max="6500" step="50" value="1850" required>
+          </label>
+          <label class="field">
+            <span>Condition &amp; daylight</span>
+            <select name="tier">
+              <option value="1.0">Well-maintained classic</option>
+              <option value="1.12" selected>Renovated + strong natural light</option>
+              <option value="1.26">Architectural / custom glazing</option>
+            </select>
+          </label>
+        </div>
+        <button type="submit" class="modal-submit">Calculate Valuation Range</button>
+      </form>
+      <div id="valuation-output" class="valuation-output" role="status" hidden>
+        <p style="margin:0;font-size:0.82rem;color:var(--modal-muted);text-transform:uppercase;letter-spacing:0.1em;font-weight:600;">Illustrative Advisory Range</p>
+        <p id="valuation-range" class="valuation-range"></p>
+        <p id="valuation-note" style="margin:0;font-size:0.86rem;color:var(--modal-ink);"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Property Film Modal -->
+  <dialog id="film-dialog" class="modal" aria-labelledby="film-dialog-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="film-dialog-title">Inside <em>The Glass House</em></h2>
+        <button type="button" class="modal-close" data-close-dialog="film-dialog" aria-label="Close property film">Close</button>
+      </div>
+      <video class="modal-video" data-autoplay-in-dialog controls muted playsinline preload="metadata" poster="/work/golden-hour-realty/assets/film-poster.webp" src="/work/golden-hour-realty/assets/real_estate_v2c-voice-v2.mp4">
+        <a href="/work/golden-hour-realty/assets/real_estate_v2c-voice-v2.mp4">Open property film</a>
+      </video>
+      <p class="modal-note" style="margin:0.75rem 0 0;">Concept tour film, AI generated. The agency, properties, and prices are fictional.</p>
+    </div>
+  </dialog>
 </body>
 </html>

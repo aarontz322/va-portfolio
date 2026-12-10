@@ -1,6 +1,6 @@
 "use client";
 import { motion, AnimatePresence } from "framer-motion";
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { BorderTrail } from "@/components/ui/border-trail";
@@ -129,61 +129,10 @@ const websites = portfolioProjects.map(project => ({
   action: "Open live demo",
   previewVideo: project.previewVideo,
 })) satisfies (HelixSample & { desc: string; previewVideo?: string })[];
-function PortraitIntro() {
-  const intro = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const element = intro.current;
-    if (!element || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    element.dataset.arrival = "waiting";
-    const observer = new IntersectionObserver(entries => {
-      if (!entries[0].isIntersecting) return;
-      element.dataset.arrival = "visible";
-      observer.disconnect();
-    }, { threshold: .32 });
-    observer.observe(element);
-    return () => observer.disconnect();
-  }, []);
-  const lettering = (word: string, start = 0) => Array.from(word, (char, index) =>
-    <span aria-hidden="true" key={index} className={styles.letter} style={{ "--letter": index + start } as CSSProperties}>{char === " " ? "\u00a0" : char}</span>
-  );
-  return (
-    <div ref={intro} data-aaron-intro="" className={styles.intro}>
-      <div className={styles.introComposition}>
-        <h2 aria-label="Hey, I’m Aaron" className={styles.greeting}>
-          <span data-helix-intro-line="first" className={styles.greetingLine}>
-            <span className={styles.word}>{lettering("Hey, I’m")}</span>
-            <span className={styles.portrait} data-aaron-portrait="">
-              <Image src="/aaron-intro-portrait.png" alt="Aaron Novicio" fill sizes="(max-width: 1280px) 13vw, 171px" />
-            </span>
-          </span>
-          <span data-helix-intro-line="second" className={styles.nameLine}><span className={styles.word}>{lettering("Aaron", 5)}</span></span>
-        </h2>
-        <p className={styles.sampleCount}>({websites.length} {websites.length === 1 ? "website" : "websites"})</p>
-      </div>
-      <div className={styles.introLinks}>
-        <div className={styles.sampleShortcuts}>
-          <a href="#va-samples">VA, leads &amp; CRM samples</a>
-          <a href="#work-card-list">Website projects</a>
-          <Link href="/portfolio#figma-design">Figma UI &amp; Klaviyo</Link>
-        </div>
-        <p>Scroll to explore <span aria-hidden="true">↓</span></p>
-      </div>
-    </div>
-  );
-}
 
 function OtherWorkSamples() {
   const [active, setActive] = useState("all");
   const cardList = useRef<HTMLDivElement>(null);
-  const disclosure = useRef<HTMLDetailsElement>(null);
-  useEffect(() => {
-    const openFromHash = () => {
-      if (location.hash === "#va-samples" && disclosure.current) disclosure.current.open = true;
-    };
-    openFromHash();
-    window.addEventListener("hashchange", openFromHash);
-    return () => window.removeEventListener("hashchange", openFromHash);
-  }, []);
   const filtered = works.filter((w) => active === "all" || w.category === active);
 
   // Browsers without scroll-driven CSS still get an entrance and exit.
@@ -201,8 +150,15 @@ function OtherWorkSamples() {
   }, [active]);
 
   return (
-    <details ref={disclosure} data-other-samples="" className={styles.otherSamples} open={!websites.length || undefined}>
-      <summary id="va-samples">Lead generation, CRM &amp; operations samples</summary>
+    <div id="va-samples" tabIndex={-1} data-other-samples="" className={styles.vaSection}>
+      <div className={styles.cardHeader}>
+        <h2 className="font-display font-bold text-3xl md:text-5xl tracking-[-0.03em]">Lead generation, CRM &amp; operations samples</h2>
+        <p className="flex flex-wrap gap-x-5 gap-y-1">
+          <a href="#work-card-list" className="min-h-11 inline-flex items-center text-[hsl(var(--muted-foreground))] underline underline-offset-4 hover:text-[hsl(var(--foreground))]">Website projects</a>
+          <Link href="/portfolio" className="min-h-11 inline-flex items-center text-[hsl(var(--muted-foreground))] underline underline-offset-4 hover:text-[hsl(var(--foreground))]">Website gallery</Link>
+          <Link href="/portfolio#figma-design" className="min-h-11 inline-flex items-center text-[hsl(var(--muted-foreground))] underline underline-offset-4 hover:text-[hsl(var(--foreground))]">Figma UI &amp; Klaviyo</Link>
+        </p>
+      </div>
       <div ref={cardList} className="mt-6">
         <div role="group" aria-label="Filter work cards" className="flex flex-wrap gap-2 mb-8">
           {tabs.map((tab) => (
@@ -331,14 +287,17 @@ function OtherWorkSamples() {
         </ul>
         </>}
       </div>
-    </details>
+    </div>
   );
 }
 
 export function WorksSection() {
   return (
     <section id="works" aria-label="Work samples" className={styles.works}>
-      {!!websites.length && <WorkHelix samples={websites} intro={<PortraitIntro />} />}
+      <div className={styles.vaContainer}>
+        <OtherWorkSamples />
+      </div>
+      {!!websites.length && <WorkHelix samples={websites} />}
       <div id="work-card-list" tabIndex={-1} className={styles.cardList}>
         {!!websites.length && <>
           <div className={styles.cardHeader}>
@@ -352,7 +311,6 @@ export function WorksSection() {
           </div>
           <WebsiteGrid projects={websites} />
         </>}
-        <OtherWorkSamples />
       </div>
     </section>
   );

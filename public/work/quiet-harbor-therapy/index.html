@@ -3,109 +3,200 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f5f0">
-  <meta name="description" content="Spend a moment by the water, explore what to ask before a first therapy visit, and make a personal list for an introductory call. An illustrated portfolio concept.">
+  <meta name="theme-color" content="#eef0ea">
+  <meta name="description" content="Spend a quiet moment by the water, explore what to ask before a first therapy visit, and build personal call notes for an introductory session.">
   <title>Quiet Harbor Therapy | Your first visit</title>
   <link rel="icon" href="/work/quiet-harbor-therapy/assets/harbor-mark.webp" type="image/webp">
-  <link rel="stylesheet" href="/work/quiet-harbor-therapy/assets/type.css">
-  <link rel="stylesheet" href="/work/quiet-harbor-therapy/site.css">
-  <noscript><style>[data-plan]{display:none}</style></noscript>
-  <script defer src="/work/quiet-harbor-therapy/download.js"></script>
-  <script defer src="/work/quiet-harbor-therapy/site.js"></script>
-<meta name="robots" content="noindex,follow">
-<link rel="canonical" href="https://portfolio.kotsaaron.com/work/quiet-harbor-therapy">
-<link rel="stylesheet" href="/work/demo-context.css">
+  <link rel="canonical" href="https://portfolio.kotsaaron.com/work/quiet-harbor-therapy">
+  <meta name="robots" content="noindex,follow">
+  <link rel="stylesheet" href="/work/shared/kiro-scroll-engine.css">
+  <link rel="stylesheet" href="/work/quiet-harbor-therapy/theme.css">
+  <script src="/work/shared/kiro-scroll-engine.js" defer></script>
+  <script src="/work/quiet-harbor-therapy/download.js" defer></script>
+  <script src="/work/quiet-harbor-therapy/theme.js" defer></script>
 </head>
-<body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <aside class="demo-context" aria-label="About this project"><a href="/portfolio">← Aaron’s gallery</a><div class="demo-context-actions"><span>Fictional therapy practice</span><a class="demo-context-cta" href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call →</a></div></aside>
-  <header class="mast">
-    <div class="shell mast-inner">
-      <a class="brand" href="#top" aria-label="Quiet Harbor Therapy home"><img src="/work/quiet-harbor-therapy/assets/harbor-mark.webp" width="58" height="49" alt=""><span>Quiet Harbor<small>Therapy</small></span></a>
-      <nav aria-label="Main navigation">
-        <a href="#first-visit">Your first visit</a>
-        <a href="#film">The film</a>
-        <button type="button" class="button outline" data-plan>Call notes</button>
-      </nav>
+<body>
+  <div id="stage-loader" class="stage-loader" aria-hidden="true">
+    <span class="loader-wordmark">QUIET HARBOR</span>
+  </div>
+
+  <header class="corner-nav" data-tone="light" inert aria-hidden="true">
+    <button type="button" class="corner-brand" id="nav-top-btn" aria-label="Quiet Harbor Therapy, back to top">Quiet Harbor</button>
+    <div class="corner-actions">
+      <button type="button" class="corner-btn corner-btn-primary" data-open-dialog="planner-dialog">Call Notes</button>
+      <a class="corner-btn corner-btn-secondary" href="/portfolio">Gallery</a>
     </div>
   </header>
-  <main id="main">
-    <section class="welcome" aria-labelledby="welcome-title">
-      <div class="scene">
-        <img src="/work/quiet-harbor-therapy/assets/harbor.webp" alt="A watercolor rowboat rests by a wooden dock. Across the harbor, a lighthouse stands in the evening light." width="720" height="1280" fetchpriority="high">
-        <video id="harbor-motion" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" data-src="/work/quiet-harbor-therapy/assets/harbor-loop.mp4"></video>
-      </div>
-      <div class="shell welcome-inner"><div class="welcome-copy">
-        <h1 id="welcome-title">A quiet place<br><em>to begin.</em></h1>
-        <p>You can bring just one question to a first conversation about therapy. Start with what you’d most like to know.</p>
-        <div class="hero-actions"><button type="button" class="button solid" data-plan>Build my call notes</button>
-        <a class="text-link" href="#film"><span class="play-icon" aria-hidden="true"></span>Watch the film</a></div>
-      </div></div>
-      <button type="button" id="motion-toggle" class="motion-toggle" hidden aria-controls="harbor-motion"><span class="motion-symbol" aria-hidden="true"></span><span id="motion-label">Play harbor scene</span></button>
-    </section>
-    <section class="first-visit shell" id="first-visit" aria-labelledby="visit-title">
-      <div class="window-art"><img src="/work/quiet-harbor-therapy/assets/window.webp" width="720" height="1280" alt="A cup, a closed notebook and a folded jade blanket on a window seat overlooking the harbor." loading="lazy"></div>
-      <div class="visit-copy">
-        <p class="eyebrow">Your first visit</p>
-        <h2 id="visit-title">Before you <em>book.</em></h2>
-        <p class="intro">A free 15 minute intro call gives you time to ask about the practical things. Here are three places you might start.</p>
-        <div class="questions">
-          <details open><summary>What would a session cost?</summary><div class="answer"><p>You can ask about the session fee, insurance and whether a lower fee is available. It’s okay to ask for the amount before you decide.</p><button class="inline-action" type="button" data-plan="cost">Bring a question about cost</button></div></details>
-          <details><summary>How do we find out if it’s a good fit?</summary><div class="answer"><p>Ask how the therapist usually works and what decisions you would make together. You can take time after the call to think it over.</p><button class="inline-action" type="button" data-plan="fit">Bring a question about fit</button></div></details>
-          <details><summary>What happens at the first visit?</summary><div class="answer"><p>You might want to know who you’ll meet, what paperwork comes first, or how privacy is handled. Pick whichever question matters to you.</p><button class="inline-action" type="button" data-plan="visit">Bring a question about the first visit</button></div></details>
+
+  <main id="stage" class="stage" aria-label="Quiet Harbor Therapy interactive first-visit guide">
+    <div class="world" id="world">
+      <!-- Scene 1: Watercolor Morning Harbor -->
+      <section class="scene" id="scene-1" data-scene="1" data-nav-tone="light" data-cover-fade="transition" aria-label="Quiet morning harbor shoreline">
+        <img class="layer z-scene" src="/work/quiet-harbor-therapy/assets/scene1-shore.webp" alt="Watercolor coastal harbor in soft morning mist with calm sage-teal water and distant cottages" width="1536" height="1024" fetchpriority="high">
+        <div class="layer scene-scrim scrim-shore" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 2: Sunlit Reading Nook -->
+      <section class="scene" id="scene-2" data-scene="2" data-transition="wipe-left" data-nav-tone="light" aria-label="Window reading nook overlooking the harbor">
+        <img class="layer z-scene" src="/work/quiet-harbor-therapy/assets/scene2-nook.webp" alt="Watercolor window seat with a steaming cup of tea, sage blanket, and linen notebook facing the lighthouse" width="1536" height="1024">
+        <div class="layer scene-scrim scrim-nook" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 3: Z-Sandwich Harbor Depth Showcase -->
+      <section class="scene" id="scene-3" data-scene="3" data-transition="split" data-nav-tone="light" data-cover-fade="never" aria-label="Quiet Harbor dock and lighthouse Z-depth showcase">
+        <img class="layer z-scene" src="/work/quiet-harbor-therapy/assets/cover-scene.webp" alt="Calm coastal harbor and glowing distant lighthouse in watercolor mist" width="1536" height="1024">
+        <div class="cover-wrap">
+          <p class="cover-kicker">FIRST VISIT GUIDE</p>
+          <h2 class="cover-title">Quiet Harbor</h2>
         </div>
-      </div>
-    </section>
-    <section class="film-section" id="film" aria-labelledby="film-title">
-      <div class="shell film-inner">
-        <div class="film-copy"><p class="eyebrow">The short film</p>
-          <h2 id="film-title">A moment<br><em>by the water.</em></h2>
-          <p class="intro">Take a seat by the window with our illustrated guide. She introduces a breathing prompt as the scene moves from the reading nook to the harbor. Watch at your own pace.</p>
-          <p class="sound-note">Turn on sound for her voice, the water and the gulls. The words also appear on screen.</p>
-          <a class="text-link square-link" href="/work/quiet-harbor-therapy/assets/quiet_harbor_v1_1x1.mp4">Open the square edition</a>
+        <img class="layer z-near" src="/work/quiet-harbor-therapy/assets/cover-fg.webp" alt="" width="1536" height="1024" aria-hidden="true">
+      </section>
+
+      <!-- Scene 4: Twilight Boathouse Sanctuary -->
+      <section class="scene" id="scene-4" data-scene="4" data-transition="wipe-up" data-finale="nightfall" data-nav-tone="dark" aria-label="Harbor boathouse lantern at twilight">
+        <img class="layer z-scene" src="/work/quiet-harbor-therapy/assets/scene4-lantern.webp" alt="Weathered cedar boathouse with a warm porch lantern beside still twilight water and distant lighthouse" width="1536" height="1024">
+        <div class="layer scene-scrim scrim-lantern" aria-hidden="true"></div>
+      </section>
+    </div>
+
+    <!-- Viewport-pinned Copy Stage -->
+    <div class="copy-stage">
+      <article class="scene-copy copy-left copy-dark" id="copy-1" data-copy-scene="1">
+        <p class="scene-eyebrow">Quiet Harbor Therapy</p>
+        <h1>A quiet place <em>to begin.</em></h1>
+        <p>You can bring just one question to a first conversation about therapy. Start gently with what you would most like to know.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-accent" data-scroll-to="0.55">Explore First Visit Guide</button>
         </div>
-        <figure class="film-figure">
-          <video id="campaign" controls muted playsinline preload="metadata" width="1080" height="1920" poster="/work/quiet-harbor-therapy/assets/guide.webp" aria-label="Quiet Harbor Therapy illustrated short film with captions">
-            <source src="/work/quiet-harbor-therapy/assets/quiet_harbor_v1.mp4" type="video/mp4">
-            <a href="/work/quiet-harbor-therapy/assets/quiet_harbor_v1.mp4">Open the film</a>
-          </video>
-          <figcaption>Concept ad, AI generated. Brand and presenter are fictional.</figcaption>
-        </figure>
-      </div>
-    </section>
-    <section id="call" class="call-section shell" aria-labelledby="call-title">
-      <div><p class="eyebrow">Your call notes</p><h2 id="call-title">What would <em>you</em> like to ask?</h2></div>
-      <div><p>Choose a few questions, then keep a copy for your conversation. This portfolio demo makes a call plan you can download. It doesn’t book an appointment.</p>
-      <noscript><p>Enable JavaScript to build your notes, or write down a question from the first visit guide.</p></noscript>
-      <button type="button" class="button solid" data-plan>Build my call notes</button></div>
-    </section>
+      </article>
+
+      <article class="scene-copy copy-left copy-dark copy-card" id="copy-2" data-copy-scene="2" inert aria-hidden="true">
+        <p class="scene-eyebrow">Before You Book</p>
+        <h2>A calm 15-minute <em>intro call.</em></h2>
+        <p>Ask openly about session fees, insurance, privacy, and pace. You can take all the time you need afterward to decide if it feels right.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-accent" data-open-dialog="film-dialog">Watch Short Film</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-bottom-right copy-light copy-card" id="copy-3" data-copy-scene="3" inert aria-hidden="true">
+        <p class="scene-eyebrow">At Your Own Pace</p>
+        <h2>Questions worth <em>bringing.</em></h2>
+        <p>Build a private list of prompts for your first introductory call and save a copy locally.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="planner-dialog">Build Call Notes</button>
+        </div>
+      </article>
+
+      <article class="scene-copy copy-center copy-light" id="copy-4" data-copy-scene="4" inert aria-hidden="true">
+        <p class="scene-eyebrow">Introductory Call &amp; Intake</p>
+        <h2>What would <em>you</em> like to ask?</h2>
+        <p>Prepare your personal call checklist or draft a gentle first-session inquiry. Nothing leaves your browser.</p>
+        <div class="finale-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="planner-dialog">Build Call Notes</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="intake-dialog">First Session Inquiry</button>
+        </div>
+        <div class="finale-meta">
+          <a href="/portfolio">Back to Aaron's gallery</a>
+          <a href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call</a>
+          <a href="https://988lifeline.org/get-help/" target="_blank" rel="noopener noreferrer">U.S. crisis support</a>
+        </div>
+      </article>
+    </div>
   </main>
-  <footer><div class="shell footer-inner">
-    <img class="footer-brand" src="/work/quiet-harbor-therapy/assets/quiet_harbor_logo_tight.png" width="580" height="459" alt="Quiet Harbor Therapy">
-    <p>Fictional therapy practice. <a class="portfolio-return" href="/portfolio">Portfolio concept by Aaron Novicio.</a></p>
-    <a href="https://988lifeline.org/get-help/">U.S. crisis support</a>
-  </div></footer>
-  <dialog id="planner" aria-labelledby="plan-title">
-    <div class="dialog-top"><p class="eyebrow">Quiet Harbor Therapy</p><button type="button" class="close" aria-label="Close call notes" id="close-plan">×</button></div>
-    <div id="choices"><h2 id="plan-title" tabindex="-1">Your <em>call notes.</em></h2>
-      <p>Pick the questions you want to bring to a free 15 minute intro call. Your choices stay in this tab.</p>
-      <form id="plan-form">
-        <fieldset><legend>Questions to take with you</legend>
-          <label><input type="checkbox" name="question" value="cost"><span>What is the session fee, and do you take my insurance?</span></label>
-          <label><input type="checkbox" name="question" value="fee"><span>Do you offer a lower fee, and how does that work?</span></label>
-          <label><input type="checkbox" name="question" value="fit"><span>How would we decide what to work on together?</span></label>
-          <label><input type="checkbox" name="question" value="visit"><span>What should I expect at the first appointment?</span></label>
-          <label><input type="checkbox" name="question" value="privacy"><span>How will you explain privacy and its limits?</span></label>
-        </fieldset>
-        <div class="dialog-actions"><button class="button solid" id="review" type="submit" disabled>Review my notes</button><span id="count" role="status">0 selected</span></div>
+
+  <div id="scroll-track" class="scroll-track" aria-hidden="true"></div>
+
+  <!-- Call Notes Checklist Modal -->
+  <dialog id="planner-dialog" class="modal" aria-labelledby="plan-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="plan-title" tabindex="-1">Your <em>call notes.</em></h2>
+        <button type="button" class="modal-close" data-close-dialog="planner-dialog" aria-label="Close call notes">Close</button>
+      </div>
+      <p class="modal-note">Pick the questions you want to bring to a free 15-minute intro call. Your choices stay private in this tab.</p>
+
+      <div id="planner-choices">
+        <form id="plan-form">
+          <fieldset class="checklist-fieldset">
+            <legend>Questions to take with you</legend>
+            <label class="check-item"><input type="checkbox" name="question" value="cost"><span>What is the session fee, and do you take my insurance?</span></label>
+            <label class="check-item"><input type="checkbox" name="question" value="fee"><span>Do you offer a lower sliding-scale fee, and how does that work?</span></label>
+            <label class="check-item"><input type="checkbox" name="question" value="fit"><span>How would we decide what to work on together?</span></label>
+            <label class="check-item"><input type="checkbox" name="question" value="visit"><span>What should I expect at the first appointment?</span></label>
+            <label class="check-item"><input type="checkbox" name="question" value="privacy"><span>How will you explain privacy and its limits?</span></label>
+          </fieldset>
+          <div class="planner-footer-row">
+            <span id="plan-count" class="planner-count" role="status">0 selected</span>
+            <button class="modal-submit" id="plan-review-btn" type="submit" disabled>Review my notes</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="planner-result" hidden>
+        <h3 id="result-heading" tabindex="-1" style="margin:0 0 0.35rem;font-family:var(--display-font);font-size:1.35rem;font-weight:400;">Ready to take along</h3>
+        <ul id="question-list" class="notes-output-list"></ul>
+        <div class="planner-footer-row">
+          <button type="button" class="btn-secondary-inline" id="plan-edit-btn">Edit questions</button>
+          <button type="button" class="modal-submit" id="plan-download-btn">Download .txt notes</button>
+        </div>
+        <p id="download-status" class="modal-status" role="status" hidden></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Gentle First Session / Intake Inquiry Modal -->
+  <dialog id="intake-dialog" class="modal" aria-labelledby="intake-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="intake-title">First Session <em>Inquiry</em></h2>
+        <button type="button" class="modal-close" data-close-dialog="intake-dialog" aria-label="Close intake inquiry">Close</button>
+      </div>
+      <p class="modal-note">Fictional therapy practice portfolio demo. No personal data is transmitted or stored externally.</p>
+      <form id="intake-form" class="modal-form">
+        <label class="field">
+          <span>Session format</span>
+          <select name="format">
+            <option value="Individual Adult · Coastal Office">Individual Adult · Coastal Office</option>
+            <option value="Individual Adult · Telehealth Video">Individual Adult · Telehealth Video</option>
+            <option value="15-Minute Intro Phone Call">15-Minute Intro Phone Call</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>What brings you in right now</span>
+          <select name="focus">
+            <option value="Anxiety &amp; overwhelm">Anxiety &amp; overwhelm</option>
+            <option value="Life transition or grief">Life transition or grief</option>
+            <option value="Burnout &amp; boundaries">Burnout &amp; boundaries</option>
+            <option value="Prefer to share during the call">Prefer to share during the call</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Preferred cadence / time</span>
+          <select name="timing">
+            <option value="Quiet morning (8:30 AM – 11:30 AM)">Quiet morning (8:30 AM – 11:30 AM)</option>
+            <option value="Midday (12:00 PM – 3:00 PM)">Midday (12:00 PM – 3:00 PM)</option>
+            <option value="Late afternoon (4:00 PM – 6:30 PM)">Late afternoon (4:00 PM – 6:30 PM)</option>
+          </select>
+        </label>
+        <button type="submit" class="modal-submit">Prepare Inquiry Summary</button>
       </form>
+      <div id="intake-status" class="modal-status" role="status" hidden></div>
     </div>
-    <div id="result" hidden><h2 id="result-title" tabindex="-1">Ready to <em>take along.</em></h2>
-      <p>Your questions for an introductory call</p><ul id="question-list"></ul>
-      <div class="dialog-actions"><button class="button solid" id="download" type="button">Download my notes</button><button class="inline-action" id="edit" type="button">Edit questions</button></div>
-      <p class="download-status" role="status" id="download-status"></p>
+  </dialog>
+
+  <!-- Illustrated Short Film Modal -->
+  <dialog id="film-dialog" class="modal" aria-labelledby="film-dialog-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="film-dialog-title">A Moment <em>by the Water</em></h2>
+        <button type="button" class="modal-close" data-close-dialog="film-dialog" aria-label="Close short film">Close</button>
+      </div>
+      <video class="modal-video" data-autoplay-in-dialog controls muted playsinline preload="metadata" poster="/work/quiet-harbor-therapy/assets/guide.webp" src="/work/quiet-harbor-therapy/assets/quiet_harbor_v1.mp4">
+        <a href="/work/quiet-harbor-therapy/assets/quiet_harbor_v1.mp4">Open short film</a>
+      </video>
+      <p class="modal-note" style="margin:0.75rem 0 0;">Turn on sound for her voice, the water, and the gulls. Concept ad, AI generated. Brand and presenter are fictional.</p>
     </div>
-    <small>Portfolio demo. No appointment is booked or personal information sent.</small>
   </dialog>
 </body>
 </html>

@@ -4,99 +4,201 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0e0e10">
-  <meta name="description" content="Meet the VOLTLOOP fabric resistance band set. See the bands in action and build a timed session for your next workout.">
+  <meta name="description" content="Meet the VOLTLOOP fabric resistance band set. Explore the calibrated bands in motion and pace your next workout with the built-in interval session timer.">
   <title>VOLTLOOP | Fabric Resistance Bands</title>
   <link rel="icon" href="/work/voltloop/assets/bolt.png" type="image/png">
-  <link rel="stylesheet" href="/work/voltloop/training.css">
-  <script src="/work/voltloop/training.js" defer></script>
-<meta name="robots" content="noindex,follow">
-<link rel="canonical" href="https://portfolio.kotsaaron.com/work/voltloop">
-<link rel="stylesheet" href="/work/demo-context.css">
+  <link rel="canonical" href="https://portfolio.kotsaaron.com/work/voltloop">
+  <meta name="robots" content="noindex,follow">
+  <link rel="stylesheet" href="/work/shared/kiro-scroll-engine.css">
+  <link rel="stylesheet" href="/work/voltloop/theme.css">
+  <script src="/work/shared/kiro-scroll-engine.js" defer></script>
+  <script src="/work/voltloop/app.js" defer></script>
 </head>
-<body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <aside class="demo-context" aria-label="About this project"><a href="/portfolio">← Aaron’s gallery</a><div class="demo-context-actions"><span>Fictional fitness brand</span><a class="demo-context-cta" href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call →</a></div></aside>
-  <header class="site-head">
-    <div class="wrap head-inner">
-      <a href="#top" class="brand"><img src="/work/voltloop/assets/voltloop-logo.png" width="650" height="131" alt="VOLTLOOP"></a>
-      <nav aria-label="Main navigation"><a href="#set">The set</a><a href="#film">Campaign film</a><a class="nav-timer" href="#session">Session timer</a></nav>
+<body>
+  <div id="stage-loader" class="stage-loader" aria-hidden="true">
+    <span class="loader-wordmark">VOLTLOOP</span>
+  </div>
+
+  <header class="corner-nav" data-tone="dark" inert aria-hidden="true">
+    <button type="button" class="corner-brand" id="nav-top-btn" aria-label="VOLTLOOP, back to top">VOLTLOOP</button>
+    <div class="corner-actions">
+      <button type="button" class="corner-btn corner-btn-primary" data-open-dialog="timer-dialog">Session Timer</button>
+      <a class="corner-btn corner-btn-secondary" href="/portfolio">Gallery</a>
     </div>
   </header>
-  <main id="main">
-    <section id="set" class="hero" aria-labelledby="product-name">
-      <div class="hero-grid wrap">
-        <div class="hero-copy">
-          <p class="category">Fabric resistance set</p>
-          <h1 id="product-name">Three bands.<br><em>One pouch.</em></h1>
-          <p class="lead">Three levels of resistance in soft woven fabric. Take the set from your living room to your gym bag.</p>
-          <div class="actions"><a class="button volt" href="#session">Build a session</a><a class="film-link" id="watch" href="#film"><span class="play-mark" aria-hidden="true"></span>Watch the film</a></div>
+
+  <main id="stage" class="stage" aria-label="VOLTLOOP fabric resistance set story">
+    <div class="world" id="world">
+      <!-- Scene 1: Studio Kit Atmosphere -->
+      <section class="scene" id="scene-1" data-scene="1" data-nav-tone="dark" data-cover-fade="never" aria-label="VOLTLOOP three-band kit">
+        <img class="layer z-scene" src="/work/voltloop/assets/s1-studio-hero.webp" alt="Three woven fabric resistance bands in black, cobalt blue, and volt yellow stacked beside a matte black carry pouch" width="1536" height="1024" fetchpriority="high">
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 2: Heavy-Knit Tension Detail -->
+      <section class="scene" id="scene-2" data-scene="2" data-transition="wipe-left" data-nav-tone="dark" aria-label="Woven resistance band under tension">
+        <img class="layer z-scene" src="/work/voltloop/assets/s2-tension-detail.webp" alt="Athlete stretching an electric cobalt blue woven fabric resistance band horizontally against a dark studio wall" width="1536" height="1024">
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+      </section>
+
+      <!-- Scene 3: Z-Sandwich Depth Showcase (p = 0.55) -->
+      <section class="scene" id="scene-3" data-scene="3" data-transition="split" data-nav-tone="dark" data-cover-fade="never" aria-label="VOLTLOOP studio stage">
+        <img class="layer z-scene" src="/work/voltloop/assets/cover-scene.webp" alt="High-contrast dark athletic training studio with volt yellow and cobalt blue court lines" width="1536" height="1024">
+        <div class="cover-wrap">
+          <p class="cover-kicker">FABRIC RESISTANCE SET</p>
+          <h2 class="cover-title">VOLTLOOP</h2>
         </div>
-        <div class="product-view">
-          <figure class="hero-photo">
-            <img id="set-image" src="/work/voltloop/assets/band-set.webp" alt="Black, electric blue and volt yellow fabric bands stacked beside the VOLTLOOP pouch" width="720" height="1280" fetchpriority="high">
-          </figure>
-          <div class="view-tabs" role="group" aria-label="Product photographs">
-            <button type="button" data-photo="set" aria-pressed="true">The full set</button>
-            <button type="button" data-photo="training" aria-pressed="false">In use</button>
-          </div>
+        <img class="layer z-near" src="/work/voltloop/assets/cover-fg.webp" alt="" width="1536" height="1024" aria-hidden="true">
+      </section>
+
+      <!-- Scene 4: Evening Training Sanctuary (p = 0.96) -->
+      <section class="scene" id="scene-4" data-scene="4" data-transition="wipe-up" data-finale="nightfall" data-nav-tone="dark" aria-label="Evening home training setup">
+        <img class="layer z-scene" src="/work/voltloop/assets/s4-evening-kit.webp" alt="Coiled resistance bands, black pouch, and rolled training mat on a timber bench in an evening home studio" width="1536" height="1024">
+        <div class="layer scene-scrim" aria-hidden="true"></div>
+      </section>
+    </div>
+
+    <div class="copy-stage">
+      <article class="scene-copy copy-left copy-light" id="copy-1" data-copy-scene="1">
+        <p class="scene-eyebrow">Fabric Resistance Set</p>
+        <h1>Three bands. One pouch.</h1>
+        <p>Three calibrated resistance levels in soft woven fabric. Move cleanly from your living room floor to your gym bag.</p>
+        <div class="scene-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="timer-dialog">Interval Session Timer</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="film-dialog">Campaign Film &amp; Kit</button>
         </div>
-      </div>
-    </section>
-    <div class="kit-strip"><dl class="wrap kit-specs">
-      <div><dt>Resistance</dt><dd>Three levels</dd></div>
-      <div><dt>Material</dt><dd>Woven fabric</dd></div>
-      <div><dt>Included</dt><dd>Zip pouch</dd></div>
-    </dl></div>
-    <section class="campaign wrap" id="film" aria-labelledby="film-title">
-      <div class="campaign-media">
-        <video id="campaign-film" muted playsinline controls preload="metadata" poster="/work/voltloop/assets/film-poster.webp" width="1080" height="1920" aria-label="VOLTLOOP resistance band campaign" aria-describedby="disclosure" tabindex="0">
-          <source src="/work/voltloop/assets/fitness_v1b-voice-v2.mp4" type="video/mp4">
-          <a href="/work/voltloop/assets/fitness_v1b-voice-v2.mp4">Open the campaign film</a>
-        </video>
-        <p id="disclosure">Concept ad, AI generated. Brand and presenter are fictional.</p>
-      </div>
-      <div class="film-copy">
-        <p class="category ink">Campaign film <span aria-hidden="true">/</span> 17 seconds</p>
-        <h2 id="film-title">See the set<br><em>in action.</em></h2>
-        <p>Watch the blue band stretch, then take a closer look at the woven fabric and the pouch that holds the set.</p>
-        <div class="chapters" role="group" aria-label="Play a scene">
-          <button data-time="0" type="button"><time>00:00</time> Meet the set <span class="chapter-play" aria-hidden="true"></span></button>
-          <button data-time="6.5" type="button"><time>00:06</time> The band stretch <span class="chapter-play" aria-hidden="true"></span></button>
-          <button data-time="8.3" type="button"><time>00:08</time> Inside the kit <span class="chapter-play" aria-hidden="true"></span></button>
+      </article>
+
+      <article class="scene-copy copy-left copy-light" id="copy-2" data-copy-scene="2" inert aria-hidden="true">
+        <p class="scene-eyebrow">Non-Slip Woven Construction</p>
+        <h2>Holds flat through every rep</h2>
+        <p>Heavy-knit cotton-elastane tension tracks evenly across lateral walks, hip thrusts, and presses without rolling or pinching skin.</p>
+      </article>
+
+      <article class="scene-copy copy-bottom-left copy-light copy-card" id="copy-3" data-copy-scene="3" inert aria-hidden="true">
+        <p class="scene-eyebrow">Three Calibrated Levels</p>
+        <h2>Volt, Cobalt, and Carbon</h2>
+        <p>Progressive resistance from mobility warm-ups to heavy lower-body activation packed in one zip pouch.</p>
+      </article>
+
+      <article class="scene-copy copy-center copy-light" id="copy-4" data-copy-scene="4" inert aria-hidden="true">
+        <p class="scene-eyebrow">Interval Console</p>
+        <h2>Set your pace and start tonight</h2>
+        <p>Dial in work intervals, rest windows, and rounds with our live countdown clock, or preview the campaign film and kit gallery.</p>
+        <div class="finale-actions">
+          <button type="button" class="cta-btn cta-btn-light" data-open-dialog="timer-dialog">Open Interval Timer</button>
+          <button type="button" class="cta-btn cta-btn-outline" data-open-dialog="film-dialog">Campaign Film &amp; Kit</button>
         </div>
-        <details><summary>Read the transcript</summary><p>“You don’t need a full gym to train like you have one. You need this. Three resistance levels. Soft fabric that stays put. And it fits in any bag. VOLTLOOP bands. Tap the link and start your first session tonight.”</p></details>
-        <a class="timer-return" href="#timer-form">Use the session timer</a>
-      </div>
-    </section>
-    <section class="timer-section" id="session" aria-labelledby="timer-title">
-      <div class="wrap timer-grid">
-        <div class="timer-copy">
-          <p class="category">Interval timer</p>
-          <h2 id="timer-title">Set your<br><em>own pace.</em></h2>
-          <p><a id="watch-band-pull" href="/work/voltloop/assets/fitness_v1b-voice-v2.mp4#t=6.5">Try the band pull shown in the film.</a> Use the work interval for the movement and rest between rounds.</p>
+        <div class="finale-meta">
+          <a href="/portfolio">Back to Aaron’s gallery</a>
+          <a href="https://calendly.com/aaronnoviciova/30min" target="_blank" rel="noopener noreferrer">Book a free call</a>
         </div>
-        <div class="console">
-          <form id="timer-form">
-            <div class="selectors">
-              <label>Work<select id="work"><option value="15">15 sec</option><option value="20">20 sec</option><option value="30" selected>30 sec</option><option value="45">45 sec</option></select></label>
-              <label>Rest<select id="rest"><option value="5">5 sec</option><option value="10">10 sec</option><option value="15" selected>15 sec</option><option value="30">30 sec</option></select></label>
-              <label>Rounds<select id="rounds"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label>
-            </div>
-            <div class="clock-box"><p id="clock-label" role="status">Total session time</p><output id="clock" aria-labelledby="clock-label" aria-live="off">02:00</output></div>
-            <div class="timer-actions"><button class="button dark" type="submit" id="main-timer">Start timer</button><button type="button" id="reset-timer" hidden>Reset</button></div>
-          </form>
-          <a class="walkthrough-link" id="session-preview" href="/work/voltloop/assets/voltloop-two-minute-timer-voice-v2.mp4" aria-haspopup="dialog" aria-controls="walkthrough-dialog">Preview the two-minute session <small>16 sec</small></a>
-        </div>
-      </div>
-    </section>
+      </article>
+    </div>
   </main>
-  <footer><div class="wrap foot"><a href="#top" aria-label="VOLTLOOP, back to top"><img src="/work/voltloop/assets/voltloop-logo.png" width="155" height="33" alt="VOLTLOOP"></a><p><a class="portfolio-return" href="/portfolio">Portfolio concept by Aaron Novicio.</a></p><a href="#top">Back to top</a></div></footer>
-  <dialog id="walkthrough-dialog" aria-labelledby="walkthrough-title" closedby="any">
-    <header class="walkthrough-heading"><h2 id="walkthrough-title">Two-minute session</h2><form method="dialog"><button type="submit" autofocus>Close</button></form></header>
-    <video id="walkthrough-film" aria-label="Preview of three work intervals with rest between rounds" width="1080" height="1920" muted controls playsinline preload="none" poster="/work/voltloop/assets/timer-walkthrough-poster.webp">
-      <source src="/work/voltloop/assets/voltloop-two-minute-timer-voice-v2.mp4" type="video/mp4">
-      <a href="/work/voltloop/assets/voltloop-two-minute-timer-voice-v2.mp4">Open the timer walkthrough</a>
-    </video>
+
+  <div id="scroll-track" class="scroll-track" aria-hidden="true"></div>
+
+  <!-- Interval Session Timer Modal -->
+  <dialog id="timer-dialog" class="modal modal-wide" closedby="any" aria-labelledby="timer-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="timer-title">Interval Session Timer</h2>
+        <button type="button" class="modal-close" data-close-dialog="timer-dialog" aria-label="Close session timer">Close</button>
+      </div>
+      <p class="modal-note">Fictional fitness brand by Aaron Novicio. Pick your work/rest split and pair with a resistance level below.</p>
+
+      <div class="band-specs" aria-label="Band tension ratings">
+        <div class="band-chip" data-band="volt"><span>Light · Volt</span><strong>15 – 25 lb</strong></div>
+        <div class="band-chip" data-band="cobalt"><span>Medium · Cobalt</span><strong>25 – 40 lb</strong></div>
+        <div class="band-chip" data-band="carbon"><span>Heavy · Carbon</span><strong>40 – 60 lb</strong></div>
+      </div>
+
+      <form id="timer-form" class="modal-form">
+        <div class="timer-selectors">
+          <label class="field">
+            <span>Work</span>
+            <select id="work" autofocus>
+              <option value="15">15 sec</option>
+              <option value="20">20 sec</option>
+              <option value="30" selected>30 sec</option>
+              <option value="45">45 sec</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Rest</span>
+            <select id="rest">
+              <option value="5">5 sec</option>
+              <option value="10">10 sec</option>
+              <option value="15" selected>15 sec</option>
+              <option value="30">30 sec</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Rounds</span>
+            <select id="rounds">
+              <option>1</option>
+              <option>2</option>
+              <option selected>3</option>
+              <option>4</option>
+              <option>5</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="clock-box">
+          <p id="clock-label" role="status">Total session time</p>
+          <output id="clock" aria-labelledby="clock-label" aria-live="off">02:00</output>
+        </div>
+
+        <div class="timer-actions">
+          <button class="modal-submit" type="submit" id="main-timer">Start timer</button>
+          <button type="button" class="timer-reset" id="reset-timer" hidden>Reset</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Campaign Film & Kit Gallery Modal -->
+  <dialog id="film-dialog" class="modal modal-wide" closedby="any" aria-labelledby="film-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="film-modal-title">Campaign Film &amp; Kit</h2>
+        <button type="button" class="modal-close" data-close-dialog="film-dialog" aria-label="Close campaign film dialog">Close</button>
+      </div>
+      <p class="modal-note">Concept ads (AI generated). Switch between the campaign film, two-minute walkthrough, and studio photography.</p>
+
+      <div class="film-modal-grid">
+        <div>
+          <div class="modal-tabs" role="group" aria-label="Kit photographs">
+            <button type="button" class="modal-tab" data-photo="set" aria-pressed="true">The full set</button>
+            <button type="button" class="modal-tab" data-photo="training" aria-pressed="false">In use</button>
+          </div>
+          <figure class="kit-card">
+            <img id="set-image" src="/work/voltloop/assets/band-set.webp" alt="Black, electric blue and volt yellow fabric bands stacked beside the VOLTLOOP pouch" width="1040" height="1849" loading="lazy">
+          </figure>
+        </div>
+
+        <div>
+          <div class="modal-tabs" role="group" aria-label="Select film">
+            <button type="button" class="modal-tab" data-volt-video="campaign" aria-pressed="true">Campaign (17s)</button>
+            <button type="button" class="modal-tab" data-volt-video="walkthrough" aria-pressed="false">Timer Guide (16s)</button>
+          </div>
+          <video id="campaign-film" class="modal-video" controls muted playsinline preload="metadata" poster="/work/voltloop/assets/film-poster.webp" src="/work/voltloop/assets/fitness_v1b-voice-v2.mp4"></video>
+
+          <div class="chapter-list" role="group" aria-label="Campaign film chapters">
+            <button type="button" class="chapter-btn" data-time="0"><span>Meet the set</span><time>00:00</time></button>
+            <button type="button" class="chapter-btn" data-time="6.5"><span>The band stretch</span><time>00:06</time></button>
+            <button type="button" class="chapter-btn" data-time="8.3"><span>Inside the kit</span><time>00:08</time></button>
+          </div>
+
+          <details class="transcript-box">
+            <summary>Read campaign transcript</summary>
+            <p>“You don’t need a full gym to train like you have one. You need this. Three resistance levels. Soft fabric that stays put. And it fits in any bag. VOLTLOOP bands. Tap the link and start your first session tonight.”</p>
+          </details>
+        </div>
+      </div>
+    </div>
   </dialog>
 </body>
 </html>

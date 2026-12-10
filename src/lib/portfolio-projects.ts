@@ -42,6 +42,14 @@ export const portfolioProjects: PortfolioProject[] = [
     previewVideo: "/works/amberlune-preview.mp4",
   },
   {
+    slug: "golden-hour-realty",
+    title: "Golden Hour Realty",
+    industry: "real-estate",
+    desc: "Walk through four 2K architectural rooms of The Glass House with sliding entry doors, a private tour brief, valuation range, and a seven-slide buyer guide.",
+    alt: "Golden Hour Realty architectural cover showing the Golden Hour title behind the flat roofline of The Glass House above a twilight reflecting pool",
+    previewVideo: "/works/golden-hour-realty-preview.mp4",
+  },
+  {
     slug: "sivrenne",
     title: "SIVRENNE",
     industry: "jewelry",
@@ -84,13 +92,6 @@ export const portfolioProjects: PortfolioProject[] = [
     industry: "debt-recovery",
     desc: "Explore an independent website concept that helps businesses find the right recovery service for an unpaid invoice or rent arrears.",
     alt: "Equilibrium homepage concept with an unpaid-invoice enquiry and Alan Mills’s signed portrait",
-  },
-  {
-    slug: "golden-hour-realty",
-    title: "Golden Hour Realty",
-    industry: "real-estate",
-    desc: "I paired city and bedroom filters with a seven-slide buyer guide that a visitor can take to a showing.",
-    alt: "Golden Hour Realty listing page featuring the Glass House and its garden",
   },
   {
     slug: "voltloop",
