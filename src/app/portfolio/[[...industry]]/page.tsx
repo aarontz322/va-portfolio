@@ -128,7 +128,7 @@ export default async function PortfolioPage({ params }: PageProps) {
           <section id="email-design" aria-labelledby="email-design-title" className="mt-20 scroll-mt-28">
             <h2 id="email-design-title" className="font-display text-3xl font-bold tracking-[-0.03em] md:text-5xl">Email design</h2>
             <p className="mb-6 mt-3 max-w-2xl text-base leading-relaxed text-[hsl(var(--foreground)/80%)] md:text-lg">
-              Marketing emails built in responsive HTML for two concept brands, ready for Klaviyo or any email platform. Open one to see it at full size, then narrow the window to see the mobile layout.
+              Marketing emails built in responsive HTML for five concept brands, ready for Klaviyo or any email platform. Open one to see it at full size, then narrow the window to see the mobile layout.
             </p>
             <div className="grid gap-6 md:grid-cols-2">
               {emailProjects.map((email) => (
