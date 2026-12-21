@@ -43,7 +43,7 @@ const rise = (t: number) => (.5 - .5 * Math.cos(Math.PI * t)) * .35 + t * .65;
 const exitDistance = .58;
 const settledGridTop = .14;
 function travelFor(count: number, hasIntro: boolean) {
-  const intro = hasIntro ? .68 : .18;
+  const intro = hasIntro ? .68 : 0;
   const browse = .38 + Math.max(0, count - 1) * .09;
   const travel = intro + browse + exitDistance;
   return { travel, start: intro / travel, end: (intro + browse) / travel };
@@ -188,9 +188,9 @@ export function WorkHelix({ samples, intro }: { samples: HelixSample[]; intro?: 
       const browse = segment(progress, start, end);
       const at = rise(browse) * (count - 1);
       const index = Math.round(at);
-      const introTime = segment(progress, 0, start);
+      const introTime = hasIntro ? segment(progress, 0, start) : 1;
       const exitTime = segment(progress, end, 1);
-      const enter = sine(segment(introTime, hasIntro ? .08 : 0, 1));
+      const enter = sine(segment(introTime, .08, 1));
       const leave = sine(exitTime);
       const phase = introTime < .10 && hasIntro ? "intro" : progress < start ? "entry" : progress <= end ? "gallery" : "exit";
       if (region!.dataset.helixPhase !== phase) region!.dataset.helixPhase = phase;
@@ -219,7 +219,7 @@ export function WorkHelix({ samples, intro }: { samples: HelixSample[]; intro?: 
       const screwY = -layout.pitch * spin / tau;
       const centre = -layout.pitch * angle / tau + screwY;
       const reach = layout.height * .67 + layout.cardHeight * 1.75;
-      const arrival = (1 - enter) * (hasIntro ? 1 : .30);
+      const arrival = 1 - enter;
       const lift = (arrival - leave) * reach;
       const scale = 1 - arrival * .20;
       carrier!.style.transform = `translate3d(${px(-layout.width * .025)},${px(lift - centre - layout.radius * .12)},${px(-layout.radius)}) scale3d(${scale},${scale},${scale}) rotateZ(${HELIX.tiltZ}deg) rotateX(${HELIX.tiltX}deg)`;
@@ -282,6 +282,11 @@ export function WorkHelix({ samples, intro }: { samples: HelixSample[]; intro?: 
       layout.pitch = pitch;
       layout.pinTop = parseFloat(getComputedStyle(pinned!).top) || 0;
       layout.visiblePanels = Math.ceil((H / 2 + cardHeight) / pitch * HELIX.perTurn);
+      if (!hasIntro) {
+        // The tilted first card reaches about 0.8 card heights above center.
+        // Share the empty part of the stage with the preceding samples.
+        region.style.setProperty("--entry-overlap", px(Math.max(0, H / 2 - cardHeight * .8 - 16)));
+      }
       if (list && landingGrid) {
         // The project header and filters wrap at different widths. Measure
         // the grid itself so the first row reaches the same place on screen.
@@ -346,6 +351,7 @@ export function WorkHelix({ samples, intro }: { samples: HelixSample[]; intro?: 
       delete region.dataset.ready;
       delete region.dataset.helixPhase;
       delete region.dataset.helixDirect;
+      region.style.removeProperty("--entry-overlap");
       region.style.removeProperty("--landing-overlap");
       if (list) {
         delete list.dataset.helixLanding;

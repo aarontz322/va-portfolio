@@ -15,8 +15,13 @@
 }
 .root[data-motion="scroll"] {
   height: calc(var(--stage-height) + var(--travel));
+  margin-top: calc(-1 * var(--entry-overlap, 0px));
   margin-bottom: calc(-1 * var(--landing-overlap));
   pointer-events: none;
+}
+.root[data-motion="scroll"][data-has-intro="false"] {
+  /* Keep the easing ribbon below the samples, even on a fast reverse scroll. */
+  clip-path: inset(var(--entry-overlap, 0px) 0 0);
 }
 .root[data-motion="scroll"] .stage { position: sticky; top: var(--pin-top); height: var(--stage-height); overflow: clip; pointer-events: none; }
 .intro { position: relative; }
