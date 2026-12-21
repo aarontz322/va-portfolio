@@ -140,6 +140,41 @@ export const emailProjects: EmailProject[] = [
     desc: "A winter campaign for a ceramic sealant: water beading on paint, three application steps, and a product block with an add-to-cart link.",
     alt: "Lumacoat email with water beads on frosted navy car paint above the headline Winter is hard on your paint",
   },
+  {
+    slug: "email-sivrenne-launch",
+    title: "SIVRENNE Collection Launch",
+    label: "Jewelry · Launch campaign",
+    desc: "A collection launch for silver jewelry: a full-width opening photo, then the pendant, cuff and studs, each with its price and a link to the piece.",
+    alt: "SIVRENNE launch email with the silver Fold pendant lying on deep blue silk",
+  },
+  {
+    slug: "email-sivrenne-checkout",
+    title: "SIVRENNE Saved Bag",
+    label: "Jewelry · Abandoned checkout flow",
+    desc: "A checkout reminder that shows the item left behind with its price, a button back to the bag, and a photo of how the pendant sits when worn.",
+    alt: "SIVRENNE email asking Still thinking it over, Maya? above the saved Fold Pendant and its price",
+  },
+  {
+    slug: "email-sivrenne-mothers-day",
+    title: "SIVRENNE Mother’s Day",
+    label: "Jewelry · Seasonal campaign",
+    desc: "A gift guide with three pieces from $95 to $185, an order-by date, and a way for subscribers to skip Mother’s Day emails.",
+    alt: "SIVRENNE Mother's Day email with a woman in a navy shirt wearing the silver Fold cuff",
+  },
+  {
+    slug: "email-verane-back-in-stock",
+    title: "VERANE Back in Stock",
+    label: "Fashion · Back in stock flow",
+    desc: "A restock alert for the Cara handbag in Oxblood, with one main button and an animated look at the other three colors.",
+    alt: "VERANE email with a woman in a burgundy shirt holding the oxblood Cara handbag tied with a cream scarf",
+  },
+  {
+    slug: "email-amberlune-first-drop",
+    title: "AMBERLUNE First Drop",
+    label: "Skincare · Post-purchase flow",
+    desc: "A how-to email sent while the order is on its way: two steps for applying the serum, a link to the routine film, and a patch test reminder.",
+    alt: "AMBERLUNE email with a golden serum drop falling from a glass dropper",
+  },
 ];
 
 export const FIGMA_DESIGN_SYSTEM_URL =
