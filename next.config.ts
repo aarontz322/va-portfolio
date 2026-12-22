@@ -19,13 +19,18 @@ const nextConfig: NextConfig = {
     }];
   },
   async rewrites() {
-    return [
-      { source: "/work/:slug", destination: "/work/:slug/index.html" },
-      {
-        source: "/work/equilibrium-debt-recovery/:page((?:[a-z0-9-]+/)*[a-z0-9-]+)",
-        destination: "/work/equilibrium-debt-recovery/:page/index.html",
-      },
-    ];
+    return {
+      // The homepage is a standalone page: public/index.html, with public/css, public/js and public/assets.
+      beforeFiles: [{ source: "/", destination: "/index.html" }],
+      afterFiles: [
+        { source: "/work/:slug", destination: "/work/:slug/index.html" },
+        {
+          source: "/work/equilibrium-debt-recovery/:page((?:[a-z0-9-]+/)*[a-z0-9-]+)",
+          destination: "/work/equilibrium-debt-recovery/:page/index.html",
+        },
+      ],
+      fallback: [],
+    };
   },
   images: {
     domains: ["images.unsplash.com", "randomuser.me"],

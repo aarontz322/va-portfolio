@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ComponentProps } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
@@ -16,6 +16,14 @@ const links = [
   { label: "Pricing", href: "/#pricing" },
   { label: "Contact", href: "/#contact" },
 ];
+
+type MenuLinkProps = ComponentProps<"a"> & { href: string; onNavigate?: () => void };
+
+// The homepage is a standalone page outside Next.js, so links to it need a full page load.
+function MenuLink({ href, onNavigate, ...props }: MenuLinkProps) {
+  if (href === "/" || href.startsWith("/#")) return <a href={href} {...props} />;
+  return <Link href={href} onNavigate={onNavigate} {...props} />;
+}
 
 // The home and catalog routes mount separate navigation instances.
 let nextFocus: { pathname: string; id: string } | undefined;
@@ -82,17 +90,17 @@ export function Nav() {
   return (
     <>
       <nav aria-label="Main" className="fixed inset-x-0 top-0 z-50 flex h-16 items-center justify-between gap-2 border-b border-[hsl(var(--border))] bg-[hsl(var(--background)/85%)] px-[5%] backdrop-blur-md max-[359px]:gap-1 max-[359px]:px-3">
-        <Link href="/" aria-label="Aaron Novicio home" className="shrink-0 font-display text-lg font-bold tracking-[-0.02em] max-[359px]:text-base">
+        <MenuLink href="/" aria-label="Aaron Novicio home" className="shrink-0 font-display text-lg font-bold tracking-[-0.02em] max-[359px]:text-base">
           Aaron<span className="text-[hsl(var(--primary))]">.</span>Novicio
-        </Link>
+        </MenuLink>
         <ul className="hidden list-none items-center gap-3 lg:flex xl:gap-7">
           {links.map(({ label, href }, index) => (
             <li key={href}>
-              <Link href={href} ref={index === 0 ? desktopFirstLink : undefined}
+              <MenuLink href={href} ref={index === 0 ? desktopFirstLink : undefined}
                 aria-current={inPortfolio && href === "/portfolio" ? "page" : undefined}
                 className="whitespace-nowrap text-xs font-medium uppercase tracking-widest text-[hsl(var(--muted-foreground))] transition-colors hover:text-[hsl(var(--primary))] aria-[current=page]:text-[hsl(var(--primary))]">
                 {label}
-              </Link>
+              </MenuLink>
             </li>
           ))}
         </ul>
@@ -131,10 +139,10 @@ export function Nav() {
             <ul className="flex list-none flex-col gap-1">
               {links.map(({ label, href }) => (
                 <li key={href}>
-                  <Link href={href} onNavigate={() => follow(href)} aria-current={inPortfolio && href === "/portfolio" ? "page" : undefined}
+                  <MenuLink href={href} onNavigate={() => follow(href)} aria-current={inPortfolio && href === "/portfolio" ? "page" : undefined}
                     className="block py-3 text-sm font-medium uppercase tracking-widest text-[hsl(var(--muted-foreground))] hover:text-[hsl(var(--primary))] aria-[current=page]:text-[hsl(var(--primary))]">
                     {label}
-                  </Link>
+                  </MenuLink>
                 </li>
               ))}
               <li className="pt-3">
