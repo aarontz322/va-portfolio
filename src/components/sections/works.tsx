@@ -31,10 +31,10 @@ const moreSamples = [
 // Result cards exported from Instantly.ai for campaigns Aaron ran himself.
 // Alt text repeats only what each card shows.
 const campaignResults = [
-  { title: "Varsity Base campaign", src: "/works/results/instantly-varsity-base-82.webp", alt: "Instantly result card, Varsity Base: 82 opportunities created, 2,755 contacts engaged, 7,065 emails sent" },
+  { title: "Largest campaign", src: "/assets/results/instantly-letterman-jackets-82.webp", alt: "Instantly result card, largest campaign: 82 opportunities created, 2,755 contacts engaged, 7,065 emails sent" },
   { title: "Gymnastics campaign", src: "/works/results/instantly-gymnastics-45.webp", alt: "Instantly result card, gymnastics campaign: 45 opportunities created, 2,452 contacts engaged, 6,449 emails sent" },
   { title: "Youth and sports club campaign", src: "/works/results/instantly-youth-sports-37.webp", alt: "Instantly result card, youth and sports club campaign: 37 opportunities created, 1,270 contacts engaged, 3,649 emails sent" },
-  { title: "Martial arts campaign", src: "/works/results/instantly-martial-arts-22.webp", alt: "Instantly result card, Varsity Base martial arts dojos campaign: 22 opportunities created, 837 contacts engaged, 2,443 emails sent" },
+  { title: "Martial arts campaign", src: "/assets/results/instantly-martial-arts-22.webp", alt: "Instantly result card, martial arts dojos campaign: 22 opportunities created, 837 contacts engaged, 2,443 emails sent" },
   { title: "Golf courses campaign", src: "/works/results/instantly-golf-30k.webp", alt: "Instantly result card, golf courses campaign: 6 opportunities and 49 replies" },
 ];
 
